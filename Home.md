@@ -24,7 +24,7 @@ structure offered by Github's Wiki.
 
 ## Required Materials
 - [Required Materials](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Required-Materials): Items to be purchased from distributors.
-- [PCB Manufacture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/PCB-Manufacture): Stackup and other notes not in design files.
+- [PCB Manufacture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/PCB-Manufacture): PCB stackup and other notes not in design files.
 
 ## Programming
 - [MCU Programming](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/MCU-Programming): How to setup the MCU development environment and program the MCU.

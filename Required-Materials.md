@@ -50,8 +50,17 @@ The S.U.R.F.E.R. interfaces with the power supply using:
 - Note that the negative power supply terminal is connected to earth ground.
 
 ## J-Link Programmer
+A J-Link programmer is required to program the S.U.R.F.E.R. MCU.
+During S.U.R.F.E.R. development, a J-Link Lite which came with a Nordic Semiconductor
+development kit was used. In principle, any J-Link programmer can be used.
 
+## J-Link Programmer Adapter Board
+The S.U.R.F.E.R. board only exposes the 4 pins required to operate the J-Link 
+two-wire interface: VDD, SWDIO, SWCLK, and GND. If the J-Link programmer that one
+has does not natively expose this two-wire interface, an adapter board is required.
+The adapter board used during S.U.R.F.E.R. development is a custom board whose source
+is located here (NOTE: NEED TO ADD LINK AND UPLOAD FILES).
 
 ## Quad Hook-up Cable
-
+A quad hook-up cable 
 

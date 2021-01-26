@@ -65,5 +65,11 @@ Hooks are in place for LiIon battery operation of the S.U.R.F.E.R. but this has 
 A USB A connector would allow the S.U.R.F.E.R. to be directly plugged into a wall outlet containing
 a USB A charging port for immediate use as a UHF RFID reader.
 
+## Over-the-Air Programming
+
+The last time we checked, the hardware hooks are in place for the S.U.R.F.E.R. to be completely
+reflashed over the BTLE interface. Implementing this will be a lot of work for little reward in a 
+research or hobby setting, however.
+
 
 

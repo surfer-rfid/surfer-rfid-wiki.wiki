@@ -20,8 +20,13 @@ recommended materials due to the general fragility of links, only product number
 - Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
 - Antenna.
+- iOS device such as an iPhone or iPad.
+- S.U.R.F.E.R. reader.
 - (Optional) Buffer board for high-speed digital signal buffering.
 - (Optional) Logic analyzer.
+- Computer capable of running and installed with Eclipse IDE, Altera/Intel Quartus Lite, and logic analyzer software.
+    - An Intel NUC running Ubuntu 16.04 has been used for this purpose for the S.U.R.F.E.R. project.
+- Apple computer capable of running the latest version of Xcode.
 
 Shown below is a figure of the assembled S.U.R.F.E.R. setup ready for programming and operation.
 IMPORTANT NOTE: There is a particular order to hook things up, which will be described on the
@@ -74,7 +79,7 @@ We heartily recommend the Sparkfun 10031-based solution instead.
 Also note that while hot-plugging the S.U.R.F.E.R. should work fine, this has not been tested extensively.
 
 ## J-Link Programmer
-A J-Link programmer is required to program the S.U.R.F.E.R. MCU.
+A J-Link programmer is required to program the S.U.R.F.E.R. ARM MCU.
 During S.U.R.F.E.R. development, a J-Link Lite which came with a Nordic Semiconductor
 development kit was used. In principle, any J-Link programmer can be used.
 Student versions of J-Link programmers are in general available to those students on a budget.
@@ -106,15 +111,35 @@ Both of these antennas only operate over the U.S. 902-928MHz license-free band.
 If one desires to operate the S.U.R.F.E.R. outside of the United States, one will need a different
 antenna in addition to populating the S.U.R.F.E.R. design with a different BOM.
 
-## Buffer Board
+## iOS Device
+The user interface to the S.U.R.F.E.R. is an iOS app running on an iPhone or iPad.
+One will need an iPhone or iPad to control the S.U.R.F.E.R.
+
+## S.U.R.F.E.R. Reader
+Of course, one will need the S.U.R.F.E.R. reader itself. Currently this device is not publicly
+available, but can be manufactured using the source materials here (ADD LINK TO REPO).
+
+## Buffer Board (optional)
 Very high impedance buffers are used on a small PCB to buffer the I/Q RX and CLK signals to capture
 data being received by the flexible transceiver ASIC. The design of this PCB is located here
 (ADD LINK).
 
-## Logic Analyzer
+## Logic Analyzer (optional)
 Use of a logic analyzer is indispensable for debugging operation of the S.U.R.F.E.R.
 In the past, we've use the Saleae Logic Pro 16. The leads of the logic analyzer can 
 be connected to the two 2x8 headers on the bottom of the S.U.R.F.E.R. PCB.
+
+## Computer for Programming S.U.R.F.E.R.
+The J-Link ARM MCU programmer and Altera/Intel FPGA programmer come with USB cables that
+need to be plugged into a computer running the proper IDE software. For this project,
+the Eclipse IDE and Alter/Intel Quartus Lite software were run on an Intel NUC running
+Ubuntu 16.04 LTS.
+
+## Apple Computer for Programming iOS Device
+An Apple computer is required in order to compile the iOS app and load it into an iOS device.
+In addition, an Apple Developer account is required to perform the compilation and loading operations.
+
+
 
 
 

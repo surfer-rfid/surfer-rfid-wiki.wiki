@@ -43,7 +43,10 @@ At the end of these instructions, some notes on how to operate the reader with a
 <b>11. Double check everything.</b>
 
 <b>12. Enable the benchtop power supply output.</b>
- - You should see something like the picture below:
+ - You should see something like the picture below in which an orange and yellow LED on the reader light up.
+ - Power supply reports a 50-60mA draw.
+
+![Power Supply after reader Power On Reset.](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Physical_Operation/After_PowerOnReset.JPG)
 
 
 

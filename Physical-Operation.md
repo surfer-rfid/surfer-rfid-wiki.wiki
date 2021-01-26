@@ -48,6 +48,16 @@ At the end of these instructions, some notes on how to operate the reader with a
 
 ![Power Supply after reader Power On Reset.](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Physical_Operation/After_PowerOnReset.JPG)
 
+## Operation with a 5V USB Micro-B Wall Wart
 
+The S.U.R.F.E.R. reader has in the past been demonstrated with a 5V USB Micro-B Wall Wart.
+The wall wart needs to be able to supply more than 2A of current.
+Instructions similar to the above should be followed, but we would recommend connecting the
+wall wart to the S.U.R.F.E.R. first and connect the wall wart to the wall electrical outlet after
+everything else is done. Whatever one does, we would recommend plugging the wall wart
+into the same outlet being used by the programming computer into which the J-Link and USB Blaster
+are plugged.
+
+The S.U.R.F.E.R. has not been tested with a wall wart and programming peripherals before.
 
 

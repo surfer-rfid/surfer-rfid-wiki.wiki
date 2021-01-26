@@ -32,6 +32,7 @@ structure offered by Github's Wiki.
 - [iOS Programming](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/iOS-Programming): How to setup the iOS development environment and program the MCU.
 
 ## Operation
+- [Features](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Features): Brief list of features of the S.U.R.F.E.R.
 - [Physical Operation](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation): How to safely plug in and monitor the S.U.R.F.E.R.
 - [iOS Operation](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/iOS-Operation): An important chapter - how to get the S.U.R.F.E.R. to do things.
 

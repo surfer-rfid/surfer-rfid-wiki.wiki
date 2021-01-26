@@ -24,8 +24,8 @@ recommended materials due to the general fragility of links, only product number
 - (Optional) Logic analyzer.
 
 Shown below is a figure of the assembled S.U.R.F.E.R. setup ready for programming and operation.
-IMPORTANT NOTE: There is a particular order to hook things up, which will be described 
-[here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation).
+IMPORTANT NOTE: There is a particular order to hook things up, which will be described on the
+[Physical Operation](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation) page.
 Keep the J-Link and the USB Blaster II disconnected from the computer until the S.U.R.F.E.R. is
 connected to the power supply.
 

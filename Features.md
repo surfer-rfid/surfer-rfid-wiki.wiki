@@ -3,7 +3,7 @@
 This page contains a brief list of features supported by the S.U.R.F.E.R. reader as of 01/25/2021.
 
 - Search.
- - Searches for a single UHF RFID tag (e.g. with Query Q = 0) for a user iDevice-specified EPC mask.
+    - Searches for a single UHF RFID tag (e.g. with Query Q = 0) for a user iDevice-specified EPC mask.
 
 - Inventory.
  - Inventories all tags in reader range meeting a user iDevice-specified EPC mask.

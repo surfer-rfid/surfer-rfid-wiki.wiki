@@ -86,7 +86,7 @@ A quad hook-up cable between the J-Link Programmer Adapter Board and the S.U.R.F
 PCB is required. We recommend the Seeed Technology Ltd. 110990080.
 
 ## Altera (Intel) USB Blaster II FPGA Programmer
-These are still available and run a cool $225 at major online electronic distributors.
+These are still available after being around for many years and about $225 at major online electronic distributors.
 
 ## Antenna
 A 50 Ohm antenna with S11 < -10dB in the 860-960MHz range is required to operate the S.U.R.F.E.R.

@@ -1,7 +1,8 @@
 # Required Materials
 
 This page discusses the materials required to operate the S.U.R.F.E.R. reader, aside from the reader itself, of course.
-A short list of these items is presented below, with additional details following.
+A short list of these items is presented below, with additional details following. Links will not be provided for 
+recommended materials due to the general fragility of links, only product numbers.
 
 - ESD Protection.
 - SMA 0.45N-m Torque Wrench.
@@ -9,11 +10,17 @@ A short list of these items is presented below, with additional details followin
 - 5 3/16" Hex 2-56 Standoffs.
 - 5 2-56 Screws.
 - 5V USB Micro-B Power Adapter.
+ - Either a wall wart adapter or a benchtop power supply.
+ - Benchtop power supply also requires:
+   - Banana Plug to Male BNC Adapter.
+   - Female BNC to Test Lead Cable.
+   - Test Lead to USB Micro B Breakout Board.
 - J-LINK MCU Programmer.
-- Quad Hook-up Cable
+- J-Link Adapter Board Exposing VDD, GND, SWDIO, and SWCLK Pins.
+- Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
 - Antenna.
-- J-Link Adapter Board Exposing VDD, GND, SWDIO, and SWCLK Pins.
+
 
 ## ESD protection
 Always use ESD protection while handling the reader when it is not in an enclosure.
@@ -44,15 +51,23 @@ This has been done in the past with a sufficiently-rated off-the-shelf USB Micro
 adapter. To be safe, most of the time the S.U.R.F.E.R. has been operated from a Circuit Specialists 
 3644A benchtop power supply which provides real-time current monitoring and current limiting.
 The S.U.R.F.E.R. interfaces with the power supply using:
-- A Sparkfun 10031 USB Micro-B breakout board.
-- The above, soldered to Pomona 4969: Female BNC to Test Leads.
-- The Pomona 4969 Female BNC to a Banana-to-BNC adapter seated in the power supply.
+- A Banana plug-to-Male BNC adapter.
+- A Pomona 4969 Female BNC-to-Test Leads cable seated in the aforementioned adapter.
+- The test leads of the above soldered into a Sparkfun BOB-10031 USB Micro-B breakout board.
 - Note that the negative power supply terminal is connected to earth ground.
+- IMPORTANT: Use a multimeter to ensure that the 5V pin of the Micro-B connector is indeed at 5V
+when the benchtop power supply is enabled before plugging it into the S.U.R.F.E.R.
+
+Note that in the picture included on this page, a different BNC-to-USB Micro B is utilized.
+We heartily recommend the Sparkfun 10031-based solution instead.
+
+Also note that while hot-plugging the S.U.R.F.E.R. should work fine, this has not been tested extensively.
 
 ## J-Link Programmer
 A J-Link programmer is required to program the S.U.R.F.E.R. MCU.
 During S.U.R.F.E.R. development, a J-Link Lite which came with a Nordic Semiconductor
 development kit was used. In principle, any J-Link programmer can be used.
+Student versions of J-Link programmers are in general available to those students on a budget.
 
 ## J-Link Programmer Adapter Board
 The S.U.R.F.E.R. board only exposes the 4 pins required to operate the J-Link 
@@ -61,6 +76,25 @@ has does not natively expose this two-wire interface, an adapter board is requir
 The adapter board used during S.U.R.F.E.R. development is a custom board whose source
 is located here (NOTE: NEED TO ADD LINK AND UPLOAD FILES).
 
+## J-Link 10-Pin Programmer Cable
+In the case of the S.U.R.F.E.R. setup, this cable goes between the J-Link Lite and the 
+Programmer Adapter Board. If one does not have such a cable and one needs one, we 
+recommend the Samtec FFSD-05-D-02.00-01-N.
+
 ## Quad Hook-up Cable
-A quad hook-up cable 
+A quad hook-up cable between the J-Link Programmer Adapter Board and the S.U.R.F.E.R.
+PCB is required. We recommend the Seeed Technology Ltd. 110990080.
+
+## Altera (Intel) USB Blaster II FPGA Programmer
+These are still available and run a cool $225 at major online electronic distributors.
+
+## Antenna
+A 50 Ohm antenna with S11 < -10dB in the 860-960MHz range is required to operate the S.U.R.F.E.R.
+The dipole antenna used for testing the S.U.R.F.E.R. is the Linx Ant-916-CW-HWR.
+The patch antenna used for testing the S.U.R.F.E.R. was an rfw-ant-1018 from RF Wireless USA.
+Both of these antennas only operate over the U.S. 902-928MHz license-free band.
+If one desires to operate the S.U.R.F.E.R. outside of the United States, one will need a different
+antenna in addition to populating the S.U.R.F.E.R. design with a different BOM.
+
+
 

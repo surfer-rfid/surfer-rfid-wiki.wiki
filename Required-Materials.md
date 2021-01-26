@@ -20,11 +20,14 @@ recommended materials due to the general fragility of links, only product number
 - Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
 - Antenna.
+- (Optional) Buffer board for high-speed digital signal buffering.
+- (Optional) Logic analyzer.
 
 
-## ESD protection
-Always use ESD protection while handling the reader when it is not in an enclosure.
-This means using a wrist or ankle strap connected to earth ground.
+## Safety and ESD protection
+Always use safe ESD protection while handling the reader when it is not in an enclosure.
+Typically, this means using a wrist grounding strap and ESD mat on which to place the S.U.R.F.E.R.
+Do not handle the bare S.U.R.F.E.R. PCB while it is powered.
 
 ## Torque Wrench
 Use a torque wrench with a snapover value of 0.45 N-m to make any SMA connections.
@@ -95,6 +98,16 @@ The patch antenna used for testing the S.U.R.F.E.R. was an rfw-ant-1018 from RF 
 Both of these antennas only operate over the U.S. 902-928MHz license-free band.
 If one desires to operate the S.U.R.F.E.R. outside of the United States, one will need a different
 antenna in addition to populating the S.U.R.F.E.R. design with a different BOM.
+
+## Buffer Board
+Very high impedance buffers are used on a small PCB to buffer the I/Q RX and CLK signals to capture
+data being received by the flexible transceiver ASIC. The design of this PCB is located here
+(ADD LINK).
+
+## Logic Analyzer
+Use of a logic analyzer is indispensable for debugging operation of the S.U.R.F.E.R.
+In the past, we've use the Saleae Logic Pro 16. The leads of the logic analyzer can 
+be connected to the two 2x8 headers on the bottom of the S.U.R.F.E.R. PCB.
 
 
 

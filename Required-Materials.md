@@ -23,6 +23,12 @@ recommended materials due to the general fragility of links, only product number
 - (Optional) Buffer board for high-speed digital signal buffering.
 - (Optional) Logic analyzer.
 
+Shown below is a figure of the assembled S.U.R.F.E.R. setup ready for programming and operation.
+IMPORTANT NOTE: There is a particular order to hook things up, which will be described 
+[here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation).
+Keep the J-Link and the USB Blaster II disconnected from the computer until the S.U.R.F.E.R. is
+connected to the power supply.
+
 ![Assembled S.U.R.F.E.R. setup in lab for programming.](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Required_Materials/Final_Hardware_Setup_012521.png)
 
 ## Safety and ESD protection

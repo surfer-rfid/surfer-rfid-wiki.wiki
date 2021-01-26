@@ -23,7 +23,7 @@ recommended materials due to the general fragility of links, only product number
 - (Optional) Buffer board for high-speed digital signal buffering.
 - (Optional) Logic analyzer.
 
-![Assembled S.U.R.F.E.R. setup in lab for programming.](../../assets/images/Final_Hardware_Setup_012521.png)
+![Assembled S.U.R.F.E.R. setup in lab for programming.](../../assets/images/Required_Materials/Final_Hardware_Setup_012521.png)
 
 ## Safety and ESD protection
 Always use safe ESD protection while handling the reader when it is not in an enclosure.

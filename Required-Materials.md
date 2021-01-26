@@ -19,6 +19,7 @@ recommended materials due to the general fragility of links, only product number
 - J-Link Adapter Board Exposing VDD, GND, SWDIO, and SWCLK Pins.
 - Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
+- SMA F-F adapter.
 - Antenna.
 - iOS device such as an iPhone or iPad.
 - S.U.R.F.E.R. reader.
@@ -102,6 +103,13 @@ PCB is required. We recommend the Seeed Technology Ltd. 110990080.
 
 ## Altera (Intel) USB Blaster II FPGA Programmer
 These are still available after being around for many years and about $225 at major online electronic distributors.
+
+## SMA F-F adapter
+
+This will be needed to connect the male coaxial cable to the male antenna.
+If you haven't used one of these already, do yourself a favor and get an F-F adapter
+that is designed for bulkheads (as shown in the picture) otherwise it can be a
+nightmare to find a place to nicely grip the adapter with a wrench when unmating. 
 
 ## Antenna
 A 50 Ohm antenna with S11 < -10dB in the 860-960MHz range is required to operate the S.U.R.F.E.R.

@@ -9,10 +9,10 @@ At the end of these instructions, some notes on how to operate the reader with a
 
 <b>1. Bench Top Power Supply (do nothing for the 5V wall wart at the moment).</b>
 
-    - Connect the negative terminal to the earth ground with a small wire if it isn't connected already, internally or otherwise.
-    - The S.U.R.F.E.R. developers prefer placing a large electrolytic capacitor across the power supply terminals to remove low frequency noise.
-    - Have it connected to the same power strip that the host computer that you will use for programming so that very large ground loops do not form.
-    - If the bench top power supply, turn it on, set the output voltage to 5V, the current limit to 2A, and then disable the output.
+  - Connect the negative terminal to the earth ground with a small wire if it isn't connected already, internally or otherwise.
+  - The S.U.R.F.E.R. developers prefer placing a large electrolytic capacitor across the power supply terminals to remove low frequency noise.
+  - Have it connected to the same power strip that the host computer that you will use for programming so that very large ground loops do not form.
+  - If the bench top power supply, turn it on, set the output voltage to 5V, the current limit to 2A, and then disable the output.
 
 **2. Assemble the Banana-BNC adapter and the USB-BNC adapter and plug the resulting assembly into the Power Supply.**
     - Make sure that the "GND" terminal of the two-pin Banana adapter is plugged into the power supply negative terminal.

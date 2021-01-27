@@ -35,3 +35,50 @@ The Nordic Semiconductor combo Bluetooth LE/MCU requires something called a Soft
 3. At the Linux command prompt, type: `nrfjprog --program ../components/softdevice/s110/hex/s110_nrf51_8.0.0_softdevice.hex -f nrf51 --chiperase`
 4. Then type: `nrfjprog --reset`.
 5. The softdevice should be loaded onto the MCU at this point and Eclipse can be used to program application code onto this particular MCU from here on out.
+
+## Importing the Project Into Eclipse
+
+![Importing project into Eclipse #1](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_import_project_1.png)
+
+1. Load the firmware project into Eclipse by navigating from the top menu -> File -> Open Project from File System.
+2. The window shown above should pop up.
+3. Press the "Directory" button.
+
+![Importing project into Eclipse #1](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_import_project_2.png)
+
+4. After pressing the "Directory" button, the window above should be displayed.
+5. Select the "armgcc" directory in this window.
+6. Press "OK" and "Finish" to go back through all of the windows.
+
+## Compiling Code and Flashing the MCU
+
+![Eclipse Debug Perspective](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_1.png)
+- Shown above is the Eclipse window with the Debug perspective open.
+- Programming usually starts with the Eclipse window looking like this.
+- One should build the project prior to programming to check for errors.
+
+![Enter Eclipse Debug Configuration](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_2.png)
+- To start programming, select Run -> Debug Configurations from the top menu.
+- Note: there may be other ways to do the programming, but this is the one that has been used in the past for this project.
+
+![Click Debugger Tab](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_3_debug1.png)
+- The 'Main' tab of the window that opens up should look like this.
+- Next, click the 'Debugger' tab.
+
+![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_3_debug2.png)
+- Check to see that the 'Debugger' tab window is filled out as above.
+- Then press the 'Debug' button. The project should be rebuilt and the code should be loaded onto the MCU flash memory.
+
+![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_4.png)
+- Build and flash status will show up in the area in the yellow rectangle.
+- One should be able to stop the programming procedure by pressing the stop button in the red rectangle.
+- However, we've always pressed the play button in the green rectangle here.
+
+![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_5.png)
+- This window shows the screen after hitting the play button.
+- The code should execute at this point.
+- Just stop the code execution by hitting the stop button in the red rectangle if debugging isn't being performed here.
+
+![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_6.png)
+- When done, the Eclipse window should look like this (above).
+- Power-cycle the reader before attempting to operate it again.

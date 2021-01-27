@@ -69,16 +69,16 @@ The Nordic Semiconductor combo Bluetooth LE/MCU requires something called a Soft
 - Check to see that the 'Debugger' tab window is filled out as above.
 - Then press the 'Debug' button. The project should be rebuilt and the code should be loaded onto the MCU flash memory.
 
-![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_4.png)
+![Within Debug Mode](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_4.png)
 - Build and flash status will show up in the area in the yellow rectangle.
 - One should be able to stop the programming procedure by pressing the stop button in the red rectangle.
 - However, we've always pressed the play button in the green rectangle here.
 
-![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_5.png)
+![Stopping Debug Mode](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_5.png)
 - This window shows the screen after hitting the play button.
 - The code should execute at this point.
 - Just stop the code execution by hitting the stop button in the red rectangle if debugging isn't being performed here.
 
-![Set Debugger Options](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_6.png)
+![Flashing and Debug Done](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/MCU_Programming/eclipse_6.png)
 - When done, the Eclipse window should look like this (above).
 - Power-cycle the reader before attempting to operate it again.

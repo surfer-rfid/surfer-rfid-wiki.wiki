@@ -4,6 +4,8 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 
 ## The S.U.R.F.E.R. Control App Window
 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
+
 The S.U.R.F.E.R. control app appears as to the right. The major functional groupings of the interface are enclosed in rectangles of different color.
 - Red: Tags Button - This button leads to another view in which all recently read tags are displayed.
 - Orange: Administrative Actions - These buttons administer the reader.
@@ -19,9 +21,6 @@ The S.U.R.F.E.R. control app appears as to the right. The major functional group
   - Will accept an EPC of any length for use as a mask in the EPC Gen 2 Select Command.
   - The EPC entered here will appear red until a push back from the reader is received on this value, at which point it will turn green.
 - Dark Green: Send Target EPC Button
-  - 
-
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
 
 <br clear="right"/>
 

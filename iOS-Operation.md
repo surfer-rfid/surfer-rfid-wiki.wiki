@@ -3,9 +3,7 @@
 This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features.
 
 ## The S.U.R.F.E.R. App Control Window
-![S.U.R.F.E.R. App Control Window](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG)
-
-
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" height="25%"/>
 
 ## State Reference
 The S.U.R.F.E.R. firmware operates off of a state machine with numbered states.
@@ -20,9 +18,9 @@ State transitions are visible in the console window of the app. The states are a
 
 ### Powering on the Reader
 
-![Power on S.U.R.F.E.R. reader](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.png)
+![Power on S.U.R.F.E.R. reader](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.PNG)
 
-![Start S.U.R.F.E.R. control app](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.png)
+![Start S.U.R.F.E.R. control app](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG)
 
-![App after connecting](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.png)
+![App after connecting](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG)
 

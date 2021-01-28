@@ -7,10 +7,21 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 <img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
 
 The S.U.R.F.E.R. control app appears as to the left. The major functional groupings of the interface are enclosed in rectangles of different color.
-- Red: Tags Button - This button leads to another view in which all recently red tags are displayed.
+- Red: Tags Button - This button leads to another view in which all recently read tags are displayed.
 - Orange: Administrative Actions - These buttons administer the reader.
-    - Connect/Disconnect: Makes a Bluetooth LE connection between the iOS device and the S.U.R.F.E.R. reader.
-    - Initialize: Configures the reader after a reset. This button is greyed out when the reader is configured.
+  - Connect/Disconnect: Makes a Bluetooth LE connection between the iOS device and the S.U.R.F.E.R. reader.
+  - Initialize: Configures the reader after a reset. This button is greyed out when the reader is configured.
+  - Test DTC: Enters a test mode in which the tunable microwave network can be tested.
+  - Reset: Performs a software reset of the MCU and FPGA. This button is greyed out when the reader is unconfigured.
+  - Clear: Clears the console window.
+  - App. Spec'd/Last Inv'd: Performs a UHF RFID operation on either the app specified target EPC or on the last EPC that was inventoried.
+  - Get Wave: Retrieves raw I/Q data capture from onboard FPGA memory. Currently this does nothing.
+- Yellow: Console Window - Displays log messages.
+- Light Green: Target EPC Text Field
+  - Will accept an EPC of any length for use as a mask in the EPC Gen 2 Select Command.
+  - The EPC entered here will appear red until a push back from the reader is received on this value, at which point it will turn green.
+- Dark Green: Send Target EPC Button
+  - 
 
 
 <br clear="left"/>

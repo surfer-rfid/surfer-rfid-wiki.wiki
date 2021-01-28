@@ -8,7 +8,7 @@ blah blah blah
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
 
-<br/>
+<br clear="right"/>
 
 
 

@@ -90,7 +90,9 @@ Compile and install the S.U.R.F.E.R. control app to one's iOS device as describe
 
 ---
 
-### Initializing the Reader
+## Initializing the Reader
+
+### Starting the Initialization
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
 
@@ -100,13 +102,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 ---
 
+### After Initialization and Modifying EPC Values
+
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4_PostInitialize.PNG" alt="App after initializing" width=30%>
 
-<br clear="right"/>
-
----
-
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4A_PostInitPower.JPG" alt="Power draw after initializing" width=30%>
+
+After initialization/configuration, the app window should appear as to the right. One will see a message saying that state 2 has been entered (INITIALIZATION) then at the end of the operation, state 1 will have been entered (IDLE_CONFIGURED). During initialization, the TX I/Q DAC leakage autocalibration routine will run and produce a debug message. The "O" result should be around 60. This calibration routine ensures that the transmit modulation depth is as large as possible and is not related to the TX leakage cancellation handled elsewhere in the system. After initialization, the power supply should indicate a current draw of between 150-170mA, and two red LED should be active on the PCB, as shown in the photo to the right.
+
+The next step is to change the Target EPC. To do this, click on the Target EPC text field indicated by the red rectangle in the figure to the right and a character entry keypad should pop up. Delete all of the characters in the upper left field of this keypad and then click outside of the keypad to dismiss the keypad.
 
 <br clear="right"/>
 

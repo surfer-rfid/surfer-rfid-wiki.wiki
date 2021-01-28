@@ -118,17 +118,21 @@ The next step is to change the Target EPC. To do this, click on the Target EPC t
 
 ## Performing Inventory
 
-### Deleting the Target EPC
+### Sending a Blank EPC to the Reader
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step5_DeleteEPC.PNG" alt="Delete the Target EPC" width=30%>
+
+Once the previous operation has been completed, ensure that the Target EPC field is blank and press the "Send Target EPC" button highlighted in an orange rectangle. Sending a blank Target EPC to the reader indicates to the reader that it should apply no EPC mask during its Select packet and hence all readers in range will reply to EPC Gen 2 Queries.
 
 <br clear="right"/>
 
 ---
 
-### Sending a Blank EPC to the Reader
+### Returning a Blank EPC from the Reader and Running Inventory
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step6_PostSendBlankEPC.PNG" alt="Reader returns Empty EPC" width=30%>
+
+After the "Send Target EPC" button is pressed, the reader pushes the blank EPC back to the app. To promote clarity, the app displays a "Blank EPC" in the text field in this case. Once this has happened, press the "Inventory" button highlighted with an orange rectangle.
 
 <br clear="right"/>
 

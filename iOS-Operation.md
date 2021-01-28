@@ -4,9 +4,9 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 
 ## The S.U.R.F.E.R. Control App Window
 
-| Image | Notes |
-| --- | --- |
-| <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width="25%"> | The S.U.R.F.E.R. reader is controlled by an iOS app. |
+<img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width="33%">
+
+The S.U.R.F.E.R. RFID reader is controlled by an iOS app pictured to the left.
 
 
 

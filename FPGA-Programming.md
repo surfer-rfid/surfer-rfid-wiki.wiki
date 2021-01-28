@@ -9,13 +9,24 @@
 The attachment of the FPGA programmer to the 10-pin header on the S.U.R.F.E.R. PCB should appear as above.
 
 ## Opening Project in Quartus
-To open the project in Quartus, from the top menu, select File -> ...
+![Quartus Open Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Open_Project_1.png)
+Once Quartus is installed, begin opening the project by navigating to File->Open Project, as shown above.
+This will open the "Open Project" window, as shown below.
+
+![Select Project File](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Open_Project_2.png)
+The current project file is entitled "quartus_v18p1_e144_c8g_rfidr.qpf" in the "/quartus_project" subdirectory.
+Select this file and press "Open". After doing this, the Quartus software should indicate that the project is opened by displaying its filename in the program title bar, as shown below. Note that when opening the project for the first time, one may not see green check marks next to the compilation tasks.
+
+![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Open_Project_3.png)
 
 ## Compiling Project
+![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_1.png)
+Once the S.U.R.F.E.R. project is loaded, compile it to generate the programming images to be loaded onto the FPGA itself.
+This is done by navigating to Processing -> Start Compilation in the top menu bar, as shown above.
 
-
-
-
+![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_2.png)
+After a while, the compilation should successfully finish and the compilation report should read as above.
+Do watch for any warnings and errors in the message window. Some warnings are expected, but they are benign.
 
 ## Programming FPGA
 The compiled project outputs are not included in the Github repo for this project.

@@ -4,7 +4,7 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 
 ## The S.U.R.F.E.R. Control App Window
 
-<img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=225> 
+<img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=33%> 
 
 blah blah blah
 

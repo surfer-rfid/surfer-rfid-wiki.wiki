@@ -2,9 +2,13 @@
 
 This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features.
 
-## The S.U.R.F.E.R. App Control Window
+## The S.U.R.F.E.R. Control App Window
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width="25%">
+| Image | Notes |
+| --- | --- |
+| <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width="25%"> | The S.U.R.F.E.R. reader is controlled by an iOS app. |
+
+
 
 ## State Reference
 The S.U.R.F.E.R. firmware operates off of a state machine with numbered states.

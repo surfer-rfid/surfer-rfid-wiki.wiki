@@ -70,21 +70,25 @@ State transitions are visible in the console window of the app. The states are a
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.JPG" alt="Power on S.U.R.F.E.R. reader" width=30%>
 
+Connect the reader to a power supply as described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation) and ensure that 50-60mA of current is being drawn from the 5V supply. One should also see an orange and yellow LED turn on when power is applied to the S.U.R.F.E.R., as shown in the picture to the right. Program the reader [FPGA](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Programming) and [MCU](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/MCU-Programming) if this has not been done already.
+
 <br clear="right"/>
 
-### Starting the S.U.R.F.E.R. Control App
+### Starting and Connecting the S.U.R.F.E.R. Control App
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG" alt="Start S.U.R.F.E.R. control app" width=30%>
 
-<br clear="right"/>
-
-### Connecting the App to the Reader
-
-<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
+Compile and install the S.U.R.F.E.R. control app to one's iOS device as described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/iOS-Programming) if one has not done so already. Start the app. The app should appear as to the right. Press the "Connect" button in the red rectangle to perform a Bluetooth LE pairing between the iOS device and the S.U.R.F.E.R.
 
 <br clear="right"/>
 
 ### Initializing the Reader
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
+
+After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear at to the right. Upon power-on reset, all-zero dummy EPC values are loaded into the reader. The app forces the reader to push these values back to the app, resulting in these all-zero values showing up in the EPC text fields in a green color (green indicates they are valid values on the S.U.R.F.E.R. itself). The console will report that it has received a state of 0 (meaning the S.U.R.F.E.R. is in the IDLE_UNCONFIGURED state) and is exiting the "Unknown" state. The app attempts to mirror the state of the S.U.R.F.E.R. MCU but when it cannot do this, it reverts to the "Unknown" state that is exclusive to the app. In order to configure the S.U.R.F.E.R., press the "Initialize" button in the red rectangle.
+
+<br clear="right"/>
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4_PostInitialize.PNG" alt="App after initializing" width=30%>
 

@@ -20,11 +20,11 @@ Select this file and press "Open". After doing this, the Quartus software should
 ![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Open_Project_3.png)
 
 ## Compiling Project
-![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_1.png)
+![Compile the Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_1.png)
 Once the S.U.R.F.E.R. project is loaded, compile it to generate the programming images to be loaded onto the FPGA itself.
 This is done by navigating to Processing -> Start Compilation in the top menu bar, as shown above.
 
-![Project File Loaded](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_2.png)
+![After the Compilation](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Screencap_Quartus_Compile_2.png)
 After a while, the compilation should successfully finish and the compilation report should read as above.
 Do watch for any warnings and errors in the message window. Some warnings are expected, but they are benign.
 

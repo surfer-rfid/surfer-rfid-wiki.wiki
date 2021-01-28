@@ -6,9 +6,9 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 
 blah blah blah
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
+<img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
 
-<br clear="right"/>
+<br clear="left"/>
 
 
 

@@ -84,5 +84,87 @@ State transitions are visible in the console window of the app. The states are a
 
 <br clear="right"/>
 
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4_PostInitialize.PNG" alt="App after initializing" width=30%>
 
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4A_PostInitPower.JPG" alt="Power draw after initializing" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step5_DeleteEPC.PNG" alt="Delete the Target EPC" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step6_PostSendBlankEPC.PNG" alt="Reader returns Empty EPC" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step7_PostInventory.PNG" alt="App after performing inventory" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step8_PostInventoryTags.PNG" alt="Tags View after performing inventory" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step9_PreProgramWriteEPC.PNG" alt="App prior to sending New EPC" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step10_PreProgramSentEPC.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step11_PostProgram.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step12_PostProgramTags.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step13_PostSearch.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step14_PostSearchTags.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step15_PostProgramTKP.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step16_PostKill.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step17_PostKillInventory.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step18_PostKillInventory2.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step19_PostReset.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step20_PostResetInit.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step21_Tracking.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step22_Tracking2.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step23_TrackingTags.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
 

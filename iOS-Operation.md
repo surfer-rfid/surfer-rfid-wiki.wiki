@@ -104,9 +104,13 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4A_PostInitPower.JPG" alt="Power draw after initializing" width=30%>
 
 <br clear="right"/>
+
+---
 
 ## Performing Inventory
 
@@ -116,11 +120,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### Sending a Blank EPC to the Reader
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step6_PostSendBlankEPC.PNG" alt="Reader returns Empty EPC" width=30%>
 
 <br clear="right"/>
+
+---
 
 ### After Inventory
 
@@ -128,11 +136,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### After Inventory - Tags View
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step8_PostInventoryTags.PNG" alt="Tags View after performing inventory" width=30%>
 
 <br clear="right"/>
+
+---
 
 ## Programming Tags
 
@@ -141,6 +153,7 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step9_PreProgramWriteEPC.PNG" alt="App prior to sending New EPC" width=30%>
 
 <br clear="right"/>
+---
 
 ### Sending the New EPC to the Reader
 
@@ -148,17 +161,23 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### After Programming
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step11_PostProgram.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
 
+---
+
 ### After Programming - Inventory Check
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step12_PostProgramTags.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
+---
 
 ## Search
 
@@ -168,11 +187,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### After Searching - Tags View
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step14_PostSearchTags.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
+---
 
 ## Killing Tags
 
@@ -182,11 +205,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### Killing the Tag
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step16_PostKill.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
+---
 
 ### Killing the Tag- Inventory Check #1
 
@@ -194,11 +221,14 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### Killing the Tag- Inventory Check #2
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step18_PostKillInventory2.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+---
 
 ## Resetting the Reader
 
@@ -208,11 +238,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### Reader Re-Initialize
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step20_PostResetInit.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
+---
 
 ## Tracking
 
@@ -222,11 +256,15 @@ After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear 
 
 <br clear="right"/>
 
+---
+
 ### End of Tracking
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step22_Tracking2.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
+---
 
 ### Tracking - Tags View
 

@@ -6,7 +6,12 @@ This page will document the operation of the iOS app which controls the S.U.R.F.
 
 <img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step0_AppOverview.PNG" alt="S.U.R.F.E.R. App Control Window" width=30%> 
 
-blah blah blah
+The S.U.R.F.E.R. control app appears as to the left. The major functional groupings of the interface are enclosed in rectangles of different color.
+- Red: Tags Button - This button leads to another view in which all recently red tags are displayed.
+- Orange: Administrative Actions - These buttons administer the reader.
+  - Connect/Disconnect: Makes a Bluetooth LE connection between the iOS device and the S.U.R.F.E.R. reader.
+  - Initialize: Configures the reader after a reset. This button is greyed out when the reader is configured.
+
 
 <br clear="left"/>
 

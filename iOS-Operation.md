@@ -66,7 +66,10 @@ State transitions are visible in the console window of the app. The states are a
 13. TRACK_APP_SPECD_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
 14. TRACK_LAST_INV_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
 
----
+## Reference Tag
+
+Currently to enable the phase difference of arrival (PDOA) ranging feature, a dummy EPC Gen 2 UHF RFID reference tag near the reader antenna is required.
+The EPC of this tag needs to be manually specified in the "m_dummytag_epc" variable in [rfidr_txradio.c in the MCU Firmware repository](https://github.com/surfer-rfid/MCU-Firmware/blob/main/rfidr_txradio.c). Currently this value is set to 0123456789abcdef89abcd16 and this will be seen in some of the following figures on this page. If one does not have an EPC Gen 2 tag with this EPC, one can change the m_dummytag_epc variable in rfidr_txradio.c or use the S.U.R.F.E.R. to program a new EPC Gen 2 tag with this EPC. Distance calibration of this tag is handled manually in the class [RFIDTagList.m in the iOS App repository](https://github.com/surfer-rfid/iOS-App/blob/main/SURFERControl/RFIDTagList.m)
 
 ## Starting up
 
@@ -141,6 +144,8 @@ After the "Send Target EPC" button is pressed, the reader pushes the blank EPC b
 ### After Inventory
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step7_PostInventory.PNG" alt="App after performing inventory" width=30%>
+
+After 
 
 <br clear="right"/>
 

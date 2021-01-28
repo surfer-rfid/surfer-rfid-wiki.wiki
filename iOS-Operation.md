@@ -44,6 +44,8 @@ The S.U.R.F.E.R. control app appears as to the right. The major functional group
 
 <br clear="right"/>
 
+---
+
 ## State Reference
 The S.U.R.F.E.R. firmware operates off of a state machine with numbered states.
 State transitions are visible in the console window of the app. The states are as follows:
@@ -64,6 +66,8 @@ State transitions are visible in the console window of the app. The states are a
 13. TRACK_APP_SPECD_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
 14. TRACK_LAST_INV_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
 
+---
+
 ## Starting up
 
 ### Powering on the Reader
@@ -74,6 +78,8 @@ Connect the reader to a power supply as described [here](https://github.com/surf
 
 <br clear="right"/>
 
+---
+
 ### Starting and Connecting the S.U.R.F.E.R. Control App
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG" alt="Start S.U.R.F.E.R. control app" width=30%>
@@ -82,6 +88,8 @@ Compile and install the S.U.R.F.E.R. control app to one's iOS device as describe
 
 <br clear="right"/>
 
+---
+
 ### Initializing the Reader
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
@@ -89,6 +97,8 @@ Compile and install the S.U.R.F.E.R. control app to one's iOS device as describe
 After pairing the S.U.R.F.E.R. and the iOS device, the app window should appear at to the right. Upon power-on reset, all-zero dummy EPC values are loaded into the reader. The app forces the reader to push these values back to the app, resulting in these all-zero values showing up in the EPC text fields in a green color (green indicates they are valid values on the S.U.R.F.E.R. itself). The console will report that it has received a state of 0 (meaning the S.U.R.F.E.R. is in the IDLE_UNCONFIGURED state) and is exiting the "Unknown" state. The app attempts to mirror the state of the S.U.R.F.E.R. MCU but when it cannot do this, it reverts to the "Unknown" state that is exclusive to the app. In order to configure the S.U.R.F.E.R., press the "Initialize" button in the red rectangle.
 
 <br clear="right"/>
+
+---
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step4_PostInitialize.PNG" alt="App after initializing" width=30%>
 

@@ -68,13 +68,17 @@ State transitions are visible in the console window of the app. The states are a
 
 ### Powering on the Reader
 
-<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.PNG" alt="Power on S.U.R.F.E.R. reader" width=30%>
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.JPG" alt="Power on S.U.R.F.E.R. reader" width=30%>
 
 <br clear="right"/>
+
+### Starting the S.U.R.F.E.R. Control App
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG" alt="Start S.U.R.F.E.R. control app" width=30%>
 
 <br clear="right"/>
+
+### Connecting the App to the Reader
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
 

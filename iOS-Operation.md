@@ -13,7 +13,7 @@ The S.U.R.F.E.R. control app appears as to the right. The major functional group
   - Connect/Disconnect: Makes a Bluetooth LE connection between the iOS device and the S.U.R.F.E.R. reader.
   - Initialize: Configures the reader after a reset. This button is greyed out when the reader is configured.
   - Test DTC: Enters a test mode in which the tunable microwave network can be tested.
-  - Reset: Performs a software reset of the MCU and FPGA. This button is greyed out when the reader is unconfigured.
+  - Reset: Performs a software reset of the SX1257 radio IC and FPGA. This button is greyed out when the reader is unconfigured.
   - Clear: Clears the console window.
   - App. Spec'd/Last Inv'd: Performs a UHF RFID operation on either the app specified target EPC or on the last EPC that was inventoried.
   - Get Wave: Retrieves raw I/Q data capture from onboard FPGA memory. Currently this does nothing.
@@ -44,8 +44,6 @@ The S.U.R.F.E.R. control app appears as to the right. The major functional group
 
 <br clear="right"/>
 
-
-
 ## State Reference
 The S.U.R.F.E.R. firmware operates off of a state machine with numbered states.
 State transitions are visible in the console window of the app. The states are as follows:
@@ -53,15 +51,34 @@ State transitions are visible in the console window of the app. The states are a
 0. IDLE_UNCONFIGURED: Reader isn't doing anything and has not been initialized.
 1. IDLE_CONFIGURED: Reader isn't doing anything and has been initialized.
 2. INITIALIZING: Reader is in the process of configuring itself.
-3. SEARCHING_APP_SPECD_TAG: Reader is searching for a particular tag with EPC specified in the 
+3. SEARCHING_APP_SPECD_TAG: Reader is searching for a particular tag with EPC specified in the Target EPC text field.
+4. SEARCHING_LAST_INV_TAG: Reader is searching for the last inventoried tag.
+5. INVENTORYING: Reader is performing inventory for tags matching the Target EPC mask.
+6. TESTING_DTC: A test state where the reader permits testing of its tunable microwave network. Press the relevant button again to exit the state.
+7. PROGRAMMING_APP_SPECD_TAG: Reader attempts to program the tag with EPC specified in the Target EPC text field with the New EPC.
+8. PROGRAMMING_LAST_INV_TAG: Reader attempts to program the last inventoried tag with the New EPC.
+9. RECOVERING_WAVEFORM_MEMORY: Pulls raw I/Q data capture from FPGA memory. Currently disabled.
+10. RESET_SX1257_AND_FPGA: Resets the radio IC and the FPGA.
+11. KILL_TAG: Reader attempts to kill the tag with EPC specified in the Target EPC text field.
+12. PROGRAMMING_KILL_PASSWD: Reader attempts to program a kill password to the tag with EPC specified in the Target EPC text field.
+13. TRACK_APP_SPECD_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
+14. TRACK_LAST_INV_TAG: Reader performs a continuous tracking operation on a set of tags. Press the relevant button again to exit the state.
 
 ## Starting up
 
 ### Powering on the Reader
 
-![Power on S.U.R.F.E.R. reader](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.PNG)
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step1_PowerOn.PNG" alt="Power on S.U.R.F.E.R. reader" width=30%>
 
-![Start S.U.R.F.E.R. control app](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG)
+<br clear="right"/>
 
-![App after connecting](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG)
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step2_StartApp.PNG" alt="Start S.U.R.F.E.R. control app" width=30%>
+
+<br clear="right"/>
+
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step3_PostConnect.PNG" alt="App after connecting" width=30%>
+
+<br clear="right"/>
+
+
 

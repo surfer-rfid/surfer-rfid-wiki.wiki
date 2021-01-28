@@ -39,7 +39,7 @@ If Xcode has been properly configured with an active Apple Developer account wit
 Once a valid Provisioning Profile is loaded, the "Signing & Capabilities" window should appear as above.
 One should be able to build the project and load it onto an iOS device.
 
-#Steps 6-9: Building and Installing the App
+# Steps 6-9: Building and Installing the App
 ![Start Xcode on Mac](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Programming/Step6_Build.png)
 To build the app, go to the menu at the top of the computer screen and select Product->Build, as shown above.
 

@@ -1,6 +1,6 @@
 # iOS Operation
 
-This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features.
+This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features. These tests were performed with a dipole antenna attached to the reader in a heavy multipath environment.
 
 ## The S.U.R.F.E.R. Control App Window
 
@@ -69,7 +69,7 @@ State transitions are visible in the console window of the app. The states are a
 ## Reference Tag
 
 Currently to enable the phase difference of arrival (PDOA) ranging feature, a dummy EPC Gen 2 UHF RFID reference tag near the reader antenna is required.
-The EPC of this tag needs to be manually specified in the "m_dummytag_epc" variable in [rfidr_txradio.c in the MCU Firmware repository](https://github.com/surfer-rfid/MCU-Firmware/blob/main/rfidr_txradio.c). Currently this value is set to 0123456789abcdef89abcd16 and this will be seen in some of the following figures on this page. If one does not have an EPC Gen 2 tag with this EPC, one can change the m_dummytag_epc variable in rfidr_txradio.c or use the S.U.R.F.E.R. to program a new EPC Gen 2 tag with this EPC. Distance calibration of this tag is handled manually in the class [RFIDTagList.m in the iOS App repository](https://github.com/surfer-rfid/iOS-App/blob/main/SURFERControl/RFIDTagList.m)
+The EPC of this tag needs to be manually specified in the "m_dummytag_epc" variable in [rfidr_txradio.c in the MCU Firmware repository](https://github.com/surfer-rfid/MCU-Firmware/blob/main/rfidr_txradio.c). Currently this value is set to 0123456789abcdef89abcd16 and this will be seen in some of the following figures on this page. If one does not have an EPC Gen 2 tag with this EPC, one can change the m_dummytag_epc variable in rfidr_txradio.c or use the S.U.R.F.E.R. to program a new EPC Gen 2 tag with this EPC. Distance calibration of this tag is handled manually in the class [RFIDTagList.m in the iOS App repository](https://github.com/surfer-rfid/iOS-App/blob/main/SURFERControl/RFIDTagList.m).
 
 ## Starting up
 
@@ -145,7 +145,7 @@ After the "Send Target EPC" button is pressed, the reader pushes the blank EPC b
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step7_PostInventory.PNG" alt="App after performing inventory" width=30%>
 
-After 
+After performing inventory, the S.U.R.F.E.R. app appears as to the right. In this case, two tags were found during inventory, the reference tag for PDOA and another tag being held up about 1.5m from the reader. In order to get more information about the tags that were read, press the "Tags" button in the upper left of the window that is highlighted by a red rectangle.
 
 <br clear="right"/>
 
@@ -154,6 +154,8 @@ After
 ### After Inventory - Tags View
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step8_PostInventoryTags.PNG" alt="Tags View after performing inventory" width=30%>
+
+Pressing the "Tags" button opens the Tags View Controller which displays a list of all of the tags the S.U.R.F.E.R. has recently read. This view can be cleared using the "Clear" button in the upper left, or dismissed using the "Done" button in the upper right. Even more information about each tag can be obtained by pressing on each table view entry. Note that the tag ranges are "Invalid". Tag range information is only computed during a "Search" or "Track" operation. Note again that the tag used for PDOA calibration appears in this list. At some point soon, we will fix this issue and exclude this tag from inventory operations. Dismiss this view by pressing the "Done" button.
 
 <br clear="right"/>
 
@@ -165,12 +167,16 @@ After
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step9_PreProgramWriteEPC.PNG" alt="App prior to sending New EPC" width=30%>
 
+Next, we will program the tag ad5718014c71297f7f9000f6 from the last inventory operation. Since it was the last tag to be inventoried, it can be accessed using the "Last Inv." option. We invoke this option by pressing the "App. Spec'd/Last Inv'd." button in the app window. When this happens, the "App. Spec'd/Last Inv'd." button will turn red, as well as the operations that are affected by this change. After pressing this button, edit the New EPC field to read "ABCDEFABCDEFABCDEFABCDEF". This text will be red until the "Send New EPC" button is pressed to send this information over to the S.U.R.F.E.R. reader and the confirmation is pushed back to the app.
+
 <br clear="right"/>
 ---
 
 ### Sending the New EPC to the Reader
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step10_PreProgramSentEPC.PNG" alt="App after connecting" width=30%>
+
+Once the New EPC confirmation is pushed back to the app from the S.U.R.F.E.R., the new EPC text will turn green, as shown to the right in the red rectangle. Once this has happened, press the "Program" button in the orange rectangle.
 
 <br clear="right"/>
 
@@ -180,6 +186,8 @@ After
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step11_PostProgram.PNG" alt="App after connecting" width=30%>
 
+After the programming operation completes, the app window should appear as to the right. In this case, the first search for the tag to be programmed failed. This can occasionally happen if the environment around the reader changes over time or a frequency hop occurs and TX cancellation convergence takes too long. In any event, the next program trial is successful. While the EPC readback from the newly programmed tag failed, this is not indicative of programming failure. One will also note that the console window displays a transition into state 8, "PROGRAMMING_LAST_INV_TAG". In order to confirm that the programming was successful, we next perform an Inventory by pressing the "Inventory" button to see if a tag with the new EPC can be read.
+
 <br clear="right"/>
 
 ---
@@ -188,15 +196,21 @@ After
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step12_PostProgramTags.PNG" alt="App after connecting" width=30%>
 
+As shown in the figure to the right, the new tag EPC is read during the inventory. Note the new inventory time of 12:24:57AM in the orange rectangles. Also note that the old tag EPC is present but has not been updated. This means it was not read in the new inventory and is probably not present (in reality, it is not). This old tag EPC will remain in the tag list until the tag list is cleared.
+
 <br clear="right"/>
 
 ---
 
 ## Search
 
+The "Search" operation is a targeted operation that was originally intended for use in a home/personal application in which the user is searching for a particular tag. The intent in this operation is to supply a unique 12B EPC in the "Target EPC" field so that only the targeted tag will reply to queries. Then during EPC Gen 2 UHF RFID operations, the Query Q will be set to 0 so this tag will respond to the reader immediately when queried. In this case, we perform the "Search" operation on the newly programmed tag by entering the new EPC into the "Target EPC" field and pushing it to the reader then by pressing "Search"
+
 ### After Searching
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step13_PostSearch.PNG" alt="App after connecting" width=30%>
+
+The results of the successful "Search" operation are shown to the right. As one can see, state 3, "SEARCHING_APP_SPECD_TAG" is entered. The console displays quite a bit of diagnostic information pertaining to the frequencies being hopped to and received complex signal levels. During search, both the calibration tag and tag to be searched are interrogated. The calibration tag is used as a ranging reference for the PDOA ranging technique. In order to see more results from the search, press the "Tags" button in the upper left corner of the app in the orange rectangle.
 
 <br clear="right"/>
 
@@ -206,15 +220,21 @@ After
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step14_PostSearchTags.PNG" alt="App after connecting" width=30%>
 
+As shown in the figure to the right, the searched-for tag has been interrogated again at 12:25AM. This time, however, a PDOA range of 2.7m is computed. While this range is in the right ballpark of the actual range, right now we are seeing typical errors of +/-1m on the PDOA ranging.
+
 <br clear="right"/>
 
 ---
 
 ## Killing Tags
 
+An important feature of UHF RFID readers is the ability to kill tags. For example, this is useful in a retail setting in which tags attached to a purchased item should be permanently disabled. In this exercise, we will kill the tag with EPC "ABCDEFABCDEFABCDEFABCDEF" that we were working with previously.
+
 ### Programming the Kill Password
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step15_PostProgramTKP.PNG" alt="App after connecting" width=30%>
+
+Prior to killing the tag, the tag kill password must be set.  This is done as shown to the right by entering the EPC of the tag to be killed in the "Target EPC" text field and pressing the "Prog. TKP" button. In this case, state 12 is entered and successfully exited. To kill the tag, press the "Kill Tag" button in the blue rectangle.
 
 <br clear="right"/>
 
@@ -223,6 +243,8 @@ After
 ### Killing the Tag
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step16_PostKill.PNG" alt="App after connecting" width=30%>
+
+After pressing the kill button, the tag is killed, as shown to the right. Note that "Prog. Pass" is displayed in the console window since the kill operation uses a core function common to other programming options. Also note that state 11 is entered, which corresponds to the kill state. After killing the tag, we need to run an inventory operation to confirm that the tag was indeed killed. To do this, press the inventory button with the Target EPC unchanged. If the tag was killed or our of range, no tags should be detected during this next inventory.
 
 <br clear="right"/>
 

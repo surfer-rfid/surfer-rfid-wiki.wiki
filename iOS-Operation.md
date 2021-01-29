@@ -1,7 +1,3 @@
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-
 # iOS Operation
 
 This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features. These tests were performed with a dipole antenna attached to the reader in a heavy multipath environment.
@@ -259,7 +255,7 @@ After pressing the kill button, the tag is killed, as shown to the right. Note t
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step17_PostKillInventory.PNG" alt="App after connecting" width=30%>
 
-As shown on 
+As shown in the figure to the right, an inventory searching for the tag of interest indeed yields zero tags. To be super sure, though, we're going to enter in the Empty EPC into the Target EPC and ensure that the only tag we can find is the calibration reference tag.
 
 <br clear="right"/>
 
@@ -268,6 +264,8 @@ As shown on
 ### Killing the Tag- Inventory Check #2
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step18_PostKillInventory2.PNG" alt="App after connecting" width=30%>
+
+In the figure to the right, we perform another inventory with the Empty EPC and, as expected, only find the one calibration reference tag. This is further proof that we have indeed killed the tag that we were intending to.
 
 <br clear="right"/>
 
@@ -279,6 +277,8 @@ As shown on
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step19_PostReset.PNG" alt="App after connecting" width=30%>
 
+The SX1257 radio transceiver ASIC and FPGA can be reset by pressing the "Reset" button in the top right of the app window. This results in the MCU asserting the active low reset signal on the pins of the SX1257 chip and the FPGA. As one can see on the right, state 10 (RESET) is entered and state 0 (IDLE_UNCONFIGURED) is exited to. One can note that most operations typically available in the app are greyed out and unavailable.
+
 <br clear="right"/>
 
 ---
@@ -287,15 +287,21 @@ As shown on
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step20_PostResetInit.PNG" alt="App after connecting" width=30%>
 
+To make all of the reader operations available again, it must be re-initialized. This is done by pressing the "Initialize" button, with the result shown to the right.
+
 <br clear="right"/>
 
 ---
 
 ## Tracking
 
+Tracking is a new operation added to the S.U.R.F.E.R. and is probably the most complicated one. As such, it will probably get some fine tuning as more users experiment with this feature. The purpose of tracking is to read a set of tags as quickly as possible to get updated RSSI and PDOA information which can then be used to infer where and how the tags are being used. For each frequency hop, the tracking routine interrogates the calibration reference tags, then uses this reference to compute the PDOA ranging result on all of the tags being tracked.
+
 ### Start of Tracking
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step21_Tracking.PNG" alt="App after connecting" width=30%>
+
+For the exercise, as shown to the right, we target a partial EPC mask that is 6B long as shown in the red rectangle. After the EPC mask is entered, one can press the "Track" button to start the tracking routine. For this particular experiment, the tags to be tracked exist on a piece of cardboard about 1.5m away from the reader. There are 25 tags matching the mask in question and 25 tags not matching this mask on the cardboard. Prior to the main tracking loop being entered, an inventory is performed to get an idea of how many tags to be tracked are in the area. The tracking routine then uses this information to try to set the parameters of the the tracking loop in an optimal fashion. Often, inventory misses a tag or two in a heavy multipath environment, which is why only 24 out of 25 tags are found. For the purposes of tracking, however, missing this one tag does not preclude the tag being caught by the tracking operation later. In the window to the right, one can see a number of fails all in a row. This happens at a few frequencies during PDOA ranging calibration and we haven't had a chance to dig into this further at the moment. This fail-at-a-frequency despite the calibration tag being so close may be due to a multipath null at that frequency. However, as seen at the bottom of the window to the right, the routine recovers despite these failures.
 
 <br clear="right"/>
 
@@ -305,13 +311,17 @@ As shown on
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step22_Tracking2.PNG" alt="App after connecting" width=30%>
 
+The tracking routine continues until the "Track" button is pressed again. When this happens, the tracking routine concludes, as shown to the right. As we can see, we see no more calibration failures, and 233 successful tag reads were computed over the course of 8 loops. The tracking state is successfully exited back to state 1, "IDLE_CONFIGURED". During or after tracking, the "Tags" view can be opened to see the tag information update in real time.
+
 <br clear="right"/>
 
 ---
 
 ### Tracking - Tags View
 
-<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step23_TrackingTags.PNG" alt="App after connecting" width=30%>
+<img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step23_TrackingTags.PNG" alt="Tracking - Tags View" width=30%>
+
+The "Tags" view after the tracking operation is shut down appears as to the right. One can see that all of the tags that were read match the prescribed mask. PDOA ranging produces acceptable results for some of the tags. Some of the tag results show an excessively large range. This is due to the fact that for a given frequency hop, only some range values from 0m to, in our case, 24.9m can be resolved. Any computed ranges outside of this window will alias back into this window. Here, the computed ranges of tags 0, 6, and 12 are actually negative but alias to the larger value. Debugging this behavior is an ongoing concern.
 
 <br clear="right"/>
 

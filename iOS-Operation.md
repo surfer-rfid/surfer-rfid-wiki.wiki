@@ -1,3 +1,7 @@
+##### Table of Contents  
+[Headers](#headers)  
+[Emphasis](#emphasis)  
+
 # iOS Operation
 
 This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features. These tests were performed with a dipole antenna attached to the reader in a heavy multipath environment.
@@ -254,6 +258,8 @@ After pressing the kill button, the tag is killed, as shown to the right. Note t
 ### Killing the Tag- Inventory Check #1
 
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step17_PostKillInventory.PNG" alt="App after connecting" width=30%>
+
+As shown on 
 
 <br clear="right"/>
 

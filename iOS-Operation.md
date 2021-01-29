@@ -170,6 +170,7 @@ Pressing the "Tags" button opens the Tags View Controller which displays a list 
 Next, we will program the tag ad5718014c71297f7f9000f6 from the last inventory operation. Since it was the last tag to be inventoried, it can be accessed using the "Last Inv." option. We invoke this option by pressing the "App. Spec'd/Last Inv'd." button in the app window. When this happens, the "App. Spec'd/Last Inv'd." button will turn red, as well as the operations that are affected by this change. After pressing this button, edit the New EPC field to read "ABCDEFABCDEFABCDEFABCDEF". This text will be red until the "Send New EPC" button is pressed to send this information over to the S.U.R.F.E.R. reader and the confirmation is pushed back to the app.
 
 <br clear="right"/>
+
 ---
 
 ### Sending the New EPC to the Reader
@@ -263,6 +264,7 @@ After pressing the kill button, the tag is killed, as shown to the right. Note t
 <img align="right" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/iOS_Operation/Step18_PostKillInventory2.PNG" alt="App after connecting" width=30%>
 
 <br clear="right"/>
+
 ---
 
 ## Resetting the Reader

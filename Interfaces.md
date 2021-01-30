@@ -12,7 +12,8 @@ Counterclockwise around the reader, these interfaces are:
   - Typically, the 6" cable and antenna have been connected to this port during development.
 - Antenna Port 1: The "alternate" or "diversity" antenna port. 
   - Typically, a 50 Ohm coaxial load has been connected to this port during development.
-- TMN Measurement Port: A port available for vector network analyzer characterization of the TMN(Tunable Microwave Network).
+- TMN Measurement Port: A port available for vector network analyzer characterization of the TMN.
+  - TMN stands for Tunable Microwave Network (read the publications for more details).
   - The Tunable Microwave Network is the circuit which permits transmit leakage cancellation.
 - TMN Debug Header: A header to connect the TMN control signals to a logic analyzer.
 - FPGA Debug Header: A header to connect the high-speed radio/FPGA signals to a logic analyzer.

@@ -18,7 +18,7 @@ Counterclockwise around the reader, these interfaces are:
 - FPGA Debug Header: A header to connect the high-speed radio/FPGA signals to a logic analyzer.
 - FPGA JTAG Programming Header: A header to connect the USB Blaster II FPGA programmer to the S.U.R.F.E.R. PCB.
 - USB 5V Micro B Charging/Power Port: Accepts a USB Micro-B connector for powering or charging the S.U.R.F.E.R.
-- JST LiPo Battery Connector: Not tested! But in prinicple permits the S.U.R.F.E.R. to be run from a LiPo battery.
+- JST LiPo Battery Connector: Not tested! But in principle permits the S.U.R.F.E.R. to be run from a LiPo battery.
 - MCU Programming Header: A 4-pin connector which permits 2-wire programming over a J-Link interface.
 - SPI Debug Header: A header for examining SPI traffic between the MCU and FPGA.
 

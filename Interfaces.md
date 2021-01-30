@@ -8,8 +8,10 @@ The top level of the S.U.R.F.E.R. layout is shown above.
 The important external interfaces to the S.U.R.F.E.R. PCB are annotated.
 Counterclockwise around the reader, these interfaces are:
 
-- Antenna Port 0: The "main" antenna port. Typically, the 6" cable and antenna have been connected to this port during development.
-- Antenna Port 1: The "alternate" antenna port. Typically, a 50 Ohm coaxial load has been connected to this port during development.
+- Antenna Port 0: The "main" antenna port. 
+  - Typically, the 6" cable and antenna have been connected to this port during development.
+- Antenna Port 1: The "alternate" or "diversity" antenna port. 
+  - Typically, a 50 Ohm coaxial load has been connected to this port during development.
 - TMN Measurement Port: A port available for vector network analyzer characterization of the TMN(Tunable Microwave Network).
   - The Tunable Microwave Network is the circuit which permits transmit leakage cancellation.
 - TMN Debug Header: A header to connect the TMN control signals to a logic analyzer.

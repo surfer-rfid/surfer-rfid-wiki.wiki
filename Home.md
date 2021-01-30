@@ -48,5 +48,9 @@ structure offered by Github's Wiki.
 - [Publications and Whitepapers](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-and-Whitepapers): Some peer-reviewed and some not-peer-reviewed official publications.
 - [Future Work](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Future-Work): Things we hope to do in the future.
 
+## Contact
+- The S.U.R.F.E.R. program was initiated and is currently maintained by [Superlative Semiconductor LLC](http://www.super-semi.com).
+- For inquiries regarding the S.U.R.F.E.R. program, please send emails [here](mailto:surfer@super-semi.com).
+
 
 

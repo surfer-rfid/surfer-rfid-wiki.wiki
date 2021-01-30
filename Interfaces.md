@@ -111,14 +111,14 @@ The two headers above are used to program the MCU and monitor SPI traffic betwee
 The 4-pin header is used to program the MCU, as has been discussed elsewhere in this Wiki.
 The 8-pin SPI header can be probed with a logic analyzer to determine which commands are being sent to the FPGA.
 
-SPI_PCLK: SPI Clock for MCU <-> FPGA traffic.
-SPI_NPS: SPI peripheral select for framing traffic to the FPGA.
-SPI_CIPO: SPI data from FPGA to MCU (Controller In, Peripheral Out).
-SPI_COPI: SPI data from MCU to FPGA (Controller Out, Peripheral In).
-VDD: 3.0V - used to inform the JLINK programmer that the MCU logic level is 3.0V.
-(BTLE_)SWDIO: JLINK 2-wire interface data line.
-(BTLE_)SWCLK: JLINK 2-wire interface clock line.
-GND: Ground
+- SPI_PCLK: SPI Clock for MCU <-> FPGA traffic.
+- SPI_NPS: SPI peripheral select for framing traffic to the FPGA.
+- SPI_CIPO: SPI data from FPGA to MCU (Controller In, Peripheral Out).
+- SPI_COPI: SPI data from MCU to FPGA (Controller Out, Peripheral In).
+- VDD: 3.0V - used to inform the JLINK programmer that the MCU logic level is 3.0V.
+- (BTLE_)SWDIO: JLINK 2-wire interface data line.
+- (BTLE_)SWCLK: JLINK 2-wire interface clock line.
+- GND: Ground
 
 ## MCU Programming Adapter Board
 

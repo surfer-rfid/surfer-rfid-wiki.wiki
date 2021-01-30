@@ -90,7 +90,7 @@ The S.U.R.F.E.R. board only exposes the 4 pins required to operate the J-Link
 two-wire interface: VDD, SWDIO, SWCLK, and GND. If the J-Link programmer that one
 has does not natively expose this two-wire interface, an adapter board is required.
 The adapter board used during S.U.R.F.E.R. development is a custom board whose source
-is located here (NOTE: NEED TO ADD LINK AND UPLOAD FILES).
+is located [here](https://github.com/surfer-rfid/PCB-JLINK-Adapter).
 
 ## J-Link 10-Pin Programmer Cable
 In the case of the S.U.R.F.E.R. setup, this cable goes between the J-Link Lite and the 
@@ -125,12 +125,11 @@ One will need an iPhone or iPad to control the S.U.R.F.E.R.
 
 ## S.U.R.F.E.R. Reader
 Of course, one will need the S.U.R.F.E.R. reader itself. Currently this device is not publicly
-available, but can be manufactured using the source materials here (ADD LINK TO REPO).
+available, but can be manufactured using the source materials [here](https://github.com/surfer-rfid/PCB).
 
 ## Buffer Board (optional)
 Very high impedance buffers are used on a small PCB to buffer the I/Q RX and CLK signals to capture
-data being received by the flexible transceiver ASIC. The design of this PCB is located here
-(ADD LINK).
+data being received by the flexible transceiver ASIC. The design of this PCB is located [here](https://github.com/surfer-rfid/PCB-RX-IQ-Buffer).
 
 ## Logic Analyzer (optional)
 Use of a logic analyzer is indispensable for debugging operation of the S.U.R.F.E.R.

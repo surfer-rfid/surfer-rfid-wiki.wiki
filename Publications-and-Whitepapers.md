@@ -1,1 +1,0 @@
-#Publications and whitepapers regarding the S.U.R.F.E.R. project.

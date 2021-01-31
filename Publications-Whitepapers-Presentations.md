@@ -39,7 +39,7 @@ The S.U.R.F.E.R. project was also described and demonstrated live at the 2018 IE
 
 [<img align="left" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Pubs_WPs_Presentations/IMS_2019_Workshop_Pres.png" width=20%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/SURFER_RFIDIMSPresentation.pdf)
 
-Following the presentations at the 2018 IEEE International Conference on RFID, the S.U.R.F.E.R. project was invited to present at the Monday workshop on RFID at IMS 2019. The S.U.R.F.E.R. project was again demonstrated live in front of the audience as part of a roundtable discussion. This presentation covers a more detail on some of the key FPGA digital circuits than the 2018 IEEE RFID papers.
+Following the presentations at the 2018 IEEE International Conference on RFID, the S.U.R.F.E.R. project was invited to present at the Monday workshop on RFID at IMS 2019. The S.U.R.F.E.R. project was again demonstrated live in front of the audience as part of a roundtable discussion. This presentation covers more detail on some of the key FPGA digital circuits than the 2018 IEEE RFID papers.
 
 <br clear="left"/>
 
@@ -52,7 +52,7 @@ Following the presentations at the 2018 IEEE International Conference on RFID, t
 [<img align="left" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Pubs_WPs_Presentations/RSSI_Paper_2019_Cover.png" width=20%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/RFID_RSSI_Math_Latex.pdf)
 
 Following previous presentations, the S.U.R.F.E.R. project began to receive requests for collaborations. 
-In order to support these efforts, a mathematical study was performed to determine how the RSSI and phase angle of the received UHF RFID tag backscatter signal should be computed. In addition, error statistics of the RSSI and phase angle estimates are computed in this whitepaper. 
+In order to support these efforts, a mathematical study was performed to determine how the RSSI and phase angle of the received UHF RFID tag backscatter signal should be computed. In addition, error statistics of the RSSI and phase angle estimates are computed in this whitepaper.
 
 <br clear="left"/>
 

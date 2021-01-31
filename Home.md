@@ -45,7 +45,7 @@ structure offered by Github's Wiki.
 
 ## Miscellaneous
 - [Demos](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Demos): Interesting demonstrations of the S.U.R.F.E.R. reader.
-- [Publications and Whitepapers](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-and-Whitepapers): Some peer-reviewed and some not-peer-reviewed official publications.
+- [Publications/Whitepapers/Presentations](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations): Some peer-reviewed and some not-peer-reviewed official publications.
 - [Future Work](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Future-Work): Things we hope to do in the future.
 
 ## Contact

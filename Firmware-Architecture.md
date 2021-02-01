@@ -1,1 +1,3 @@
-#Page describing the MCU firmware architecture of the S.U.R.F.E.R.
+# Firmware Architecture
+
+This page is under construction and is expected to be filled out prior to 3/1/2021.

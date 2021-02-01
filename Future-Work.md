@@ -71,5 +71,9 @@ The last time we checked, the hardware hooks are in place for the S.U.R.F.E.R. t
 reflashed over the BTLE interface. Implementing this will be a lot of work for little reward in a 
 research or hobby setting, however.
 
+## Onboard PDOA Reference Tags
 
+How to best do this is still under consideration. There do exist SMT tag ICs that can be assembled 
+onto the PCB and coupled into the transmission lines going to the antenna ports, so it seems as if this 
+can be easily done.
 

@@ -11,4 +11,16 @@ center of the diagram above. The main.c file, depicted on the left of the diagra
 aspects of the MCU, including the Bluetooth Low Energy communications stack, and then goes to sleep until a 
 prompt from the BTLE central. Several function libraries, depicted on the right of the diagram above, exist 
 to implement drivers of varying abstraction. The function libraries are built on the Nordic Semiconductor SDK
-v8.0, the necessary components of which are kept in the /components directory of the firmware repository. 
+v8.0, the necessary components of which are kept in the /components directory of the firmware repository.
+
+---
+
+## Operation of Firmware
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Firmware_Architecture/ReaderInventoryOperation020321.png" alt="S.U.R.F.E.R. Firmware Operation" width=60%>
+
+How the firmware interacts with the complete S.U.R.F.E.R. system can be depicted as in the diagram above.
+
+<br clear="right"/>
+
+---

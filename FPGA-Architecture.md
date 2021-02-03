@@ -86,7 +86,7 @@ When arranged in a hierarchical fashion, the files found in the [FPGA repository
 functions that were broken out into their own file to either control or more easily visualize their FPGA resource usage.
 
 ### Top Level
-- rfidr_top_e144_c8g.v(1): Top Level.
+- **rfidr_top_e144_c8g.v**(1): Top Level.
 
 ### Receive (RX)
 - **rxchain.v**: Encapsulates (2)(3)(4).

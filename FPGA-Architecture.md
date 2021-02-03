@@ -89,9 +89,9 @@ functions that were broken out into their own file to either control or more eas
 - rfidr_top_e144_c8g.v(1): Top Level.
 
 ### Receive (RX)
-- rxchain.v: Encapsulates (2)(3)(4).
-- cic_8.v(2): Cascaded integrator-comb filter and decimation by 8, as described above.
-- dec_128.v(3): Very low pass filter and decimation by 128, as described above.
+- **rxchain.v**: Encapsulates (2)(3)(4).
+- **cic_8.v**(2): Cascaded integrator-comb filter and decimation by 8, as described above.
+- **dec_128.v**(3): Very low pass filter and decimation by 128, as described above.
 - chnl_filt.v(4): Channel filter, as described above.
 - chnl_filt_dfii.v: A direct-form II implementation of a second-order resonator for the channel filter.
 - chnl_filt_dfii_onemult.v: A direct-form II implementation of the other second-order resonator for the channel filter.

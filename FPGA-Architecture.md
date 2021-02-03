@@ -79,7 +79,24 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 
 ## FPGA Verilog Codebase Hierarchy
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGAHierarchyVertical020221.png" alt="S.U.R.F.E.R. FPGA Verilog Codebase Hierarchy" width=50%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGAHierarchyVertical020221.png" alt="S.U.R.F.E.R. FPGA Verilog Codebase Hierarchy" width=50%>
+
+When arranged in a hierarchical fashion, the files found in the [FPGA repository](https://github.com/surfer-rfid/FPGA) can be considered as in the diagram to the right. Some of these files correspond exactly to the blocks shown in the top-level diagram at the top of these page. These files are numbered with the same numbers of their corresponding block in the top-level diagram.
+
+- rfidr_top_e144_c8g.v(1): Top Level.
+- rxchain.v: Encapsulates (2)(3)(4).
+- cic_8.v(2): Cascaded integrator-comb filter and decimation by 8, as described above.
+- dec_128.v(3): Very low pass filter and decimation by 128, as described above.
+- chnl_filt.v(4): Channel filter, as described above.
+- chnl_filt_dfii.v: A direct-form II implementation of a second-order resonator for the channel filter.
+- chnl_filt_dfii_onemult.v: A direct-form II implementation of the other second-order resonator for the channel filter.
+- cdr_top.v(5): Clock and data recovery, as described above.
+- clk_rcvy.v: A PLL-based clock and data recovery circuit.
+- cr_phase_det.v: The phase detector of the clock recovery circuit.
+- cr_period_sdm.v: The sigma-delta-based period dithering circuit of the clock recovery system.
+- cr_freq_det.v: The frequency detector of the clock recovery circuit.
+- data_rcvy.v: The data recovery circuit, as described above.
+- 
 
 <br clear="right"/>
 

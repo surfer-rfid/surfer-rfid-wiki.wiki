@@ -29,4 +29,4 @@ The window shown above should open up. Navigate to File->Open Project.
 Navigate to the project *.pro file. In the case of the main PCB, this file is called RFIDr_Open_Top.pro.
 
 ## Step 3: Project Should be Open
-![Open Kicad Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Step2_Kicad.png)
+![Open Kicad Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Step3_Kicad.png)

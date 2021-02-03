@@ -51,7 +51,29 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 
 ### FPGA Management Circuit Overview
 
+- Block (13): Clock and Reset Management
+  - Performs clock division and buffering.
+  - Converts asynchronous resets into resets with timed deasserts.
+- Block (14): Radio FSM
+  - Finite state machine that controls the radio during intervals with limited turnaround time.
+  - Executes a set of UHF RFID reader commands and receives tag data, then passes control back to the MCU.
+- Block (15): Radio SRAM
+  - Contains received packet data and instructions for transmit waveforms.
+  - Is shared between TX Gen. and Data Recovery blocks.
+- Block (16): FPGA FSM
+  - A small finite state machine that manages movements into and out of the mode in which the Radio FSM controls the S.U.R.F.E.R. RFID radio.
 
+### SPI Circuit Overview
+
+- Block (7): SPI Controller
+  - An onboard SPI controller which drives the SX1257 radio IC and the digitally tunable capacitors.
+  - This controller is driven by the TX cancel block or the MCU through the SPI pass-thru.
+- Block (8): SPI Pass-Thru
+  - Not a real block, more of an abstraction.
+  - This feature permits the MCU SPI to access the SX1257 radio IC SPI interface.
+- Block (9): SPI Peripheral
+  - The main control interface of the FPGA as seen by the MCU.
+  - The MCU writes to different registers in the FPGA using this interface to effect various state changes in the FPGA.
 
 ---
 

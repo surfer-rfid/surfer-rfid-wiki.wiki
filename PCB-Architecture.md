@@ -2,7 +2,7 @@
 
 ## PCB Top Level
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/Reader_Top_Level_Schematics_020221.png" alt="S.U.R.F.E.R. PCB Top Level Conceptual">
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/Reader_Top_Level_Schematics_020221.png" alt="S.U.R.F.E.R. PCB Top Level Conceptual" width=75%>
 
 Conceptually, the top level of the reader PCB can be depicted as above. We will use the number/color scheme in the above figure to relate the functional areas of the PCB design to specific schematics.
 

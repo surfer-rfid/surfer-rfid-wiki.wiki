@@ -12,4 +12,8 @@ In the coming weeks (as of 2/3/2021), documentation on the Verilog sub-blocks wi
 
 ## FPGA Verilog Codebase Hierarchy
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGAHierarchyVertical020221.png" alt="S.U.R.F.E.R. FPGA Verilog Codebase Hierarchy" width=70%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGAHierarchyVertical020221.png" alt="S.U.R.F.E.R. FPGA Verilog Codebase Hierarchy" width=50%> 
+
+<br clear="right"/>
+
+---

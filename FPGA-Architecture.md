@@ -1,6 +1,8 @@
 # FPGA Architecture
 
-This page is under construction and is expected to be filled out prior to 3/1/2021.
-For more information on this topic in the meantime, please visit the 
-[Publications](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations) 
-section of the wiki.
+This page will document the high-level architecture of the FPGA and relate it to the Verilog codebase hierarchy.
+Since the source codebase appears as just a flat list of filenames, some documentation on its structure is required to facilitate understanding.
+
+## The S.U.R.F.E.R. Control App Window
+
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGATopLevel020221.png" alt="S.U.R.F.E.R. FPGA Image Top Level"> 

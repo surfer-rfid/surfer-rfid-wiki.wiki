@@ -3,6 +3,16 @@
 This page describes future work that we would like to do on the S.U.R.F.E.R. project.
 It's unclear whether any of this will get done, but we do have it in mind!
 
+## Post Verilog Testbenches
+
+Testbenches exist for all of the Verilog code, but they are sorely out of date.
+These will get posted one way or another at some point.
+
+## Post Matlab/Octave System Design Files and Diagnostic Utilities
+
+Top-level system modeling for the S.U.R.F.E.R. exists in Matlab/Octave along with some diagnostic utilities.
+These need to be cleaned up and released at some point soon.
+
 ## Bluetooth LE 5
 
 Currently the NRF51822 combo MCU/BLTE radio on the S.U.R.F.E.R. uses Bluetooth LE 4.0.

@@ -31,6 +31,7 @@ structure offered by Github's Wiki.
 - [MCU Programming](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/MCU-Programming): How to setup the MCU development environment and program the MCU.
 - [FPGA Programming](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Programming): How to setup the FPGA development environment and program the MCU.
 - [iOS Programming](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/iOS-Programming): How to setup the iOS development environment and program the MCU.
+- [PCB Editing](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/PCB-Editing): How to open the PCB design files in Kicad.
 
 ## Operation
 - [Features](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Features): Brief list of features of the S.U.R.F.E.R.

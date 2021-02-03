@@ -17,7 +17,7 @@ v8.0, the necessary components of which are kept in the /components directory of
 
 ## Operation of Firmware
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Firmware_Architecture/ReaderInventoryOperation020321.png" alt="S.U.R.F.E.R. Firmware Operation" width=60%>
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Firmware_Architecture/ReaderInventoryOperation020321.png" alt="S.U.R.F.E.R. Firmware Operation" width=40%>
 
 How the firmware interacts with the complete S.U.R.F.E.R. system can be depicted as in the diagram above.
 

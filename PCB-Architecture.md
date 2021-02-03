@@ -4,13 +4,52 @@
 
 <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/Reader_Top_Level_Schematics_020221.png" alt="S.U.R.F.E.R. PCB Top Level Conceptual">
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/PCBTopLevelNoNames020121.png" alt="S.U.R.F.E.R. PCB Top Level">
+Conceptually, the top level of the reader PCB can be depicted as above. We will use the number/color scheme in the above figure to relate the functional areas of the PCB design to specific schematics.
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/PCBTopLevelSchemNames020121.png" alt="S.U.R.F.E.R. PCB Top Level Annotated">
+- Section 1: Power Management Unit
+  - This section takes power from a battery or 5V USB Micro-B Connector and generates a series of voltage rails used to power other circuits on the PCB.
+- Section 2: MCU and BTLE (Microcontroller Unit and Bluetooth Low Energy)
+  - This section is centered around the MCU/BTLE combo ASIC used as the main "intelligence" on the board.
+  - In addition, this functional area contains the BTLE antenna, some switches, buffer opamps, and other miscellaneous circuits.
+- Section 3: FPGA
+  - This section is centered around the FPGA which conducts high-speed digital baseband operations.
+  - This section consists of the FPGA, programming headers, decoupling capacitors, and a programming multiplexer.
+- Section 4: SDR
+  - This section contains the SX1257 flexible radio IC that is needed to make a software-defined radio.
+  - This section also contains oscillators, crystals, decoupling components, and other circuits.
+- Section 5: Power Amplifier
+  - This section centers around the 1W power amplifier (PA) required to maximize the reader range.
+  - It also contains an enable switch to the PA and an output power detector.
+- Section 6: Tunable Microwave Network (TMN)
+  - This section contains the TMN, which is the centerpiece of the transmit leakage cancellation system.
+  - The TMN is comprised of 4 digitally tunable capacitors (DTC) plus other passive circuit elements which provide impedance transformations.
+- Section 7: Antenna Access
+  - This section contains the directional coupler used as a circulator and the antenna diversity switches.
+  - It also contains the receive (RX) filter, attenuator, and antenna SMA connectors.
 
 ---
 
+## Actual PCB
+
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/PCBTopLevelNoNames020121.png" alt="S.U.R.F.E.R. PCB Top Level">
+
+The actual PCB without annotation appears as above.
+
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/PCBTopLevelSchemNames020121.png" alt="S.U.R.F.E.R. PCB Top Level Annotated">
+
+The PCB with the same seven areas highlighted as in the conceptual diagram at the top of this page is shown above.
+For the most part, these areas correspond to specific schematics in the schematic hierarchy.
+Subschematics are represented in the annotated picture above with lighter colors and an "a" or "b" after the number.
+
+The complete bundle of schematics is included as a *.pdf file below.
+
+---
+
+##
+
 <img align="left" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Schematics_Top_Level_Front_Page_020221.png" alt="S.U.R.F.E.R. PCB Schematics Front Page" width=30%>
+
+
 
 <br clear="left"/>
 

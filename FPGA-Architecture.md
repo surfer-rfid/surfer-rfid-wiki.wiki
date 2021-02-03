@@ -59,6 +59,7 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
   - Executes a set of UHF RFID reader commands and receives tag data, then passes control back to the MCU.
 - Block (15): Radio SRAM
   - Contains received packet data and instructions for transmit waveforms.
+  - Also contains data for data recovery circuit on how long of a packet to expect at a given time.
   - Is shared between TX Gen. and Data Recovery blocks.
 - Block (16): FPGA FSM
   - A small finite state machine that manages movements into and out of the mode in which the Radio FSM controls the S.U.R.F.E.R. RFID radio.
@@ -81,9 +82,13 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Architecture/FPGAHierarchyVertical020221.png" alt="S.U.R.F.E.R. FPGA Verilog Codebase Hierarchy" width=50%>
 
-When arranged in a hierarchical fashion, the files found in the [FPGA repository](https://github.com/surfer-rfid/FPGA) can be considered as in the diagram to the right. Some of these files correspond exactly to the blocks shown in the top-level diagram at the top of these page. These files are numbered with the same numbers of their corresponding block in the top-level diagram.
+When arranged in a hierarchical fashion, the files found in the [FPGA repository](https://github.com/surfer-rfid/FPGA) can be considered as in the diagram to the right. Some of these files correspond exactly to the blocks shown in the top-level diagram at the top of these page. These files are numbered with the same numbers of their corresponding block in the top-level diagram. Some of the smaller files at the leaves of the tree are simple
+functions that were broken out into their own file to either control or more easily visualize their FPGA resource usage.
 
+### Top Level
 - rfidr_top_e144_c8g.v(1): Top Level.
+
+### Receive (RX)
 - rxchain.v: Encapsulates (2)(3)(4).
 - cic_8.v(2): Cascaded integrator-comb filter and decimation by 8, as described above.
 - dec_128.v(3): Very low pass filter and decimation by 128, as described above.
@@ -96,6 +101,29 @@ When arranged in a hierarchical fashion, the files found in the [FPGA repository
 - cr_period_sdm.v: The sigma-delta-based period dithering circuit of the clock recovery system.
 - cr_freq_det.v: The frequency detector of the clock recovery circuit.
 - data_rcvy.v: The data recovery circuit, as described above.
+- crc_ccitt16_rx.v: The 16-bit CRC check for received tag responses.
+- data_recovery_readout_ram.qip: To save LUT that would go to a giant mux tree, recovered data is pushed to an SRAM.
+- flip_mux_main_lut.v: A signal inverter for the main amplitude integrator of the data recovery circuit. File name is a historical misnomer.
+- flip_mux_alt.v: A signal inverter for the alternate amplitude integrator of the data recovery circuit. File name is a historical misnomer.
+- swap_mux.v: A combination signal inverter and multiplexer for the input of the data recovery circuit. Probably should have been called "flip mux".
+- thresh_slope_comparisons.v: Contains amplitude comparisons relevant for signal acquisition at the beginning of the tag response.
+- timer_comparisons.v: Contains time comparisons relevant for signal acquisition at the beginning of the tag response.
+- rn16_and_handle_shift_regs.v: Stores tag RN16 and handle from data recovery for use in tx_gen.v.
+
+### TX Cancel
+
+- txcancel.v(6): Transmit leakage cancellation algorithm, as described above.
+- dtc_state_saturate.v: Saturates the DTC state values between 0 and 1023 so that they don't roll over.
+- txcancel_mem.qip: Was for old nonblind transmit leakage algorithm. Is no longer used.
+
+### SPI
+
+- spi.v: Encapsulates (7)(8)(9) above.
+- spi_cntrlr.v(7,8): SPI Controller, as described above.
+- spi_prphrl.v(8,9): SPI Peripheral, as described above.
+
+### Transmit (TX)
+
 - 
 
 <br clear="right"/>

@@ -92,35 +92,35 @@ functions that were broken out into their own file to either control or more eas
 - **rxchain.v**: Encapsulates (2)(3)(4).
 - **cic_8.v**(2): Cascaded integrator-comb filter and decimation by 8, as described above.
 - **dec_128.v**(3): Very low pass filter and decimation by 128, as described above.
-- chnl_filt.v(4): Channel filter, as described above.
-- chnl_filt_dfii.v: A direct-form II implementation of a second-order resonator for the channel filter.
-- chnl_filt_dfii_onemult.v: A direct-form II implementation of the other second-order resonator for the channel filter.
-- cdr_top.v(5): Clock and data recovery, as described above.
-- clk_rcvy.v: A PLL-based clock and data recovery circuit.
-- cr_phase_det.v: The phase detector of the clock recovery circuit.
-- cr_period_sdm.v: The sigma-delta-based period dithering circuit of the clock recovery system.
-- cr_freq_det.v: The frequency detector of the clock recovery circuit.
-- data_rcvy.v: The data recovery circuit, as described above.
-- crc_ccitt16_rx.v: The 16-bit CRC check for received tag responses.
-- data_recovery_readout_ram.qip: To save LUT that would go to a giant mux tree, recovered data is pushed to an SRAM.
-- flip_mux_main_lut.v: A signal inverter for the main amplitude integrator of the data recovery circuit. File name is a historical misnomer.
-- flip_mux_alt.v: A signal inverter for the alternate amplitude integrator of the data recovery circuit. File name is a historical misnomer.
-- swap_mux.v: A combination signal inverter and multiplexer for the input of the data recovery circuit. Probably should have been called "flip mux".
-- thresh_slope_comparisons.v: Contains amplitude comparisons relevant for signal acquisition at the beginning of the tag response.
-- timer_comparisons.v: Contains time comparisons relevant for signal acquisition at the beginning of the tag response.
-- rn16_and_handle_shift_regs.v: Stores tag RN16 and handle from data recovery for use in tx_gen.v.
+- **chnl_filt.v**(4): Channel filter, as described above.
+- **chnl_filt_dfii.v**: A direct-form II implementation of a second-order resonator for the channel filter.
+- **chnl_filt_dfii_onemult.v**: A direct-form II implementation of the other second-order resonator for the channel filter.
+- **cdr_top.v**(5): Clock and data recovery, as described above.
+- **clk_rcvy.v**: A PLL-based clock and data recovery circuit.
+- **cr_phase_det.v**: The phase detector of the clock recovery circuit.
+- **cr_period_sdm.v**: The sigma-delta-based period dithering circuit of the clock recovery system.
+- **cr_freq_det.v**: The frequency detector of the clock recovery circuit.
+- **data_rcvy.v**: The data recovery circuit, as described above.
+- **crc_ccitt16_rx.v**: The 16-bit CRC check for received tag responses.
+- **data_recovery_readout_ram.qip**: To save LUT that would go to a giant mux tree, recovered data is pushed to an SRAM.
+- **flip_mux_main_lut.v**: A signal inverter for the main amplitude integrator of the data recovery circuit. File name is a historical misnomer.
+- **flip_mux_alt.v**: A signal inverter for the alternate amplitude integrator of the data recovery circuit. File name is a historical misnomer.
+- **swap_mux.v**: A combination signal inverter and multiplexer for the input of the data recovery circuit. Probably should have been called "flip mux".
+- **thresh_slope_comparisons.v**: Contains amplitude comparisons relevant for signal acquisition at the beginning of the tag response.
+- **timer_comparisons.v**: Contains time comparisons relevant for signal acquisition at the beginning of the tag response.
+- **rn16_and_handle_shift_regs.v**: Stores tag RN16 and handle from data recovery for use in tx_gen.v.
 
 ### TX Cancel
 
-- txcancel.v(6): Transmit leakage cancellation algorithm, as described above.
-- dtc_state_saturate.v: Saturates the DTC state values between 0 and 1023 so that they don't roll over.
-- txcancel_mem.qip: Was for old nonblind transmit leakage algorithm. Is no longer used.
+- **txcancel.v**(6): Transmit leakage cancellation algorithm, as described above.
+- **dtc_state_saturate.v**: Saturates the DTC state values between 0 and 1023 so that they don't roll over.
+- **txcancel_mem.qip**: Was for old nonblind transmit leakage algorithm. Is no longer used.
 
 ### SPI
 
-- spi.v: Encapsulates (7)(8)(9) above.
-- spi_cntrlr.v(7,8): SPI Controller, as described above.
-- spi_prphrl.v(8,9): SPI Peripheral, as described above.
+- **spi.v**: Encapsulates (7)(8)(9) above.
+- **spi_cntrlr.v(7,8)**: SPI Controller, as described above.
+- **spi_prphrl.v(8,9)**: SPI Peripheral, as described above.
 
 ### Transmit (TX)
 

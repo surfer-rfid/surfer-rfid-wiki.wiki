@@ -12,9 +12,9 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 
 ### Receive (RX) Circuitry Overview
 
-Block (2): CIC (Cascaded Integrator-Comb Filter) plus decimation-by-8. 
+- Block (2): CIC (Cascaded Integrator-Comb Filter) plus decimation-by-8. 
   - Performs a low-resource count initial filtering and decimation of the incoming 1-b bitstream.
-Block (3): IIR Very Low-Pass Filter plus decimation-by-8.
+- Block (3): IIR Very Low-Pass Filter plus decimation-by-8.
 
 
 

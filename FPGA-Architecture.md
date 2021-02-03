@@ -124,7 +124,26 @@ functions that were broken out into their own file to either control or more eas
 
 ### Transmit (TX)
 
-- 
+- **tx_gen.v**(10): Transmit baseband waveform generator, as described above.
+- **tx_sdm_c8g.v**(11): Transmit sigma-delta modulator to interface with SX1257 DAC. Also compensates for SX1257 DAC I offset.
+- **tx_zero_pattern_gen_c8g.v**(12): Generates a "zero" waveform with a pattern with impulses at nulls of DAC filter. Also compensates for SX1257 DAC Q offset.
+
+### FPGA Management
+
+- **clk_and_reset_mgmt.v**(13): Clock and reset management, as described above.
+- **clk_mgmt.v**: Clock buffers, dividers, and clock check circuits.
+- **clk_gate_buf.qsys**: Dedicated clock buffer onboard the 10M02 FPGA.
+- **clk_mgmt_div_by_8.v**: Generates 4.5MHz clock from 36MHz clock. Also provides sync signal for CIC decimation.
+- **internal_osc.qsys**: Internal FPGA oscillator, source of 27.5MHz clock.
+- **reset_mgmt.v**: Asynchronous reset deassert retiming.
+- **clk_crossings.v**: Dual-flip-flop clock domain crossings.
+- **irq_merge.v**: Simple block to merge all of the interrupt sources to flow to the interrupt assert pin.
+- **radio_fsm.v**(14): Radio finite state machine to control UHF RFID time-critical radio operations, as described above.
+- **radio_sram_with_mux.v**(15): SRAM that is muxed between tx_gen.v and data_rcvy.v, as described above.
+- **radio_sram.qip**: The actual SRAM core of the SRAM with mux.
+- **rfidr_fsm.v**(16): A simple finite machine state machine to control the FPGA. Probably should have been called fpga_fsm.v.
+- **wave_storage.v**(17): Disabled. As described above, routes raw I/Q RX data into a huge SRAM for advanced localization.
+- **wave_storage_ram.qip**(18): Disabled. As described above, is a huge SRAM for storing waveform data.  
 
 <br clear="right"/>
 

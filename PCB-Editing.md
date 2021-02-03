@@ -35,5 +35,6 @@ Navigate to the project *.pro file. In the case of the main PCB, this file is ca
 
 ## Step 3: Project Should be Open
 ![Open Kicad Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Step3_Kicad.png)
+Click on the *.kicad_pcb and *.sch icons on the left to open the PCB and schematic editors, respectively.
 
 ---

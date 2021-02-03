@@ -14,7 +14,42 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 
 - Block (2): CIC (Cascaded Integrator-Comb Filter) plus decimation-by-8. 
   - Performs a low-resource count initial filtering and decimation of the incoming 1-b bitstream.
+  - There is one of these for each of I and Q RX channels.
 - Block (3): IIR Very Low-Pass Filter plus decimation-by-8.
+  - Extracts a near-DC signal to drive the transmit leakage cancellation algorithm.
+  - There is one of these for each of I and Q RX channels.
+- Block (4): Channel Filter
+  - Is a dual second-order-resonator IIR filter centered at the tag backscatter link frequency (BLF).
+  - This filter passes information from the UHF RFID tag while rejecting other radio signals.
+- Block (5): Clock and Data Recovery
+  - Recovers the data clock from the incoming UHF RFID waveform and uses this to sample the data.
+  - Pseudo-matched-filter integrate-and-dump circuits, along with CRC and magnitude detection are implemented in the data recovery.
+  - Recovered tag response bits, waveform I/Q magnitudes, and error codes are stored in Radio SRAM (15).
+- Block (17): Waveform Record
+  - Takes raw RX I,Q data and dumps it into RAM. This is currently disabled to save resources.
+  - Nearly 1ms of data can be obtained for advanced tag localization techniques.
+- Block (18): Waveform SRAM
+  - A big memory to hold raw I,Q RX data. This is currently disabled to save resources.
+
+### Transmit (TX) Cancel Circuit Overview
+
+- Block (6): TX Cancel
+  - This block takes near-DC data from the RX Chain and uses it to drive the SPI controller.
+  - TX Cancel uses gradient descent to actuate the PCB digitally tunable capacitors to minimize the block (3) output.
+  - Minimizing the block 3 output effectively minimizes transmit leakage to the radio receiver input.
+
+### Transmit (TX) Circuit Overview
+
+- Block (10): TX Generator
+  - Generates UHF RFID reader baseband TX waveforms based on contents of Radio SRAM and Radio FSM.
+- Block (11): Sigma-Delta Modulator
+  - Converts the TX Generator output into a format accepted by the SX1257 flexible radio IC (we denote this IC as "SDR" here).
+- Block (12): Zero Generator
+  - Since UHF RFID works with a DSB-ASK waveform, complex transmit data is not required.
+  - Therefore, to save resources, a simple up-down counter is used to generate a DC offset on the data Q line.
+  - This offset counters the onboard DC offset in the SX1257 DAC/ TX baseband circuitry.
+
+### FPGA Management Circuit Overview
 
 
 

@@ -19,7 +19,15 @@ v8.0, the necessary components of which are kept in the /components directory of
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Firmware_Architecture/ReaderInventoryOperation020321.png" alt="S.U.R.F.E.R. Firmware Operation" width=40%>
 
-How the firmware interacts with the complete S.U.R.F.E.R. system can be depicted as in the diagram above.
+How the firmware interacts with the complete S.U.R.F.E.R. system can be depicted as in the diagram to the right.
+This figure appears in our 2018 paper "A Low-Cost Software-Defined UHF RFID Reader with Active Transmit Leakage
+Cancellation" with the following description: "For a given operation, the MCU loads the Radio SRAM (in the FPGA)
+with the packet information required for transmit operations. Once this is done, the MCU kicks off one of several 
+RFID EPC Gen 2 operations by selecting the appropriate operation then by sending the "RADIO GO" command via SPI
+write to the FPGA. After a transaction is complete, the MCU may read out its results from the Radio SRAM via SPI.
+An example inventory operation depicting protocol signaling throughout the software/hardware stack is shown in
+[the figure to the right]. In this implementation, EPC information is pulled from the reader to the smartphone at
+every successful tag PC+EPC extraction in the inventory. Due to the long delay involved with the Bluetooth 
 
 <br clear="right"/>
 

@@ -47,7 +47,7 @@ The complete bundle of schematics is included as a *.pdf file below.
 
 ## Schematics
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Schematics_Top_Level_Front_Page_020221.png" alt="S.U.R.F.E.R. PCB Schematics Front Page" width=30%>
+[<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Schematics_Top_Level_Front_Page_020221.png" alt="S.U.R.F.E.R. PCB Schematics Front Page" width=30%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/SURFERKicadSchematics020221.pdf)
 
 - Schematic  1/17: RFIDr_Open_Top.sch: **Corresponds to Entire PCB**
 - Schematic  2/17: RFIDr_Open_DigBB.sch: **Corresponds to Areas 2 and 3**

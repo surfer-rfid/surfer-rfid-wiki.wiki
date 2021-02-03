@@ -1,6 +1,5 @@
 # iOS Architecture
 
 This page is under construction and should be complete prior to 3/1/2021.
-For more information on this topic in the meantime, please visit the 
-[Publications](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations) 
-section of the wiki.
+For the time being, one will have to understand the iOS architecture on their own.
+The iOS codebase is not that complicated, so it shouldn't be a big undertaking.

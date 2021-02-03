@@ -25,9 +25,15 @@ although the schematics have plenty of commentary and annotations on them alread
 After downloading the PCB design file repository to the computer, open Kicad.
 The window shown above should open up. Navigate to File->Open Project.
 
+---
+
 ## Step 2: Open Project
 ![Open Kicad Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Step2_Kicad.png)
 Navigate to the project *.pro file. In the case of the main PCB, this file is called RFIDr_Open_Top.pro.
 
+---
+
 ## Step 3: Project Should be Open
 ![Open Kicad Project](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Step3_Kicad.png)
+
+---

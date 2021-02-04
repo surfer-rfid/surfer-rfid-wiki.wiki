@@ -27,7 +27,9 @@ RFID EPC Gen 2 operations by selecting the appropriate operation then by sending
 write to the FPGA. After a transaction is complete, the MCU may read out its results from the Radio SRAM via SPI.
 An example inventory operation depicting protocol signaling throughout the software/hardware stack is shown in
 [the figure to the right]. In this implementation, EPC information is pulled from the reader to the smartphone at
-every successful tag PC+EPC extraction in the inventory. Due to the long delay involved with the Bluetooth 
+every successful tag PC+EPC extraction in the inventory. Due to the long delay involved with the Bluetooth transfer,
+the Radio FSM must issue a dummy Query Rep in order to flip the tag's inventory flag prior to handing off control 
+back to the MCU.
 
 <br clear="right"/>
 

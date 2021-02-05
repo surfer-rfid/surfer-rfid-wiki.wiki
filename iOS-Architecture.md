@@ -8,10 +8,12 @@ The iOS software repository can be conceptually visualized as to the right. Asid
 
 ## Views (Left Column)
 
-The iOS views in the left column exist in the Main.storyboard file and can be edited graphically. These views segue to one another. The Table View at the top left is the first view shown after starting the iOS app. This is the main view for the app and is where the S.U.R.F.E.R. reader is controlled. The Tag List View at the center left appears when the "Tags" button at the top left of the Table View is pressed. The Tag list view 
+The iOS views in the left column exist in the Main.storyboard file and can be edited graphically. These views segue to one another. The Table View at the top left is the first view shown after starting the iOS app. This is the main view for the app and is where the S.U.R.F.E.R. reader is controlled. The Tag List View at the center left appears when the "Tags" button at the top left of the Table View is pressed. The Tag List View displays all of the tags with unique EPCs that have been read since the last time the Tag List was cleared. The Tag Info View at the bottom left appears when one of the rows in the Tag List View is pressed. More information about the tag is contained in the Tag Info View than in the Tag List View. 
 
 ## View Controllers (Middle Column)
 
+- TableViewController.m/.h manages the main view of the app, but also functions as the principal controller of the reader hardware.
+- TagListViewController.m/.h
 
 ## Classes (Right Column)
 

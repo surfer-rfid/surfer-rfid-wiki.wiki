@@ -78,8 +78,8 @@ a USB A charging port for immediate use as a UHF RFID reader.
 ## Over-the-Air Programming
 
 The last time we checked, the hardware hooks are in place for the S.U.R.F.E.R. to be completely
-reflashed over the BTLE interface. Implementing this will be a lot of work for little reward in a 
-research or hobby setting, however.
+reflashed over the BTLE interface. Implementing this would be a lot of work for little reward 
+unless the S.U.R.F.E.R. were to be mass produced, however.
 
 ## Onboard PDOA Reference Tags
 

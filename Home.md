@@ -1,6 +1,6 @@
-# Wiki Home for the S.U.R.F.E.R. Project
+# Wiki Home for the S.U.R.F.E.R. UHF RFID Reader Project
 
-Welcome to the Wiki for the S.U.R.F.E.R. Project!
+Welcome to the Wiki for the S.U.R.F.E.R. UHF RFID Reader Project!
 We hope that those who engage with this project find it to be a rewarding 
 experience.
 
@@ -10,10 +10,10 @@ An extended introduction to this project is provided on the public-facing
 The purpose of this Wiki is to inform members of the community:
 
 1. Of any news or developments related to the S.U.R.F.E.R. project.
-2. How to gather materials that are required to operate the S.U.R.F.E.R. reader.
-3. How to program the S.U.R.F.E.R. reader.
-4. How to operate the S.U.R.F.E.R. reader.
-5. How to understand the architecture and block-level design of the S.U.R.F.E.R. reader.
+2. How to gather materials that are required to operate the S.U.R.F.E.R. UHF RFID reader.
+3. How to program the S.U.R.F.E.R. UHF RFID reader.
+4. How to operate the S.U.R.F.E.R. UHF RFID reader.
+5. How to understand the architecture and block-level design of the S.U.R.F.E.R. UHF RFID reader.
 6. Of any miscellaneous items.
 
 This "Home" page will serve as a top-level page for the otherwise flat page 

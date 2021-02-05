@@ -41,6 +41,7 @@ structure offered by Github's Wiki.
 ## Architecture
 - [PCB Architecture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/PCB-Architecture): A guide to the PCB design of the S.U.R.F.E.R.
 - [FPGA Architecture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Architecture): A guide to the FPGA design files, which blocks they correspond to, and their top-level connections.
+- [FPGA Blocks](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Blocks): A guide to the FPGA subcircuits.
 - [Firmware Architecture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Firmware-Architecture): A guide to the firmware source files, what they represent, and how they interact.
 - [iOS Architecture](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/iOS-Architecture): A guide to the iOS source files, what they represent, and how they interact.
 

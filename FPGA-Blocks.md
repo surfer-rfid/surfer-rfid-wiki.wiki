@@ -1,1 +1,24 @@
 # FPGA Blocks
+
+This page discusses some of the digital circuit blocks (blocks as in blocks of a block diagram) found in the FPGA.  
+This page won't cover every digital circuit block, but is intended to provide enough information for a knowledgeable
+digital signal processing (DSP) practitioner to navigate the Verilog source files substantially more quickly than otherwise.
+
+## Clock and Data Recovery
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.PNG" alt="Clock and Data Recovery Top Level" width=30%> 
+
+Probably the most complicated subsystem in the FPGA is the clock and data recovery circuit, shown to the right.
+I and Q data from the bandpass channel filters enter from the left to a series of multiplexers.
+The multiplexers are in place because the FPGA doesn't have sufficient resources to run clock and data recovery on both I and Q data at the same time.
+Therefore, the "EVAL I" signal routes either I data or Q data to the clock recovery circuit and the main path of the data recovery circuit.
+This "EVAL I" signal comes from an SPI register set by the use_i() function in the MCU firmware.
+The idea here is that both I and Q outputs can be evaluated sequentially in time faster than the phase of the received tag signal can change substantially, reducing the reader tag read rate but permitting the use of a very cheap FPGA.
+
+
+
+
+
+<br clear="right"/>
+
+---

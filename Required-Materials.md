@@ -133,7 +133,7 @@ data being received by the flexible transceiver ASIC. The design of this PCB is 
 
 ## Logic Analyzer (optional)
 Use of a logic analyzer is indispensable for debugging operation of the S.U.R.F.E.R.
-In the past, we've use the Saleae Logic Pro 16. The leads of the logic analyzer can 
+In the past, we've used the Saleae Logic Pro 16. The leads of the logic analyzer can 
 be connected to the two 2x8 headers on the bottom of the S.U.R.F.E.R. PCB.
 
 ## Computer for Programming S.U.R.F.E.R.

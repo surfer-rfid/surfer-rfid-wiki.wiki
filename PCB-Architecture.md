@@ -51,23 +51,23 @@ The complete bundle of schematics is included as a *.pdf file below.
 
 A *.pdf file containing all of the schematics to the S.U.R.F.E.R. PCB is linked to from the picture on the right.
 
-- Schematic  1/17: RFIDr_Open_Top.sch: **Corresponds to Entire PCB**
-- Schematic  2/17: RFIDr_Open_DigBB.sch: **Corresponds to Areas 2 and 3**
-- Schematic  3/17: RFIDr_Open_MCU.sch: **Corresponds to Area 2**
-- Schematic  4/17: RFIDr_Open_BTLE_ANT.sch: **Corresponds to Area 2a**
-- Schematic  5/17: RFIDr_Open_PA_BIAS_CTRL.sch: **Corresponds to Area 2b**
-- Schematic  6/17: RFIDr_Open_FPGA.sch: **Corresponds to Area 3**
-- Schematic  7/17: RFIDr_Open_FPGA_CORE.sch: **Corresponds to just the FPGA**
-- Schematic  8/17: RFIDr_Open_JTAG_MUX.sch: **Corresponds to Area 3a**
-- Schematic  9/17: RFIDr_Open_PMU.sch: **Corresponds to Area 1**
-- Schematic 10/17: RFIDr_Open_LDOs_QPUMP.sch: **Corresponds to Area 1b**
-- Schematic 11/17: RFIDr_Open_PMU_Core.sch: **Corresponds to Area 1a**
-- Schematic 12/17: RFIDr_Open_Radio: **Corresponds to Areas 4,5,6, and 7**
-- Schematic 13/17: RFIDr_Open_ReflNW: **Corresponds to Area 6**
-- Schematic 14/17: RF_VIAS: **Corresponds to RF stitching/shielding vias**
-- Schematic 15/17: RFIDr_Open_TRX: **Corresponds to Area 4**
-- Schematic 16/17: RFIDr_Open_PA: **Corresponds to Area 5**
-- Schematic 17/17: RFIDr_Open_ANT_ACCESS: **Corresponds to Area 7**
+- Sch.  1/17: RFIDr_Open_Top.sch: **Corresponds to Entire PCB**
+- Sch.  2/17: RFIDr_Open_DigBB.sch: **Corresponds to Areas 2 and 3**
+- Sch.  3/17: RFIDr_Open_MCU.sch: **Corresponds to Area 2**
+- Sch.  4/17: RFIDr_Open_BTLE_ANT.sch: **Corresponds to Area 2a**
+- Sch.  5/17: RFIDr_Open_PA_BIAS_CTRL.sch: **Corresponds to Area 2b**
+- Sch.  6/17: RFIDr_Open_FPGA.sch: **Corresponds to Area 3**
+- Sch.  7/17: RFIDr_Open_FPGA_CORE.sch: **Corresponds to just the FPGA**
+- Sch.  8/17: RFIDr_Open_JTAG_MUX.sch: **Corresponds to Area 3a**
+- Sch.  9/17: RFIDr_Open_PMU.sch: **Corresponds to Area 1**
+- Sch. 10/17: RFIDr_Open_LDOs_QPUMP.sch: **Corresponds to Area 1b**
+- Sch. 11/17: RFIDr_Open_PMU_Core.sch: **Corresponds to Area 1a**
+- Sch. 12/17: RFIDr_Open_Radio: **Corresponds to Areas 4,5,6, and 7**
+- Sch. 13/17: RFIDr_Open_ReflNW: **Corresponds to Area 6**
+- Sch. 14/17: RF_VIAS: **Corresponds to RF stitching/shielding vias**
+- Sch. 15/17: RFIDr_Open_TRX: **Corresponds to Area 4**
+- Sch. 16/17: RFIDr_Open_PA: **Corresponds to Area 5**
+- Sch. 17/17: RFIDr_Open_ANT_ACCESS: **Corresponds to Area 7**
 
 <br clear="right"/>
 

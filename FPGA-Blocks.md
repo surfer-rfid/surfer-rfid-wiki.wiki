@@ -6,7 +6,7 @@ digital signal processing (DSP) practitioner to navigate the Verilog source file
 
 ## Clock and Data Recovery
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.PNG" alt="Clock and Data Recovery Top Level" width=30%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.png" alt="Clock and Data Recovery Top Level" width=30%> 
 
 Probably the most complicated subsystem in the FPGA is the clock and data recovery circuit, shown to the right.
 I and Q data from the bandpass channel filters enter from the left to a series of multiplexers.

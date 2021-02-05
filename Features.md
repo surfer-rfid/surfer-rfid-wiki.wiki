@@ -34,7 +34,8 @@ just wants to inventory it and track, program, or kill it.
 - Autocalibration of TX DACs.
     - The radio transceiver I/Q DACs need to be calibrated in order to meet UHF RFID EPC Gen 2 
 requirements. Previously this was done by programming calibration values into the FPGA by hand.
-Now this is done automatically using 
+Now this is done automatically using the onboard power detector at the power amplifier (PA)
+output and a host of other firmware and FPGA changes to the design.
 
 - Frequency Hopping
     - Frequency hopping is now enabled, although this degrades performance somewhat, as the 

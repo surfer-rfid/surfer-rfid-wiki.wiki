@@ -78,7 +78,7 @@ Add some more text to make sure things are working right.
 
 <br clear="right"/>
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom1.png" alt="Sync State General Depiction-Zoom1" width=25%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom1.png" alt="Sync State General Depiction-Zoom1" width=35%> 
 
 <br clear="right"/>
 

@@ -58,7 +58,7 @@ Therefore, it recovers 2x of this value, which is 375kHz +/- 12%.
 
 ### Data Recovery Idle and Locked States
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BLFCorrelationDiagramVertical.png" alt="Data Recovery Correlation Depcition" width=50%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BLFCorrelationDiagramVertical.png" alt="Data Recovery Correlation Depcition" width=30%> 
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/IdleLockedSlopeDiagram020818.png" alt="Data Recovery Thresholds" width=50%> 
 

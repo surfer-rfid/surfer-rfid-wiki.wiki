@@ -40,18 +40,26 @@ Therefore, it recovers 2x of this value, which is 375kHz +/- 12%.
 ---
 
 ### Clock Recovery
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CRTopLevel121717.png" alt="Clock Recovery Hardware Depiction" width=50%>
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CRTopLevel121717.png" alt="Clock Recovery Hardware Depiction">
 
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/QuadraturePhases.png" alt="Clock and Data Recovery Top Level" width=50%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/QuadraturePhases.png" alt="Clock Recovery 4-Phase Separation" width=30%> 
 
 <br clear="right"/>
 
 ---
 
 ### Data Recovery State Machine
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DRStateDiagram020718.png" alt="Clock and Data Recovery Top Level" width=50%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DRStateDiagram020718.png" alt="Data Recovery State Machine" width=50%> 
 
 <br clear="right"/>
 
 ---
+
+### Data Recovery Idle and Locked States
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BLFCorrelationDiagramVertical.png" alt="Data Recovery Correlation Depcition" width=50%> 
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/IdleLockedSlopeDiagram020818.png" alt="Data Recovery Thresholds" width=50%> 
+
+<br clear="right"/>

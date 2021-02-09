@@ -74,3 +74,18 @@ Add some more text to make sure things are working right.
 
 ### Data Recovery Sync State
 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounter.png" alt="Sync State General Depiction" width=50%> 
+
+<br clear="right"/>
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom1.png" alt="Sync State General Depiction-Zoom1" width=25%> 
+
+<br clear="right"/>
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom2.png" alt="Sync State General Depiction-Zoom2" width=25%> 
+
+<br clear="right"/>
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeGlitchFiltering.png" alt="Sync State General Depiction with Glitch Filtering" width=50%> 
+
+<br clear="right"/>

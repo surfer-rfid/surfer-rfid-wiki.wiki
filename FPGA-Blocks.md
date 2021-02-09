@@ -89,3 +89,38 @@ Add some more text to make sure things are working right.
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeGlitchFiltering.png" alt="Sync State General Depiction with Glitch Filtering" width=50%> 
 
 <br clear="right"/>
+
+---
+
+### Data Recovery Packet State
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BitDecisionSlopeDiagram020718.png" alt="Data Recovery Packet State Depiction" width=50%> 
+
+<br clear="right"/>
+
+---
+
+### Data Recovery Hardware Implementation
+
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DataRecovery020318.png" alt="Data Recovery Hardware Implementation" width=80%> 
+
+---
+
+### Transmit Baseband Waveform Generator
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXGen.png" alt="Transmit Baseband Waveform Generator" width=50%> 
+
+<br clear="right"/>
+
+
+---
+
+### Sigma-Delta Modulator
+
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SDMTopLevel031618.png" alt="Sigma-Delta Modulator Hardware" width=50%> 
+
+
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SimSDMCWOutput031818.png" alt="Sigma-Delta Modulator Simulation PSD" width=50%> 
+
+<br clear="right"/>

@@ -102,7 +102,7 @@ Add some more text to make sure things are working right.
 
 ### Data Recovery Hardware Implementation
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DataRecovery020318.png" alt="Data Recovery Hardware Implementation" width=80%> 
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DataRecovery020318.png" alt="Data Recovery Hardware Implementation" width=100%> 
 
 ---
 
@@ -117,7 +117,7 @@ Add some more text to make sure things are working right.
 
 ### Sigma-Delta Modulator
 
-<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SDMTopLevel031618.png" alt="Sigma-Delta Modulator Hardware" width=50%> 
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SDMTopLevel031618.png" alt="Sigma-Delta Modulator Hardware" width=100%> 
 
 
 

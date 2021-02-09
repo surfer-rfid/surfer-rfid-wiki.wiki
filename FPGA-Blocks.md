@@ -40,12 +40,17 @@ Therefore, it recovers 2x of this value, which is 375kHz +/- 12%.
 ---
 
 ### Clock Recovery
-<src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXCancelHW031718.png" alt="Clock Recovery Hardware Depiction" width=50%> 
+<img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CRTopLevel121717.png" alt="Clock Recovery Hardware Depiction" width=50%>
+
+
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/QuadraturePhases.png" alt="Clock and Data Recovery Top Level" width=50%> 
+
+<br clear="right"/>
 
 ---
 
 ### Data Recovery State Machine
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.png" alt="Clock and Data Recovery Top Level" width=50%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DRStateDiagram020718.png" alt="Clock and Data Recovery Top Level" width=50%> 
 
 <br clear="right"/>
 

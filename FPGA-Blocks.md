@@ -110,8 +110,13 @@ Add some more text to make sure things are working right.
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXGen.png" alt="Transmit Baseband Waveform Generator" width=50%> 
 
+
 <br clear="right"/>
 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/Opcode_Table.png" alt="Transmit Baseband Opcode Table" width=50%> 
+
+
+<br clear="right"/>
 
 ---
 
@@ -124,3 +129,5 @@ Add some more text to make sure things are working right.
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SimSDMCWOutput031818.png" alt="Sigma-Delta Modulator Simulation PSD" width=50%> 
 
 <br clear="right"/>
+
+---

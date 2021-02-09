@@ -1,12 +1,27 @@
 # FPGA Blocks
-
 This page discusses some of the digital circuit blocks (blocks as in blocks of a block diagram) found in the FPGA.  
 This page won't cover every digital circuit block, but is intended to provide enough information for a knowledgeable
 digital signal processing (DSP) practitioner to navigate the Verilog source files substantially more quickly than otherwise.
 
-## Clock and Data Recovery
+## Transmit Leakage Cancellation
 
+### Algorithm
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXAlgorithmFlowchartFolded032018.png" alt="TX Cancellation Algorithm" width=50%> 
+
+<br clear="right"/>
+
+---
+
+### Hardware Implementation
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXCancelHW031718.png" alt="TX Cancellation Hardware Depiction" width=50%> 
+
+<br clear="right"/>
+
+---
+
+## Clock and Data Recovery
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.png" alt="Clock and Data Recovery Top Level" width=50%> 
+
 
 Probably the most complicated subsystem in the FPGA is the clock and data recovery circuit, shown to the right.
 I and Q data from the bandpass channel filters enter from the left to a series of multiplexers.
@@ -19,7 +34,18 @@ The clock recovery block operates at a nominal oversampling ratio of 12, itself 
 The clock to be recovered is the 2x the Miller subcarrier of the UHF RFID tag, the latter of which is set to be 187.5kHz +/- 12% by the reader transmit commands.
 The clock recovery block can't recover the Miller subcarrier directly since it thinks each edge change in the received waveform is a data boundary.
 Therefore, it recovers 2x of this value, which is 375kHz +/- 12%.
- 
+
+<br clear="right"/>
+
+---
+
+### Clock Recovery
+<src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXCancelHW031718.png" alt="Clock Recovery Hardware Depiction" width=50%> 
+
+---
+
+### Data Recovery State Machine
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/CDRTopLevel040718.png" alt="Clock and Data Recovery Top Level" width=50%> 
 
 <br clear="right"/>
 

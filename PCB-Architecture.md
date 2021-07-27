@@ -1,6 +1,7 @@
 # PCB Architecture
 
 ## PCB Top Level
+The source PCB schematics for the S.U.R.F.E.R. project are located [here](https://github.com/surfer-rfid/PCB).
 
 <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Architecture/Reader_Top_Level_Schematics_020221.png" alt="S.U.R.F.E.R. PCB Top Level Conceptual" width=75%>
 

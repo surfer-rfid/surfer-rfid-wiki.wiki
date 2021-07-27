@@ -61,5 +61,6 @@ In order to support these efforts, a mathematical study was performed to determi
 ## 2021 IEEE Microwave Magazine
 
 ### Article: Making a Low-Cost Software-Defined UHF RFID Reader
+[<img align="left" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Pubs_WPs_Presentations/MWM_Article_2021.png" width=20%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/MAKING_RFID_READER_ONLINE.pdf)
 
 Prior to IMS 2019, the S.U.R.F.E.R. project was invited to write an article for IEEE Microwave Magazine in collaboration with Research Professor Gregor Lasser at the University of Colorado, Boulder. This article will be released on IEEExplore on Feb. 3rd, 2021!

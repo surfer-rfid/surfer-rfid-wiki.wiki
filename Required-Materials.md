@@ -20,9 +20,9 @@ recommended materials due to the general fragility of links, only product number
 - Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
 - SMA F-F adapter.
-- Antenna.
+- 50 Ohm Antenna.
 - iOS device such as an iPhone or iPad.
-- S.U.R.F.E.R. reader.
+- [S.U.R.F.E.R. reader](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki).
 - (Optional) [Buffer board for high-speed digital signal buffering](https://github.com/surfer-rfid/PCB-RX-IQ-Buffer).
 - (Optional) Logic analyzer.
 - Computer capable of running and installed with Eclipse IDE, Altera/Intel Quartus Lite, and logic analyzer software.

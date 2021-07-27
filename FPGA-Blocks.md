@@ -2,6 +2,7 @@
 This page discusses some of the digital circuit blocks (blocks as in blocks of a block diagram) found in the FPGA.  
 This page won't cover every digital circuit block, but is intended to provide enough information for a knowledgeable
 digital signal processing (DSP) practitioner to navigate the Verilog source files substantially more quickly than otherwise.
+Note that the Verilog FPGA source code for the S.U.R.F.E.R. project is located [here](https://github.com/surfer-rfid/FPGA).
 
 ## Transmit Leakage Cancellation
 

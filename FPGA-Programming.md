@@ -3,6 +3,7 @@
 ## Getting Started
 - Programming the S.U.R.F.E.R. reader FPGA has in the past been done with a circa-2016 Altera USB Blaster II with a 10-pin connector.
 - Install Intel Quartus Prime Lite (we used v18.1), including the Programmer on the computer to be used for programming.
+- Note that the Verilog FPGA source code and Quartus files are located [here](https://github.com/surfer-rfid/FPGA).
 
 ## Hardware Hookup
 ![FPGA Programmer Hookup](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Programming/Connecting_USB_Blaster.png)

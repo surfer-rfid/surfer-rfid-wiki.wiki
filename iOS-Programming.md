@@ -1,6 +1,7 @@
 # iOS Programming
 This section details the steps required to program the S.U.R.F.E.R. control app onto an iOS device.
 In the past, we have used an iPhone 11 for this purpose.
+Note that the iOS App source code is located [here](https://github.com/surfer-rfid/iOS-App).
 
 ## Prerequisites
 Prior to compiling the iOS app for the S.U.R.F.E.R. control and installing it on a device running iOS, one must have the following:

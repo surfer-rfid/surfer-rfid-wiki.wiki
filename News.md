@@ -4,3 +4,5 @@ This page discusses news related to the S.U.R.F.E.R. project.
 
 - 01-24-2021: Transfer of design materials and documentation to GitHub begins.
 Currently, this is a work in progress!
+- 07-27-2021: Proof version of IEEE Microwave Magazine Article is uploaded!
+- 07-27-2021: Links to source code embedded more frequency in Wiki text.

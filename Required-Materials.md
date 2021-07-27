@@ -23,7 +23,7 @@ recommended materials due to the general fragility of links, only product number
 - Antenna.
 - iOS device such as an iPhone or iPad.
 - S.U.R.F.E.R. reader.
-- (Optional) Buffer board for high-speed digital signal buffering.
+- (Optional) [Buffer board for high-speed digital signal buffering](https://github.com/surfer-rfid/PCB-RX-IQ-Buffer).
 - (Optional) Logic analyzer.
 - Computer capable of running and installed with Eclipse IDE, Altera/Intel Quartus Lite, and logic analyzer software.
     - An Intel NUC running Ubuntu 16.04 has been used for this purpose for the S.U.R.F.E.R. project.

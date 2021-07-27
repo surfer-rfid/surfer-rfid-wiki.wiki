@@ -16,7 +16,7 @@ recommended materials due to the general fragility of links, only product number
    - Female BNC to Test Lead Cable.
    - Test Lead to USB Micro B Breakout Board.
 - J-LINK MCU Programmer.
-- J-Link Adapter Board Exposing VDD, GND, SWDIO, and SWCLK Pins.
+- [J-Link Adapter Board Exposing VDD, GND, SWDIO, and SWCLK Pins](https://github.com/surfer-rfid/PCB-JLINK-Adapter).
 - Quad Hook-up Cable.
 - Altera (Intel) USB Blaster II FPGA Programmer.
 - SMA F-F adapter.

@@ -3,6 +3,7 @@
 ## Prior to Programming
 The following needs to be done on the programming computer prior to developing with the source or flashing the S.U.R.F.E.R. MCU.
 In the past, this was done on an Intel NUC running Ubuntu 16.04 LTS.
+Note that the MCU Firmware source code for the S.U.R.F.E.R. project is located [here](https://github.com/surfer-rfid/MCU-Firmware).
 
 - Install Eclipse for C/C++. In the past, we have used neon.3 for this purpose.
 - Install JLINK drivers.

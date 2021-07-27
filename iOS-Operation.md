@@ -1,6 +1,6 @@
 # iOS Operation
 
-This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features. These tests were performed with a dipole antenna attached to the reader in a heavy multipath environment.
+This page will document the operation of the iOS app which controls the S.U.R.F.E.R. RFID reader by walking through a series of actions which comprise most of the major reader features. These tests were performed with a dipole antenna attached to the reader in a heavy multipath environment. Note that the iOS app code is located [here](https://github.com/surfer-rfid/iOS-App).
 
 ## The S.U.R.F.E.R. Control App Window
 

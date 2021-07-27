@@ -7,6 +7,7 @@ The current set of Kicad projects were confirmed to work on Windows 10.
 Some mucking around with the Kicad default component libraries may be required to get
 the project to show up correctly in the schematic and layout editors, especially if
 Kicad is being used on Linux.
+The source PCB design files for the S.U.R.F.E.R. project are located [here](https://github.com/surfer-rfid/PCB).
 
 ## Step 0: Don't Want to Open Kicad
 [<img align="left" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/PCB_Editing/Schematics_Top_Level_Front_Page_020221.png" width=20%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/SURFERKicadSchematics020221.pdf)

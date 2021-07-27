@@ -4,7 +4,7 @@
 
 ## Overview
 
-The iOS software repository can be conceptually visualized as to the right. Aside from the boilerplate files of AppDelegate.m and main.m, the iOS code can be thought of as a 3x3 matrix with the leftmost column as the iOS views that actually appear on the screen of the iOS device, the middle column as the iOS view controllers, and the rightmost column as classes that correspond to physical objects. Rows of the matrix correspond to getting closer and closer to single UHF RFID tags.
+The iOS software repository located [here](https://github.com/surfer-rfid/iOS-App) can be conceptually visualized as to the right. Aside from the boilerplate files of AppDelegate.m and main.m, the iOS code can be thought of as a 3x3 matrix with the leftmost column as the iOS views that actually appear on the screen of the iOS device, the middle column as the iOS view controllers, and the rightmost column as classes that correspond to physical objects. Rows of the matrix correspond to getting closer and closer to single UHF RFID tags.
 
 ## Views (Left Column)
 

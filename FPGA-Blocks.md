@@ -32,7 +32,7 @@ A diagram showing the FPGA resource implementation of the Transmit Leakage Cance
 * Evaluating whether transmit leakage has gotten better or worse since the last step.
 * Evaluating the current magnitude of transmit leakage by sorting it into different bins.
 * Flipping the sign of the error magnitude. This is critical in order to realize the gradient descent relation:
- *  blah
+    *  blah
 
 
 <br clear="right"/>

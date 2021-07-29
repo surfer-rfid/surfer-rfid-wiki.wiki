@@ -16,7 +16,7 @@ A conceptual view of the FPGA image is shown above. The top level of the design 
 - Block (2): CIC (Cascaded Integrator-Comb Filter) plus decimation-by-8. 
   - Performs a low-resource count initial filtering and decimation of the incoming 1-b bitstream.
   - There is one of these for each of I and Q RX channels.
-- Block (3): IIR Very Low-Pass Filter plus decimation-by-8.
+- Block (3): IIR Very Low-Pass Filter plus decimation-by-128.
   - Extracts a near-DC signal to drive the transmit leakage cancellation algorithm.
   - There is one of these for each of I and Q RX channels.
 - Block (4): Channel Filter

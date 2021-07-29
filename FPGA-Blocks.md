@@ -77,6 +77,16 @@ The clock recovery circuit in the S.U.R.F.E.R. is a phase- and frequency-locked 
 ### Data Recovery State Machine
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DRStateDiagram020718.png" alt="Data Recovery State Machine" width=50%> 
 
+The S.U.R.F.E.R. data recovery system is by far the most complicated subsystem in the FPGA. Therefore, it's best to describe the operation of the data recovery system in small pieces before moving to the whole system. Shown to the right is the state machine of the data recovery system. 
+* In between radio receive operations, the state machine sits in the "DONE" state. 
+* When it receives a "go" signal from the FPGA Radio FSM (which itself requires an MCU acknowledge), it transitions to the "RESET" state, where the data recovery system is quickly reset, then transitions to the "IDLE" state. 
+* In the "IDLE" state, the data recovery system waits for a pilot signal to be returned from the RFID tag. 
+* Once an integrated received pilot signal exceeds a threshold, the "LOCKED" state is entered, meaning that the clock recovery system must have locked onto the incoming data stream for this event to have occurred. 
+* In the "LOCKED" state, the data recovery system measures the pilot signal slope over a short time interval and confirms that it is sufficiently large to be a real pilot signal. 
+* After this confirmation, the system enters the "SYNC" state, where symbol synchronization is achieved with the EPC Gen 2 packet preamble.
+* After the preamble is finished, the system enters the "PACKET" state and attempts to decode the packet.
+* Upon successfully decoding the packet or encountering an error, the data recovery system stores its results in SRAM, returns control to the Radio FSM, and enters the "DONE" state.
+
 <br clear="right"/>
 
 ---

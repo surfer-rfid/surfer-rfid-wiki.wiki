@@ -95,7 +95,7 @@ The S.U.R.F.E.R. data recovery system is by far the most complicated subsystem i
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BLFCorrelationDiagramVertical.png" alt="Data Recovery Correlation Depiction" width=30%> 
 
-Add some text here to ensure figures get aligned properly
+The figure to the right shows how the pilot tone and preamble 
 
 <br clear="right"/>
 

@@ -37,7 +37,7 @@ A diagram showing the FPGA resource implementation of the Transmit Leakage Cance
 * Evaluating whether transmit leakage has gotten better or worse since the last step.
 * Evaluating the current magnitude of transmit leakage by sorting it into different bins.
 * Flipping the sign of the scaled error magnitude. This is critical in order to correctly recover the sign in the gradient descent step.
-* Adding the scaled transmit leakage gradient descent "error" with respect to a given capacitor to the existing capacitor state value.
+* Adding the scaled transmit leakage "error" with respect to a given capacitor to the existing capacitor state value.
 
 <br clear="right"/>
 

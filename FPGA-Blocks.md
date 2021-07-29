@@ -9,18 +9,22 @@ Note that the Verilog FPGA source code for the S.U.R.F.E.R. project is located [
 ### Algorithm
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXAlgorithmFlowchartFolded032018.png" alt="TX Cancellation Algorithm" width=50%> 
 
-The transmit leakage cancellation algorithm is a modified gradient descent algorithm. Its goal is to minimize transmit (TX) leakage at the RX input of the I/Q radio transceiver RF ASIC. However, it only has access to digital baseband signals in the FPGA. Fortunately, since in UHF RFID the TX leakage is at the same frequency as the RX downconverter LO frequency, the receiver downconverts the TX leakage directly to DC baseband. Since the UHF RFID backscatter signal of interest is centered around 187.5kHz, it can readily be separated from the TX leakage using the filters in blocks (3) and (4) [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Architecture). The magnitude of the error signal is estimated using the technique described [here](https://dspguru.com/dsp/tricks/magnitude-estimator/). The gradient descent algorithm is run separately on the two capacitors of the tunable matching network described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/TMN_RFID2018_ONLINE.pdf). The diagram to the right largely depicts the portion of the algorithm run on one of these capacitors. This algorithm has a few features beyond the standard gradient descent algorithm that allow it to function properly in a nonideal radio system.\\
-*Automatically adjusts RF ASIC LNA gain as a function of downconverted transmit leakage.
-*Automatically adjusts representation of received TX leakage as a function of LNA gain.
-*Performs only minimal algorithmic steps at the highest gain setting to prevent large steps from saturating the receiver.
-*Turns off steps if TX leakage is below a given threshold.
-*Runs a "fail counter" in which the error step will be doubled if the system thinks it finds itself in a local minimum.
+The transmit leakage cancellation algorithm is a modified gradient descent algorithm. Its goal is to minimize transmit (TX) leakage at the RX input of the I/Q radio transceiver RF ASIC. However, it only has access to digital baseband signals in the FPGA. Fortunately, since in UHF RFID the TX leakage is at the same frequency as the RX downconverter LO frequency, the receiver downconverts the TX leakage directly to DC baseband. Since the UHF RFID backscatter signal of interest is centered around 187.5kHz, it can readily be separated from the TX leakage using the filters in blocks (3) and (4) [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Architecture). The magnitude of the error signal is estimated using the technique described [here](https://dspguru.com/dsp/tricks/magnitude-estimator/). The gradient descent algorithm is run separately on the two capacitors of the tunable matching network described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/TMN_RFID2018_ONLINE.pdf). The diagram to the right largely depicts the portion of the algorithm run on one of these capacitors. This algorithm has a few features beyond the standard gradient descent algorithm that allow it to function properly in a nonideal radio system.\
+
+ *Automatically adjusts RF ASIC LNA gain as a function of downconverted transmit leakage.
+ *Automatically adjusts representation of received TX leakage as a function of LNA gain.
+ *Performs only minimal algorithmic steps at the highest gain setting to prevent large steps from saturating the receiver.
+ *Turns off steps if TX leakage is below a given threshold.
+ *Runs a "fail counter" in which the error step will be doubled if the system thinks it finds itself in a local minimum.
 
 <br clear="right"/>
 ---
 
 ### Hardware Implementation
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXCancelHW031718.png" alt="TX Cancellation Hardware Depiction" width=50%> 
+
+A diagram showing the FPGA resource implementation of the Transmit Leakage Cancellation is to the right. Note that despite the long flow chart, the hardware itself isn't that complicated. It does, however, use about half of the DSP multipliers on the FPGA. The signal path starts at the top left, then proceeds counterclockwise to the right and then back to the bottom left. From the inputs, moving counterclockwise, the depicted hardware represents:
+
 
 <br clear="right"/>
 

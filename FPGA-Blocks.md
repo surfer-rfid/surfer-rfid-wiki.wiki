@@ -9,14 +9,18 @@ Note that the Verilog FPGA source code for the S.U.R.F.E.R. project is located [
 ### Algorithm
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXAlgorithmFlowchartFolded032018.png" alt="TX Cancellation Algorithm" width=50%> 
 
-The transmit leakage cancellation algorithm is a modified gradient descent algorithm. Its goal is to minimize transmit (TX) leakage at the RX input of the I/Q radio transceiver RF ASIC. However, it only has access to digital baseband signals in the FPGA. Fortunately, since in UHF RFID the TX leakage is at the same frequency as the RX downconverter LO frequency, the receiver downconverts the TX leakage directly to DC baseband. Since the UHF RFID backscatter signal of interest is centered around 187.5kHz, it can readily be separated from the TX leakage using the filters in blocks (3) and (4) [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Architecture). The magnitude of the error signal is estimated using the technique described [here](https://dspguru.com/dsp/tricks/magnitude-estimator/). The gradient descent algorithm is run separately on the two capacitors of the tunable matching network described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/TMN_RFID2018_ONLINE.pdf). The diagram to the right largely depicts the portion of the algorithm run on one of these capacitors. This algorithm has a few features beyond the standard gradient descent algorithm that allow it to function properly in a nonideal radio system.  
+The transmit leakage cancellation algorithm is a modified gradient descent algorithm. Its goal is to minimize transmit (TX) leakage at the RX input of the I/Q radio transceiver RF ASIC. However, it only has access to digital baseband signals in the FPGA. Fortunately, since in UHF RFID the TX leakage is at the same frequency as the RX downconverter LO frequency, the receiver downconverts the TX leakage directly to DC baseband. Since the UHF RFID backscatter signal of interest is centered around 187.5kHz, it can readily be separated from the TX leakage using the filters in blocks (3) and (4) [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-Architecture). The magnitude of the error signal is estimated using the technique described [here](https://dspguru.com/dsp/tricks/magnitude-estimator/). The modified gradient descent algorithm is run separately on each of the two capacitors of the tunable matching network described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/TMN_RFID2018_ONLINE.pdf) in order to save hardware. The diagram to the right largely depicts the portion of the algorithm run on one of these capacitors.  
+ 
+In order to save FPGA hardware, the exact algorithm used doesn't run a true gradient descent. Rather, what it does is takes a delta step proportional to the current error (transmit leakage magnitude) and if that step reduces the error, it is retained. If it does not, a step of the opposite sign is taken instead. If that step reduces the error, it is retained. Otherwise, no step is retained. In this fashion, the algorithm finds the sign of the gradient for each component separately. Instead of the step magnitude consisting of the error gradient, it just consists of the error. In this fashion, as the error is driven to zero, so is the step size for both capacitors. Furthermore, the algorithm takes larger steps when the error is large and is hence further away from the solution and takes smaller steps when the error is small and hence closer to the solution.
 
- * Determines the gradient by actuating a given capacitor high, then low, then sticking with the step that resulted in the smallest leakage.
+This algorithm has a few features beyond the algorithm described above that allow it to function properly in a practical, nonideal radio system.  
+
  * Automatically adjusts RF ASIC LNA gain as a function of downconverted transmit leakage.
  * Automatically adjusts representation of received TX leakage as a function of LNA gain.
- * Performs only minimal algorithmic steps at the highest gain setting to prevent large steps from saturating the receiver.
- * Turns off steps if TX leakage is below a given threshold.
- * Runs a "fail counter" in which the error step will be doubled if the system thinks it finds itself in a local minimum.
+ * Performs only minimal algorithmic steps at the highest gain setting to prevent large steps from potentially saturating the receiver.
+ * Turns off steps if TX leakage is below a given threshold to avoid noisy chatter.
+ * Runs a "fail counter" in which the algorithmic step will be doubled if the system thinks it finds itself in a local minimum.
+    * This happens when the error magnitude is large but the error gradient is near-zero.
 
 <br clear="right"/>
 ---
@@ -31,9 +35,8 @@ A diagram showing the FPGA resource implementation of the Transmit Leakage Cance
 * Adjusting the magnitude of the complex baseband signal to compensate for the gain of the radio RX LNA.
 * Evaluating whether transmit leakage has gotten better or worse since the last step.
 * Evaluating the current magnitude of transmit leakage by sorting it into different bins.
-* Flipping the sign of the error magnitude. This is critical in order to realize the gradient descent relation:
-    *  blah
-
+* Flipping the sign of the scaled error magnitude. This is critical in order to correctly recover the sign in the gradient descent step.
+* Adding the scaled transmit leakage gradient descent "error" with respect to a given capacitor to the existing capacitor state value.
 
 <br clear="right"/>
 

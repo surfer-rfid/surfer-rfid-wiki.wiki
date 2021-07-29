@@ -23,6 +23,7 @@ This algorithm has a few features beyond the algorithm described above that allo
     * This happens when the error magnitude is large but the error gradient is near-zero.
 
 <br clear="right"/>
+
 ---
 
 ### Hardware Implementation

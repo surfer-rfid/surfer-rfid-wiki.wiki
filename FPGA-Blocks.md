@@ -189,9 +189,9 @@ The rest of the opcodes should be fairly self-explanatory.
 
 <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SDMTopLevel031618.png" alt="Sigma-Delta Modulator Hardware" width=100%> 
 
-
-
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/SimSDMCWOutput031818.png" alt="Sigma-Delta Modulator Simulation PSD" width=50%> 
+
+The sigma-delta modulator shown above translates the TX GEN output to something that can be used by the SX1257 I/Q radio transceiver ASIC TX chain. It's a third-order modulator with a zero at the tag backscatter link frequency of 187.5kHz in order to minimize high-pass sigma-delta noise that could raise the noise floor around the desired signal. Offset compensation for the SX1257 DACs is also applied here, as is LFSR dither which whitens the sigma-delta high-pass noise.
 
 <br clear="right"/>
 

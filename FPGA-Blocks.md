@@ -133,6 +133,8 @@ One potential issue with such a simple peak-detecting scheme is that noise creat
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BitDecisionSlopeDiagram020718.png" alt="Data Recovery Packet State Depiction" width=50%> 
 
+To the right is a depiction of the data recovery operation during the "PACKET" state. In order to simplify the design, the incoming signal waveform is integrated, then compared to zero and dumped every half symbol period. The result from each half-period is XORED with the result of the other half period. The result of the XOR operation is the recovered data bit. While integrating over the entire symbol period would in principle provide a higher signal to noise ratio, doing so would be meaningfully more resource intensive, and at any rate the sensitivity of the system is dominated by the clock recovery circuit.
+
 <br clear="right"/>
 
 ---

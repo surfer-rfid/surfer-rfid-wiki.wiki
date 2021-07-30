@@ -2,6 +2,7 @@
 This page discusses some of the digital circuit blocks (blocks as in blocks of a block diagram) found in the FPGA.  
 This page won't cover every digital circuit block, but is intended to provide enough information for a knowledgeable
 digital signal processing (DSP) practitioner to navigate the Verilog source files substantially more quickly than otherwise.
+More information regarding these blocks can be found in the [Publications](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations) section of this wiki.
 Note that the Verilog FPGA source code for the S.U.R.F.E.R. project is located [here](https://github.com/surfer-rfid/FPGA).
 
 ## Transmit Leakage Cancellation
@@ -159,6 +160,13 @@ A depiction of the complete data recovery circuit is shown above. There are quit
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/TXGen.png" alt="Transmit Baseband Waveform Generator" width=50%> 
 
+The transmit baseband waveform generator, also known as the "TXGEN" circuit, generates the baseband reader command to be send to the DACs and upconverted in the I/Q radio transceiver. The TXGEN is a simple FSM which reads a series of opcodes from an SRAM based on the reader command to be sent to the tag. The FSM drives a digital multiplexer which can select one of many inputs:
+* The RN16 or HANDLE registers from the data recovery circuit.
+* A CRC16 of all of the data 1's and 0's that have been output for the given command.
+* 1 and 0 data, having been encoded as opcodes.
+* 1 and 0 data XORED with the received RN16.
+
+The output of the mux is either a binary datum or a command. Both are translated to up/down counter values which are fed to an up/down counter. The 1's and 0's output from this counter draw out the amplitude of the command waveform at baseband and are sent to the TX SDM for upsampling and signal translation.
 
 <br clear="right"/>
 

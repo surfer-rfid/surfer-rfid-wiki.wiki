@@ -95,7 +95,7 @@ The S.U.R.F.E.R. data recovery system is by far the most complicated subsystem i
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/BLFCorrelationDiagramVertical.png" alt="Data Recovery Correlation Depiction" width=30%> 
 
-The figure to the right shows how the pilot tone and preamble 
+The figure to the right shows that the pilot tone and preamble are detected in the data recovery circuit using a correlation operation. The data recovery input is multiplied by the clock recovery output and the result integrated. Since noise at the input of the data recovery circuit is roughly uncorrelated with the clock recovery output square wave, the output of the entire correlator is just more noise. However, if the clock recovery circuit has locked onto the pilot tone, then the pilot tone and clock recovery outputs will be highly correlated and the correlator output will begin increasing or decreasing. This increase or decrease can be detected and used to infer the presence of the pilot tone. Similarly, when Miller-modulated data passes through the correlator, peaks will occur at phase changes in the data symbol. These peaks can be used to infer the symbol timing of the tag's backscattered response.
 
 <br clear="right"/>
 

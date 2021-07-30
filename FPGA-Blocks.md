@@ -172,6 +172,14 @@ The output of the mux is either a binary datum or a command. Both are translated
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/Opcode_Table.png" alt="Transmit Baseband Opcode Table" width=50%> 
 
+The opcodes used by the TXGEN circuit are shown to the right. They represent the fundamental operations in constructing an EPC Gen 2 UHF RFID reader-to-tag command waveform.
+
+* "TXCW" generates a CW tone to permit the transmit leakage algorithm to converge.
+* The "BEGIN" commands shape the waveform at the very beginning of a packet.
+* "DUMMY ZERO", "RTCAL", and "TRCAL" generate waveform segments present in the reader preamble or frame-sync.
+* "BEGIN IMMED" is currently not being used and can be replaced with something else.
+
+The rest of the opcodes should be fairly self-explanatory.
 
 <br clear="right"/>
 

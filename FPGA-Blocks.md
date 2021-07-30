@@ -121,13 +121,9 @@ In addition to looking for delays between peaks, the data recovery circuit also 
 
 <br clear="right"/>
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom2.png" alt="Sync State General Depiction-Zoom2" width=25%> 
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeGlitchFiltering.png" alt="Sync State General Depiction with Glitch Filtering" width=50%> 
 
 One potential issue with such a simple peak-detecting scheme is that noise creates a number of small peaks within the waveform. In order to filter these peaks out, the peak detection system only shifts peak space results into a shift register if they exceed a value of 3. If they do not exceed this value, the peak spacings continue to be integrated. Once the shift register reads [32(+/- 2) 16(+/- 2) 16(+/- 2)], the synchronization process is deemed complete, and the data recovery state machine transitions to the "PACKET" state.
-
-<br clear="right"/>
-
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeGlitchFiltering.png" alt="Sync State General Depiction with Glitch Filtering" width=50%> 
 
 <br clear="right"/>
 

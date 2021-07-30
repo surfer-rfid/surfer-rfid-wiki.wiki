@@ -6,3 +6,4 @@ This page discusses news related to the S.U.R.F.E.R. project.
 Currently, this is a work in progress!
 - 07-27-2021: Proof version of IEEE Microwave Magazine Article is uploaded!
 - 07-27-2021: Links to source code embedded more frequency in Wiki text.
+- 07-30-2021: Documentation of FPGA Blocks is added! Additional information is included in the Publications.

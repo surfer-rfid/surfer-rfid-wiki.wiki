@@ -111,6 +111,8 @@ The diagram to the right depicts operation of the data recovery circuit in the "
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounter.png" alt="Sync State General Depiction" width=50%> 
 
+The data recovery "SYNC" state looks for and aligns to the packet preamble by measuring the number of "chips" in between peaks of the correlator output. In this case, as elsewhere, "chips" refers to subtransitions of the received signal that occur within a data symbol. Since the S.U.R.F.E.R. project operates with tag backscatter Miller modulation with M=8, there are 16 chips per data symbol. The pilot data sequence in UHF RFID EPC Gen 2 is "010111". This data sequence translates into a sequence of peak delays of 32, 16, and 16 chips.
+
 <br clear="right"/>
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/AcquireSlopeDiagramCounterZoom1.png" alt="Sync State General Depiction-Zoom1" width=30%> 

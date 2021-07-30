@@ -143,6 +143,16 @@ To the right is a depiction of the data recovery operation during the "PACKET" s
 
 <img src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Blocks/DataRecovery020318.png" alt="Data Recovery Hardware Implementation" width=100%> 
 
+A depiction of the complete data recovery circuit is shown above. There are quite a few features and caveats that have not yet been discussed above.
+
+* Bit decisions and slope detections only operate on the I or Q input at any given time in order to save FPGA resources.
+    * In order to detect an RFID tag, the reader must interrogate it twice and subsequently search for a response on the I and Q channels.
+* Since the output of the clock recovery circuit is a pulse, a square wave generation circuit is included with which to multiply the input signal as part of the correlation operation.
+* Although bit decisions and slope detection only operate on I or Q, both the I and Q signals are integrated over the course of packet reception in order to get an RSSI and phase estimate of the received signal. This information can be used to make ranging estimates and tag obstruction inferences.
+* A CRC check is performed on the received signal to notify the Radio FSM whether the packet was correctly received or not.
+* RN16 and HANDLE information is cached in local registers so that it can immediately be used by the transmit generation (TX GEN) circuitry.
+* All relevant information from the received signal is dumped to SRAM so that the MCU can examine it after the complete reader-tag interaction is complete.
+
 ---
 
 ### Transmit Baseband Waveform Generator

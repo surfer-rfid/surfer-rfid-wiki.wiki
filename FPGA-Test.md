@@ -1,7 +1,11 @@
 # FPGA Test and MATLAB/Octave System Modeling
 This page discusses the FPGA Verilog Test Code and the MATLAB/Octave system modeling that are used to ensure proper operation of the S.U.R.F.E.R. RFID reader prior to real-world testing. 
 The relationships between all of the files in the test suite are shown in the diagram below.
-Further discussion of the test suite continues below the diagram.
+Further discussion of the test suite continues in the diagram below.
+
+Please note that minor changes were made to the FPGA source code during the course of debugging and feature addition that did not require going back to the simulation testbenches in order to obtain confidence about the changes.
+Unfortunately at the moment, we don't have time to update the testbenches to be fully compliant with the code as it exists now.
+However, we are providing these testbenches and simulation modeling files in the hopes that they will be helpful to those who choose to continue this project in earnest.
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Testing/TestHierarchyVertical082821-Temp.png" alt="Verilog Testing and MATLAB Modeling File Relationships" width=100%>
 
@@ -19,5 +23,8 @@ There are 5 subfolders of the repository:
   * test_tx_gen_checker_subtasks: Contains a set of subtasks involved with checking the correct output of the TX GEN block.
   * test_tx_gen_substasks: Contains a set of subtasks involved with loading the radio SRAM directly (i.e. not over SPI).
 
+---
+
+## A Note about Relative File Paths in the Verilog Testbenches
 
 

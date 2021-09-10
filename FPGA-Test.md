@@ -5,6 +5,11 @@ Further discussion of the test suite continues below the diagram.
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Testing/TestHierarchyVertical082821-Temp.png" alt="Verilog Testing and MATLAB Modeling File Relationships" width=100%>
 
+
+<br clear="right"/>
+
+---
+
 ## FPGA Test Files
 The FPGA Test files are located in the [FPGA-Test](https://github.com/surfer-rfid/FPGA-Test) repository.
 

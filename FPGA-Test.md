@@ -27,4 +27,6 @@ There are 5 subfolders of the repository:
 
 ## A Note about Relative File Paths in the Verilog Testbenches
 
+Right now these are somewhat arbitrary, but consistent, in the FPGA-Test files. It should be fairly obvious how to change the relative file paths or to rearrange the different source directories on one's computer for now. We'll be changing these to a more sensible scheme in which the name of the repository appears in the relative file paths to make it easier to see how to arrange all of the repositories on one's hard drive to execute the simulations.
+
 

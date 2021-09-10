@@ -12,5 +12,12 @@ Further discussion of the test suite continues below the diagram.
 
 ## FPGA Test Files
 The FPGA Test files are located in the [FPGA-Test](https://github.com/surfer-rfid/FPGA-Test) repository.
+There are 5 subfolders of the repository:
+  * modelsim_do_files: Each one of these Mentor ModelSim *.do files corresponds to a particular test. The top level verilog file for each test is of the same name but with a *.v extension. These files, along with their corresponding *.v files are listed in the black-bordered boxes in the "VERILOG SIMULATION FILES" column of the above diagram.
+  * verilog_test_modules: The top level Verilog test modules for simulation. Each one corresponds to a *.do file in the "modelsim_do_files" folder.
+  * test_rfid_top_subtasks: Contains subtasks related to loading the FPGA SRAMs over SPI and bus function models (BFMs) of system elements not included in the FPGA, such as the SX1257 I/Q transceiver receiver and transmitter, tunable microwave network, and RFID tag.
+  * test_tx_gen_checker_subtasks: Contains a set of subtasks involved with checking the correct output of the TX GEN block.
+  * test_tx_gen_substasks: Contains a set of subtasks involved with loading the radio SRAM directly (i.e. not over SPI).
+
 
 

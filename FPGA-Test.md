@@ -4,7 +4,7 @@ The relationships between all of the files in the test suite are shown in the di
 Further discussion of the test suite continues in the diagram below.
 
 Please note that minor changes were made to the FPGA source code during the course of debugging and feature addition that did not require going back to the simulation testbenches in order to obtain confidence about the changes.
-Unfortunately at the moment, we don't have time to update the testbenches to be fully compliant with the code as it exists now.
+Unfortunately at the moment, we don't have time to update the testbenches to be fully compliant with the FPGA source code as it exists now.
 However, we are providing these testbenches and simulation modeling files in the hopes that they will be helpful to those who choose to continue this project in earnest.
 
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Testing/TestHierarchyVertical082821-Temp.png" alt="Verilog Testing and MATLAB Modeling File Relationships" width=100%>
@@ -27,6 +27,6 @@ There are 5 subfolders of the repository:
 
 ## A Note about Relative File Paths in the Verilog Testbenches
 
-Right now these are somewhat arbitrary, but consistent, in the FPGA-Test files. It should be fairly obvious how to change the relative file paths or to rearrange the different source directories on one's computer for now. We'll be changing these to a more sensible scheme in which the name of the repository appears in the relative file paths to make it easier to see how to arrange all of the repositories on one's hard drive to execute the simulations.
+The relative file names in all of the repositories should be consistent provided that the repositories are all pulled to local folders on one's machine at the same level of the file hierarchy. One will need to ensure that the Mentor ModelSim software considers its home simulation directory to be three levels below the level of the file hierarchy at which the repository folders sit. If this all sounds confusing, how to position the ModelSIm simulation directory should be self-evident after examining the FPGA-Test files.
 
 

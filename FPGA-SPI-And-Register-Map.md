@@ -28,6 +28,6 @@ Addressing the different memories over the FPGA SPI Link is done with a modified
 
 ## FPGA SPI User Memory Register Map
 
-## Accessing SX1257 over FPGA SPI
+## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI
 
 

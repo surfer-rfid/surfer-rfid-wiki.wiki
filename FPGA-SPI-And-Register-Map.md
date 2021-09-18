@@ -20,7 +20,7 @@ Addressing the different memories over the FPGA SPI Link is done with a modified
  * (0001): **User Memory**: Used to effect various actions, change settings, and to access the SPI bridge to the SX1257 I/Q transceiver ASIC.
 
 ## FPGA SPI Quirks
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_SPI_And_Register_Map/SPI_RXTX_Handover_091721.png" alt="FPGA SPI RX to TX Transition" width=100%>
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_SPI_And_Register_Map/SPI_RXTX_Handover_091721.png" alt="FPGA SPI RX to TX Transition" width=50%>
 
 <br clear="right"/>
 

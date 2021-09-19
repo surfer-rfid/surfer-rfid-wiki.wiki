@@ -164,7 +164,7 @@ The user memory register map cap be modified in spi_prphrl.v.
 #### Address 003 Write (COPI) AND Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods. |
+| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of (2^16) CLK36 periods (about 1.8ms). |
 
 ### Address 004
 #### Address 004 Write (COPI)

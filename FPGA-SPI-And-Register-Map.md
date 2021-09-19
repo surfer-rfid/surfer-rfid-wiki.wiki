@@ -98,19 +98,19 @@ Note that the write and read assignments for each register can be quite differen
 | 4   | N/A | N/A | N/A |
 | 3   | N/A | N/A | N/A |
 | 2   | N/A | N/A | N/A |
-| 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication < br/> to SX1257 at next available interval. |1 : Ready communication. < br/> 0: Do nothing.|
-| 0   | sw_reset | Software reset. | 1. Execute software reset. <br/> 0. Do nothing |
+| 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication <br /> to SX1257 at next available interval. |1 : Ready communication. <br /> 0: Do nothing.|
+| 0   | sw_reset | Software reset. | 1. Execute software reset. <br /> 0. Do nothing |
 
 ### Address 002
 #### Address 002 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A | N/A | N/A |
-| 6   | cntrlr_spi_pending | SPI Bridge Controller communication < br/> to SX1257 is pending. | 1: Is pending. < br/> 0: Not pending. |
-| 5   | cntrlr_spi_done | SPI Bridge Controller communication < br/> to SX1257 is complete. | 1: Is done. < br/> 0: Not done. |
+| 6   | cntrlr_spi_pending | SPI Bridge Controller communication <br /> to SX1257 is pending. | 1: Is pending. <br /> 0: Not pending. |
+| 5   | cntrlr_spi_done | SPI Bridge Controller communication <br /> to SX1257 is complete. | 1: Is done. <br /> 0: Not done. |
 | 4   | N/A | N/A | N/A |
 | 3   | tx_error | Error detected in TX Gen inputs. No longer used. | N/A |
-| 2:0   | write_cntr | Current "Program" write counter value. < br/> Needed to recover from failure in < br/> the middle of tag programming. | Counter value. |
+| 2:0   | write_cntr | Current "Program" write counter value. <br /> Needed to recover from failure in <br /> the middle of tag programming. | Counter value. |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

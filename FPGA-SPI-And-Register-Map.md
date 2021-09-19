@@ -7,7 +7,7 @@ The FPGA access for the S.U.R.F.E.R. FPGA is very similar to other SPI interface
 However, there are a few quirks that were introduced to reduce FPGA resource consumption.
  * In addition to **W/R**, Address [**A**], and Data [**D**] bits, there are Memory Type [**T**] bits (explained below) at the beginning of the SPI transfer.
  * Writing is not permitted during memory reads. Memory reads follow writes almost immediately.
- * The final bit sent over from MCU to FPGA is "0". That is because this interval is needed to prepare for data transfer from FPGA to MCU.
+ * The final bit sent over from the MCU to the FPGA is "0". That is because this interval is needed to prepare for data transfer from FPGA to MCU.
 
 The FPGA access between the MCU and FPGA uses 4 different pins:
  * NPS: Negated peripheral select. From the MCU (controller) to the FPGA (peripheral). Dictates which peripheral on the SPI bus is to be selected.

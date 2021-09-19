@@ -74,8 +74,8 @@ For each slot, the data stored after the slot head address is ordered as follows
     * Having the correct number of bits specified here is needed in this implementation for correctly timing the CRC check.
  * Bits of valid data returned (varies, but up to 17 bytes).
  * Exit code (1 byte).
- * Received signal waveform I magnitude (4 bytes).
- * Received signal waveform Q Magnitude (4 bytes).
+ * Received signal waveform "I" magnitude (4 bytes).
+ * Received signal waveform "Q" magnitude (4 bytes).
 
 Note that the exact position of the data mentioned above depends on the number of bits of valid data returned.
 Therefore, the MCU firmware needs to know this value in order to compute the SRAM addresses of the other data in the tag response slot.

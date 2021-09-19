@@ -47,29 +47,29 @@ Note that the write and read assignments for each register can be quite differen
 | 7   | N/A  | N/A         | N/A    |
 | 6   | N/A  | N/A         | N/A    |
 | 5   | N/A  | N/A         | N/A    |
-| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
-| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undefined <br /> 01: Inventory <br /> 00: Search |
-| 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation | 1: Assert ACK <br /> 0: No Assert |
-| 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation <br /> 0: Do nothing |
+| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit. | 1: Use I. <br /> 0: Use Q. |
+| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
+| 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation. | 1: Assert ACK. <br /> 0: No Assert. |
+| 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation. <br /> 0: Do nothing. |
 
 #### Address 000 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | 0      |
-| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undefined <br /> 1: Error <br /> 0: No Error    |
-| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
-| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undefined <br /> 01: Inventory <br /> 00: Search |
-| 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid <br /> 0: Not Valid |
-| 0   | clk_36_running | Same as clk_36_valid currently. | 1: Clock running <br /> 0: Not running |
+| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation.        | 3,2: Undefined. <br /> 1: Error. <br /> 0: No Error.    |
+| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit. | 1: Use I. <br /> 0: Use Q. |
+| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
+| 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid. <br /> 0: Not valid. |
+| 0   | clk_36_running | Same as clk_36_valid currently. | 1: Clock running. <br /> 0: Not running. |
 
 ### Address 001
 #### Address 001 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | clk_36_start  | Does nothing anymore. CLK36 starts on its own.       | N/A    |
-| 6   | use_select_packet  | Use a EPC Gen 2 SELECT command at the <br /> beginning of the next macro UHF RFID operation. <br /> Bit self-clears after operation is over.         | 1: Set Bit <br /> 0: Do nothing    |
-| 5   | alt_radio_fsm_loop_next  | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, use "QUERY" <br /> command instead of "QUERY REP" command. <br /> (i.e. take an alternate state machine loop) <br /> Bit self-clears after operation is over. | 1: Set Bit <br /> 0: Do nothing    |
-| 4   | end_radio_fsm_loop_next | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set Bit <br /> 0: Do nothing |
+| 6   | use_select_packet  | Use a EPC Gen 2 SELECT command at the <br /> beginning of the next macro UHF RFID operation. <br /> Bit self-clears after operation is over.         | 1: Set bit. <br /> 0: Do nothing.   |
+| 5   | alt_radio_fsm_loop  | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, use "QUERY" <br /> command instead of "QUERY REP" command. <br /> (i.e. take an alternate state machine loop) <br /> Bit self-clears after operation is over. | 1: Set bit <br /> 0: Do nothing.    |
+| 4   | end_radio_fsm_loop | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set bit. <br /> 0: Do nothing. |
 | 3   | N/A | N/A | N/A |
 | 2   | N/A | N/A | N/A |
 | 1   | N/A | N/A | N/A |
@@ -80,13 +80,37 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | 0      |
-| 6   | use_select_packet  | Use a EPC Gen 2 SELECT command at the <br /> beginning of the next macro UHF RFID operation. <br /> Bit self-clears after operation is over.         | 1: Set Bit <br /> 0: Do nothing    |
-| 5   | alt_radio_fsm_loop_next  | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, use "QUERY" <br /> command instead of "QUERY REP" command. <br /> (i.e. take an alternate state machine loop) <br /> Bit self-clears after operation is over. | 1: Set Bit <br /> 0: Do nothing    |
-| 4   | end_radio_fsm_loop_next | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set Bit <br /> 0: Do nothing |
+| 6   | use_select_packet  | Use a EPC Gen 2 SELECT command at the <br /> beginning of the next macro UHF RFID operation. <br /> Bit self-clears after operation is over.         | 1: Set bit. <br /> 0: Do nothing.    |
+| 5   | alt_radio_fsm_loop  | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, use "QUERY" <br /> command instead of "QUERY REP" command. <br /> (i.e. take an alternate state machine loop) <br /> Bit self-clears after operation is over. | 1: Set bit. <br /> 0: Do nothing.    |
+| 4   | end_radio_fsm_loop | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set bit. <br /> 0: Do nothing. |
 | 3   | wave_storage_running | Currently not used. | N/A |
 | 2   | wave_storage_done | Currently not used. | N/A |
-| 1   | radio_running | From rfidr_fsm.v. Shows whether FPGA is under <br /> control of the Radio FSM or User Memory Interface | 1: FPGA is operated by Radio <br /> FSM <br /> 0: FPGA accepting command for <br /> new UHF RFID macro operation. |
-| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation | 1. Radio operation is complete <br /> and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
+| 1   | radio_running | From rfidr_fsm.v. Shows whether FPGA is under <br /> control of the Radio FSM or User Memory Interface | 1: FPGA is operated by Radio FSM. <br /> 0: FPGA accepting command for <br /> new UHF RFID macro operation. |
+| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation. | 1. Radio operation is complete <br /> and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
+
+### Address 002
+#### Address 002 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication < br/> to SX1257 at next available interval. |1 : Ready communication. < br/> 0: Do nothing.|
+| 0   | sw_reset | Software reset. | 1. Execute software reset. <br/> 0. Do nothing |
+
+### Address 002
+#### Address 002 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | cntrlr_spi_pending | SPI Bridge Controller communication < br/> to SX1257 is pending. | 1: Is pending. < br/> 0: Not pending. |
+| 5   | cntrlr_spi_done | SPI Bridge Controller communication < br/> to SX1257 is complete. | 1: Is done. < br/> 0: Not done. |
+| 4   | N/A | N/A | N/A |
+| 3   | tx_error | Error detected in TX Gen inputs. No longer used. | N/A |
+| 2:0   | write_cntr | Current "Program" write counter value. < br/> Needed to recover from failure in < br/> the middle of tag programming. | Counter value. |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

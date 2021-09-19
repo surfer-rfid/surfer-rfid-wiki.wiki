@@ -43,7 +43,9 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 | 6   | N/A  | N/A         | N/A    |
 | 5   | N/A  | N/A         | N/A    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
-| 3   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
+| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
+| 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation | 1: Assert ACK <br /> 0: No Assert |
+| 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation <br /> 0: Do nothing |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

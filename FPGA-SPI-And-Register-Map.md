@@ -48,7 +48,7 @@ Note that the write and read assignments for each register can be quite differen
 | 6   | N/A  | N/A         | N/A    |
 | 5   | N/A  | N/A         | N/A    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
-| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
+| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undefined <br /> 01: Inventory <br /> 00: Search |
 | 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation | 1: Assert ACK <br /> 0: No Assert |
 | 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation <br /> 0: Do nothing |
 
@@ -56,7 +56,7 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | 0      |
-| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undef. <br /> 1: Error <br /> 0: No Error    |
+| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undefined <br /> 1: Error <br /> 0: No Error    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
 | 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
 | 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid <br /> 0: Not Valid |

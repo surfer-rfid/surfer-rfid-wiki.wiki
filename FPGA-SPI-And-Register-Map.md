@@ -40,9 +40,11 @@ In general, the TX GEN data is loaded over SPI at FPGA reset, and whenever TX co
 The Data Recovery tag response expected length data is usually written by SPI upon FPGA reset, and is read over SPI after every successful tag rad.
 
 ### FPGA SPI Radio Memory Map - TX
+The TX Radio memory map shown below shows the start address for 
+
 | Address | Name | Description |
 | ---------- | ---- | ----------- |
-| 0000000000 | TXCWO  | TXCWO packet information start. |
+| 0000000000 | TXCWO  | TXCWO command information start. |
 | 0000010000 | QUERY  | QUERY packet information start. |
 | 0000100000 | QRY_REP  | QUERY_REP packet information start. |
 | 0000110000 | ACK_RN16  | ACK_RN16 packet information start. |
@@ -62,9 +64,18 @@ The Data Recovery tag response expected length data is usually written by SPI up
 | 0110110000 | SEL_2  | Second SELECT packet information start. |
 
 ### FPGA SPI Radio Memory Map - RX
+
+
+
 | Address | Name | Description |
 | --- | ---- | ----------- |
-| 100000000 | N/A  | N/A         |
+| 100000000 | RN16  | Post-Initial RN16 Tag Response Information Slot Head and Expected Length of Response. |
+| 100010000 | RN16_I  | Initial RN16 Tag Response Information Slot Head and Expected Length of Response. |
+| 100100000 | HANDLE  | Handle Tag Response Information Slot Head and Expected Length of Response. |
+| 100110000 | WRITE  | Write Tag Response Information Slot Head and Expected Length of Response. |
+| 101000000 | LOCK  | Lock Tag Response Information Slot Head and Expected Length of Response. |
+| 101010000 | READ  | Read Tag Response Information Slot Head and Expected Length of Response. |
+| 101110000 | PCEPC  | PCEPC Tag Response Information Slot Head and Expected Length of Response. |
 
 
 

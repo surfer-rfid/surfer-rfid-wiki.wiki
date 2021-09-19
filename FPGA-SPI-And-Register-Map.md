@@ -86,7 +86,7 @@ Note that the write and read assignments for each register can be quite differen
 | 3   | wave_storage_running | Currently not used. | N/A |
 | 2   | wave_storage_done | Currently not used. | N/A |
 | 1   | radio_running | From rfidr_fsm.v. Shows whether FPGA is under <br /> control of the Radio FSM or User Memory Interface | 1: FPGA is operated by Radio FSM. <br /> 0: FPGA accepting command for <br /> new UHF RFID macro operation. |
-| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation. | 1. Radio operation is complete <br /> and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
+| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation. | 1: Radio operation is complete <br /> and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
 
 ### Address 002
 #### Address 002 Write (COPI)
@@ -98,8 +98,8 @@ Note that the write and read assignments for each register can be quite differen
 | 4   | N/A | N/A | N/A |
 | 3   | N/A | N/A | N/A |
 | 2   | N/A | N/A | N/A |
-| 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication <br /> to SX1257 at next available interval. |1 : Ready communication. <br /> 0: Do nothing.|
-| 0   | sw_reset | Software reset. | 1. Execute software reset. <br /> 0. Do nothing |
+| 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication <br /> to SX1257 at next available interval. |1: Ready communication. <br /> 0: Do nothing.|
+| 0   | sw_reset | Software reset. | 1: Execute software reset. <br /> 0: Do nothing |
 
 ### Address 002
 #### Address 002 Read (CIPO)

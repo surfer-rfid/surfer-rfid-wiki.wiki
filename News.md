@@ -5,6 +5,7 @@ This page discusses news related to the S.U.R.F.E.R. project.
 - 01-24-2021: Transfer of design materials and documentation to GitHub begins.
 Currently, this is a work in progress!
 - 07-27-2021: Proof version of IEEE Microwave Magazine Article is uploaded!
-- 07-27-2021: Links to source code embedded more frequency in Wiki text.
+- 07-27-2021: Links to source code embedded more frequently in Wiki text.
 - 07-30-2021: Documentation of FPGA Blocks is added! Additional information is included in the Publications.
 - 09-09-2021: Added Verilog testbenches in the FPGA-Test repository, a map of all of the code involved with testing, and additional verilog code in the FPGA repository required for testing. We still need to add MATLAB/Octave test file generation, though.
+- 09-18-2021: Added register map here: https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-SPI-And-Register-Map. Also uploaded *.dat output files from Matlab/Octave modeling that are required for the Verilog testbenches to run.

@@ -44,11 +44,9 @@ Note that the write and read assignments for each register can be quite differen
 #### Address 000 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A  | N/A         | N/A    |
-| 6   | N/A  | N/A         | N/A    |
-| 5   | N/A  | N/A         | N/A    |
+| 7:5 | N/A  | N/A         | N/A    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit. | 1: Use I. <br /> 0: Use Q. |
-| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
+| 3:2 | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
 | 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation. | 1: Assert ACK. <br /> 0: No Assert. |
 | 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation. <br /> 0: Do nothing. |
 
@@ -56,9 +54,9 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | 0      |
-| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation.        | 3,2: Undefined. <br /> 1: Error. <br /> 0: No Error.    |
+| 6:5 | radio_exit_code  | Determine outcome of macro UHF RFID operation.        | 3,2: Undefined. <br /> 1: Error. <br /> 0: No Error.    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit. | 1: Use I. <br /> 0: Use Q. |
-| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
+| 3:2 | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation. | 11: Program. <br /> 10: Undefined. <br /> 01: Inventory. <br /> 00: Search. |
 | 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid. <br /> 0: Not valid. |
 | 0   | clk_36_running | Same as clk_36_valid currently. | 1: Clock running. <br /> 0: Not running. |
 
@@ -70,11 +68,7 @@ Note that the write and read assignments for each register can be quite differen
 | 6   | use_select_packet  | Use a EPC Gen 2 SELECT command at the <br /> beginning of the next macro UHF RFID operation. <br /> Bit self-clears after operation is over.         | 1: Set bit. <br /> 0: Do nothing.   |
 | 5   | alt_radio_fsm_loop  | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, use "QUERY" <br /> command instead of "QUERY REP" command. <br /> (i.e. take an alternate state machine loop) <br /> Bit self-clears after operation is over. | 1: Set bit <br /> 0: Do nothing.    |
 | 4   | end_radio_fsm_loop | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set bit. <br /> 0: Do nothing. |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
-
+| 3:0 | N/A | N/A | N/A |
 
 #### Address 001 Read (CIPO)
 | Bit | Name | Description | Values |
@@ -92,12 +86,7 @@ Note that the write and read assignments for each register can be quite differen
 #### Address 002 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
+| 7:2 | N/A | N/A | N/A |
 | 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication <br /> to SX1257 at next available interval. |1: Ready communication. <br /> 0: Do nothing.|
 | 0   | sw_reset | Software reset. | 1: Execute software reset. <br /> 0: Do nothing |
 
@@ -109,68 +98,40 @@ Note that the write and read assignments for each register can be quite differen
 | 5   | cntrlr_spi_done | SPI Bridge Controller communication <br /> to SX1257 is complete. | 1: Is done. <br /> 0: Not done. |
 | 4   | N/A | N/A | N/A |
 | 3   | tx_error | Error detected in TX Gen inputs. No longer used. | N/A |
-| 2:0   | write_cntr | Current "Program" write counter value. <br /> Needed to recover from failure in <br /> the middle of tag programming. | Counter value. |
+| 2:0 | write_cntr | Current "Program" write counter value. <br /> Needed to recover from failure in <br /> the middle of tag programming. | Counter value. |
 
 ### Address 003
 #### Address 003 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods |
+| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods. |
 
 #### Address 003 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods |
+| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods. |
 
 ### Address 004
 #### Address 004 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:0 | cntrlr_addr_buf | Address for SPI Bridge <br /> data transfers to SX1257.| Desired SX1257 SPI address. |
 
 #### Address 004 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:0 | N/A | N/A | N/A |
 
 ### Address 005
 #### Address 005 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:0 | cntrlr_data_buf | Data for SPI Bridge <br /> data transfers to SX1257.| Desired SX1257 SPI data. |
 
 #### Address 005 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:0 | cntrlr_rx)buf | Returned SPI Bridge <br /> data from SX1257.| Returned SX1257 SPI data. |
 
 ### Address 006
 #### Address 006 Write (COPI)

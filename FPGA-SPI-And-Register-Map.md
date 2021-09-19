@@ -133,7 +133,7 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7:6 | N/A | N/A | N/A |
-| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag <br />, run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Set bit. <br /0> 0: Do nothing. |
+| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag, <br /> run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Set bit. <br /> 0: Do nothing. |
 | 4   | N/A | N/A | N/A |
 | 3   | dtc_test_mode | Enter special mode which permits direct control <br /> of digitally tunable capacitor (DTC) values <br /> for tunable microwave network (TMN) characterization. <br /> Currently disabled to save LUT resources. | 1: In DTC test mode. <br /> 0: In regular mode. |
 | 2   | clear_cap_vals | In dtc_test_mode, clear DTC capacitor state variables. | 1: Clear DTC capacitor state variables. <br /> 0: Do nothing. |
@@ -144,7 +144,7 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7:6 | N/A | N/A | N/A |
-| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag <br />, run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Bit is set. <br /> 0: Bit is not set. |
+| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag, <br /> run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Bit is set. <br /> 0: Bit is not set. |
 | 4   | N/A | N/A | N/A |
 | 3   | dtc_test_mode | Enter special mode which permits direct control <br /> of digitally tunable capacitor (DTC) values <br /> for tunable microwave network (TMN) characterization. <br /> Currently disabled to save LUT resources. | 1: In DTC test mode. <br /> 0: In regular mode. |
 | 2:0 | N/A | N/A | N/A |

@@ -37,8 +37,8 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 The FPGA SPI Radio Memory is an Intel (Altera) "altsyncram" SRAM block that lives on the FPGA.
 The top level of this block in the Verilog code is "radio_sram_with_mux.v".
 This SRAM block can be accessed by both the SPI and by the Data Recovery or TX GEN circuit, depending on whether the RX or TX section of the radio is active.
-In general, the TX GEN data is loaded over SPI at FPGA reset, and whenever TX command information has to change.
-The Data Recovery tag response expected length data is usually written by SPI upon FPGA reset, and is read over SPI after every successful tag rad.
+In general, the TX GEN data is loaded over SPI at FPGA reset to the TX Radio Memory, and whenever TX command information has to change.
+The RFID tag response expected length data is usually written by SPI upon FPGA reset to the RX Radio Memory, and relevant data from the tag response is read over SPI from the RX Radio Memory after every successful tag data acquisition.
 
 ### FPGA SPI Radio Memory Map - TX
 The TX Radio memory map shown below shows the start addresses for the data for each of the possible EPC Gen 2 TX commands.

@@ -56,7 +56,7 @@ Note that the write and read assignments for each register can be quite differen
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | 0      |
-| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undef. <br /> 1: Error <br /1> 0: No Error    |
+| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undef. <br /> 1: Error <br /> 0: No Error    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
 | 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
 | 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid <br /> 0: Not Valid |

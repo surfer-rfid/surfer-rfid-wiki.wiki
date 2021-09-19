@@ -158,6 +158,10 @@ Note that the write and read assignments for each register can be quite differen
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 
-
+1. Write SX1257 register address to cntrlr_addr_buf (see Address 004 above).
+2. Write SX1257 register data to cntrlr_data_buf (see Address 005 above).
+3. Write "1" to cntrlr_spi_rdy (see Address 002 above).
+4. Poll cntrlr_spi_pending and cntrlr_spi_done (see Address 002 above).
+5. Read result from SX1257 in cntrlr_rx_buf (see Address 005 above).
 
 

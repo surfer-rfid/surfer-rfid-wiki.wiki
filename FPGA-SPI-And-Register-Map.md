@@ -39,9 +39,9 @@ This SRAM block can be accessed by both the SPI and by the Data Recovery or TX G
 In general, the TX GEN data is loaded over SPI at FPGA reset, and whenever TX command information has to change.
 The Data Recovery tag response expected length data is usually written by SPI upon FPGA reset, and is read over SPI after every successful tag rad.
 
-### FPGA SPI Radio Memory Map - RX
+### FPGA SPI Radio Memory Map - TX
 | Address | Name | Description |
-| ---------- | ---- | ----------- | ------ |
+| ---------- | ---- | ----------- |
 | 0000000000 | TXCWO  | TXCWO packet information start. |
 | 0000010000 | QUERY  | QUERY packet information start. |
 | 0000100000 | QRY_REP  | QUERY_REP packet information start. |
@@ -62,9 +62,9 @@ The Data Recovery tag response expected length data is usually written by SPI up
 | 0110110000 | SEL_2  | Second SELECT packet information start. |
 
 ### FPGA SPI Radio Memory Map - RX
-| Address | Name | Description | Values |
-| --- | ---- | ----------- | ------ |
-| 100000000 | N/A  | N/A         | N/A    |
+| Address | Name | Description |
+| --- | ---- | ----------- |
+| 100000000 | N/A  | N/A         |
 
 
 

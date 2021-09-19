@@ -9,6 +9,12 @@ However, there are a few quirks that were introduced to reduce FPGA resource con
  * Writing is not permitted during memory reads. Memory reads follow writes almost immediately.
  * The final bit sent over from MCU to FPGA is "0". That is because this interval is needed to prepare for data transfer from FPGA to MCU.
 
+The FPGA access between the MCU and FPGA uses 4 different pins:
+ * NPS: Negated peripheral select. From the MCU (controller) to the FPGA (peripheral). Dictates which peripheral on the SPI bus is to be selected.
+ * PCLK: Peripheral clock. From the MCU (controller) to the FPGA (peripheral). Controls timing across the SPI bus.
+ * COPI: Controller Out Peripheral In: From the MCU (controller) to the FPGA (peripheral). Send data from MCU to FPGA.
+ * CIPO: Controller In Peripheral Out: From the FPGA (peripheral) to the MCU (controller). Send data from FPGA to MCU.
+
 ## Addressing the Different Memories over FPGA SPI Link
 ![SPI Memory Access](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_SPI_And_Register_Map/SPI_Memories_091721.png)
 
@@ -22,12 +28,16 @@ Addressing the different memories over the FPGA SPI Link is done with a modified
 ## FPGA SPI Quirks
 <img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_SPI_And_Register_Map/SPI_RXTX_Handover_091721.png" alt="FPGA SPI RX to TX Transition" width=50%>
 
+The FPGA interface is designed to support 10MHz operation. However, the internal 27.5MHz clock of the FPGA runs as slow as 20MHz. In addition, transitioning between the TX and RX (COPI and CIPO) states takes a few clock cycles in the existing SPI architecture. In order to accommodate these constraints, the final bit of data from the MCU to the FPGA is ignored, as shown to the right. During this final bit on the COPI line, the data to be sent back to the FPGA is loaded into a shift register and then presented on the CIPO line. Is there a better way to do this? Maybe, but this technique worked for this project.
+
 <br clear="right"/>
 
 ## FPGA SPI Radio Memory Map
 
 ## FPGA SPI User Memory Register Map
 
-## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI
+## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
+
+
 
 

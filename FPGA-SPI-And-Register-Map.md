@@ -85,8 +85,8 @@ Note that the write and read assignments for each register can be quite differen
 | 4   | end_radio_fsm_loop_next | During "Inventory" Mode, after returning <br /> control from MCU to FPGA, exit "Inventory" <br /> mode loop. Bit self-clears after operation is over.  | 1: Set Bit <br /> 0: Do nothing |
 | 3   | wave_storage_running | Currently not used. | N/A |
 | 2   | wave_storage_done | Currently not used. | N/A |
-| 1   | radio_running | From rfidr_fsm.v. Shows whether FPGA is under <br />control of the Radio FSM or User Memory Interface | 1: FPGA is operated by Radio FSM <br /> 0: FPGA accepting command for new UHF RFID macro operation. |
-| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation | 1. Radio operation is complete and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
+| 1   | radio_running | From rfidr_fsm.v. Shows whether FPGA is under <br /> control of the Radio FSM or User Memory Interface | 1: FPGA is operated <br /> by Radio FSM <br /> 0: FPGA accepting command for <br /> new UHF RFID macro operation. |
+| 0   | radio_done | From rfidr_fsm.v. Shows whether the FPGA has <br /> completed a UHF RFID macro operation | 1. Radio operation is complete <br /> and awaiting an ACK from the MCU. <br /> 0: Radio operation is not complete. |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

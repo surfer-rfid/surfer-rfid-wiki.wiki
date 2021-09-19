@@ -36,6 +36,14 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 
 ## FPGA SPI User Memory Register Map
 
+### Byte 000
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A  | N/A         | N/A    |
+| 6   | N/A  | N/A         | N/A    |
+| 5   | N/A  | N/A         | N/A    |
+| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I \\ 0: Use Q |
+
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 
 

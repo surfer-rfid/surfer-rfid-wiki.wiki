@@ -131,7 +131,7 @@ Note that the write and read assignments for each register can be quite differen
 #### Address 005 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7:0 | cntrlr_rx)buf | Returned SPI Bridge <br /> data from SX1257.| Returned SX1257 SPI data. |
+| 7:0 | cntrlr_rx_buf | Returned SPI Bridge <br /> data from SX1257.| Returned SX1257 SPI data. |
 
 ### Address 006
 #### Address 006 Write (COPI)
@@ -162,26 +162,14 @@ Note that the write and read assignments for each register can be quite differen
 #### Address 007 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:4 | sdm_offset | DC offset applied to TX Sigma Delta Modulator. <br /> This is the offset on the TX I channel. <br /> This is auto-set in software to maximize modulation depth. | SDM DC Offset Value |
+| 3:0 | zgn_offset | NDC offset applied to TX Zero Generator. <br /> This is the offset on the TX Q channel. <br /> This is auto-set in software to maximize modulation depth. | Zero-Gen DC Offset Value |
 
 #### Address 007 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
-| 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 7:4 | sdm_offset | DC offset applied to TX Sigma Delta Modulator. <br /> This is the offset on the TX I channel. <br /> This is auto-set in software to maximize modulation depth. | SDM DC Offset Value |
+| 3:0 | zgn_offset | NDC offset applied to TX Zero Generator. <br /> This is the offset on the TX Q channel. <br /> This is auto-set in software to maximize modulation depth. | Zero-Gen DC Offset Value |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

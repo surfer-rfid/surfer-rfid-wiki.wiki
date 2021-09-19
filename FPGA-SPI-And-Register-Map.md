@@ -40,28 +40,30 @@ In general, the TX GEN data is loaded over SPI at FPGA reset, and whenever TX co
 The Data Recovery tag response expected length data is usually written by SPI upon FPGA reset, and is read over SPI after every successful tag rad.
 
 ### FPGA SPI Radio Memory Map - TX
-The TX Radio memory map shown below shows the start address for 
+The TX Radio memory map shown below shows the start addresses for the data for each of the possible EPC Gen 2 TX commands.
+The data loaded into the Tx Radio SRAM are the opcodes mentioned in the [IEEE literature on this project](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations); two opcodes per byte-wise address.
+The opcodes are, of course, loaded sequentially in the same order as required to fulfill the EPC Gen 2 specification.
 
 | Address | Name | Description |
 | ---------- | ---- | ----------- |
 | 0000000000 | TXCWO  | TXCWO command information start. |
-| 0000010000 | QUERY  | QUERY packet information start. |
-| 0000100000 | QRY_REP  | QUERY_REP packet information start. |
-| 0000110000 | ACK_RN16  | ACK_RN16 packet information start. |
-| 0001000000 | ACK_HDL  | ACK_HANDLE packet information start. |
-| 0001010000 | NAK  | NAL packet information start. |
-| 0001100000 | REQHDL  | Request Handle packet information start. |
-| 0001110000 | REQRN16  | Request RN16 packet information start. |
-| 0010000000 | LOCK  | LOCK packet information start. |
-| 0010100000 | READ  | READ packet information start. |
-| 0011010000 | WRITE0  | Write packet information start. <br /> First 16b chunk. |
-| 0011011000 | WRITE1  | Write packet information start. <br /> Second 16b chunk. |
-| 0011100000 | WRITE2  | Write packet information start. <br /> Third 16b chunk. |
-| 0011101000 | WRITE3  | Write packet information start. <br /> Fourth 16b chunk. |
-| 0011110000 | WRITE4  | Write packet information start. <br /> Fifth 16b chunk. |
-| 0011111000 | WRITE5  | Write packet information start. <br /> Sixth 16b chunk. |
-| 0101100000 | SELECT  | First SELECT packet information start. |
-| 0110110000 | SEL_2  | Second SELECT packet information start. |
+| 0000010000 | QUERY  | QUERY command information start. |
+| 0000100000 | QRY_REP  | QUERY_REP command information start. |
+| 0000110000 | ACK_RN16  | ACK_RN16 command information start. |
+| 0001000000 | ACK_HDL  | ACK_HANDLE command information start. |
+| 0001010000 | NAK  | NAL command information start. |
+| 0001100000 | REQHDL  | Request Handle command information start. |
+| 0001110000 | REQRN16  | Request RN16 command information start. |
+| 0010000000 | LOCK  | LOCK command information start. |
+| 0010100000 | READ  | READ command information start. |
+| 0011010000 | WRITE0  | Write command information start. <br /> First 16b chunk. |
+| 0011011000 | WRITE1  | Write command information start. <br /> Second 16b chunk. |
+| 0011100000 | WRITE2  | Write command information start. <br /> Third 16b chunk. |
+| 0011101000 | WRITE3  | Write command information start. <br /> Fourth 16b chunk. |
+| 0011110000 | WRITE4  | Write command information start. <br /> Fifth 16b chunk. |
+| 0011111000 | WRITE5  | Write command information start. <br /> Sixth 16b chunk. |
+| 0101100000 | SELECT  | First SELECT command information start. |
+| 0110110000 | SEL_2  | Second SELECT command information start. |
 
 ### FPGA SPI Radio Memory Map - RX
 

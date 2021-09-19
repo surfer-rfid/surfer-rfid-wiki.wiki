@@ -101,7 +101,6 @@ Note that the write and read assignments for each register can be quite differen
 | 1   | cntrlr_spi_rdy | Execute SPI Bridge Controller communication <br /> to SX1257 at next available interval. |1: Ready communication. <br /> 0: Do nothing.|
 | 0   | sw_reset | Software reset. | 1: Execute software reset. <br /> 0: Do nothing |
 
-### Address 002
 #### Address 002 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
@@ -111,6 +110,117 @@ Note that the write and read assignments for each register can be quite differen
 | 4   | N/A | N/A | N/A |
 | 3   | tx_error | Error detected in TX Gen inputs. No longer used. | N/A |
 | 2:0   | write_cntr | Current "Program" write counter value. <br /> Needed to recover from failure in <br /> the middle of tag programming. | Counter value. |
+
+### Address 003
+#### Address 003 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods |
+
+#### Address 003 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods |
+
+### Address 004
+#### Address 004 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+#### Address 004 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+### Address 005
+#### Address 005 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+#### Address 005 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+### Address 006
+#### Address 006 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+#### Address 006 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+### Address 007
+#### Address 007 Write (COPI)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
+
+#### Address 007 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A | N/A | N/A |
+| 6   | N/A | N/A | N/A |
+| 5   | N/A | N/A | N/A |
+| 4   | N/A | N/A | N/A |
+| 3   | N/A | N/A | N/A |
+| 2   | N/A | N/A | N/A |
+| 1   | N/A | N/A | N/A |
+| 0   | N/A | N/A | N/A |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

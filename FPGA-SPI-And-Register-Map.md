@@ -43,7 +43,7 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 | 6   | N/A  | N/A         | N/A    |
 | 5   | N/A  | N/A         | N/A    |
 | 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
-| 3   | radio_mode | Select sequence of EPC Gen 2 commands in Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undefined <br /> 01: Inventory <br /> 00: Search |
+| 3   | radio_mode | Select sequence of EPC Gen 2 commands in ,br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

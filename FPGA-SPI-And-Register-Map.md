@@ -66,7 +66,15 @@ The opcodes are, of course, loaded sequentially in the same order as required to
 | 0110110000 | SEL_2  | Second SELECT command information start. |
 
 ### FPGA SPI Radio Memory Map - RX
-
+The RX section of the SPI Radio Memory consists of 7 slots, one for each type of response that the tag can return to the reader.
+For each slot, the data stored after the slot head address is as follows:
+ * Number of bits of expected data (1 byte, at the slot head address). 
+    ** This is the only part of the RX SPI Radio Memory that is intended to be written over SPI.
+    ** Having the correct number of bits specified here is needed in this implementation for correctly timing the CRC check.
+ * Bits of valid data returned (varies, but up to 17 bytes).
+ * Exit code (1 byte).
+ * Received signal waveform I magnitude (4 bytes).
+ * Received signal waveform Q Magnitude (4 bytes).
 
 
 | Address | Name | Description |

@@ -42,8 +42,8 @@ The RFID tag response expected length data is usually written by SPI upon FPGA r
 
 ### FPGA SPI Radio Memory Map - TX
 The TX Radio memory map shown below shows the start addresses for the data for each of the possible EPC Gen 2 TX commands.
-The data loaded into the Tx Radio SRAM are the opcodes mentioned in the [IEEE literature on this project](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations); two opcodes per byte-wise address.
-The opcodes are, of course, loaded sequentially in the same order as required to fulfill the EPC Gen 2 specification.
+The data loaded into the TX Radio SRAM are the opcodes mentioned in the [IEEE literature on this project](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations); two opcodes per byte-wise address.
+The opcodes are, of course, loaded sequentially in the same order as described in the EPC Gen 2 specification.
 
 | Address | Name | Description |
 | ---------- | ---- | ----------- |

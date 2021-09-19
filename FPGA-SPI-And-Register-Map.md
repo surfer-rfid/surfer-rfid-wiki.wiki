@@ -101,12 +101,7 @@ Note that the write and read assignments for each register can be quite differen
 | 2:0 | write_cntr | Current "Program" write counter value. <br /> Needed to recover from failure in <br /> the middle of tag programming. | Counter value. |
 
 ### Address 003
-#### Address 003 Write (COPI)
-| Bit | Name | Description | Values |
-| --- | ---- | ----------- | ------ |
-| 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods. |
-
-#### Address 003 Read (CIPO)
+#### Address 003 Write (COPI) AND Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7:0 | wvfm_offset | Offset from start of the UHF RFID <br /> macro radio operation at which waveform <br /> recording begins. Currently disabled. | Offset value in units <br /> of CLK36 periods. |
@@ -159,17 +154,11 @@ Note that the write and read assignments for each register can be quite differen
 | 0   | N/A | N/A | N/A |
 
 ### Address 007
-#### Address 007 Write (COPI)
+#### Address 007 Write (COPI) AND Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7:4 | sdm_offset | DC offset applied to TX Sigma Delta Modulator. <br /> This is the offset on the TX I channel. <br /> This is auto-set in software to maximize modulation depth. | SDM DC Offset Value |
-| 3:0 | zgn_offset | NDC offset applied to TX Zero Generator. <br /> This is the offset on the TX Q channel. <br /> This is auto-set in software to maximize modulation depth. | Zero-Gen DC Offset Value |
-
-#### Address 007 Read (CIPO)
-| Bit | Name | Description | Values |
-| --- | ---- | ----------- | ------ |
-| 7:4 | sdm_offset | DC offset applied to TX Sigma Delta Modulator. <br /> This is the offset on the TX I channel. <br /> This is auto-set in software to maximize modulation depth. | SDM DC Offset Value |
-| 3:0 | zgn_offset | NDC offset applied to TX Zero Generator. <br /> This is the offset on the TX Q channel. <br /> This is auto-set in software to maximize modulation depth. | Zero-Gen DC Offset Value |
+| 3:0 | zgn_offset | DC offset applied to TX Zero Generator. <br /> This is the offset on the TX Q channel. <br /> This is auto-set in software to maximize modulation depth. | Zero-Gen DC Offset Value |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

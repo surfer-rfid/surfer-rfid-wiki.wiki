@@ -47,7 +47,7 @@ The opcodes are, of course, loaded sequentially in the same order as described i
 
 | Address | Name | Description |
 | ---------- | ---- | ----------- |
-| 0000000000 | TXCWO  | TXCWO command information start. |
+| 0000000000 | TXCW0  | TXCW0 command information start. |
 | 0000010000 | QUERY  | QUERY command information start. |
 | 0000100000 | QRY_REP  | QUERY_REP command information start. |
 | 0000110000 | ACK_RN16  | ACK_RN16 command information start. |

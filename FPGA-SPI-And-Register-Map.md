@@ -36,7 +36,12 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 
 ## FPGA SPI User Memory Register Map
 
+Below is the memory map for the User Memory.
+This memory is, in a sense, the control interface of the FPGA.
+Note that the write and read assignments for each register can be quite different!
+
 ### Byte 000
+#### Byte 000 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
 | 7   | N/A  | N/A         | N/A    |
@@ -46,6 +51,16 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 | 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
 | 1   | irq_ack | Acknowledge IRQ from FPGA to MCU. Required <br /> to transition RFIDR FSM to IDLE after <br /> a macro UHF RFID operation | 1: Assert ACK <br /> 0: No Assert |
 | 0   | go_radio | Execute macro UHF RFID operation, e.g. program a tag. | 1: Begin RFID operation <br /> 0: Do nothing |
+
+#### Byte 000 Read (CIPO)
+| Bit | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 7   | N/A  | N/A         | 0      |
+| 6:5   | radio_exit_code  | Determine outcome of macro UHF RFID operation        | 3,2: Undef. <br /> 1: Error <br /1> 0: No Error    |
+| 4   | use_i | Select use of I or Q Clock and Data Recovery Circuit | 1: Use I <br /> 0: Use Q |
+| 3:2   | radio_mode | Select sequence of EPC Gen 2 commands in <br /> Radio FSM for a macro UHF RFID operation | 11: Program <br /> 10: Undef. <br /> 01: Inventory <br /> 00: Search |
+| 1   | clk_36_valid | Valid 36MHz clock from SX1257 detected. | 1: Valid <br /> 0: Not Valid |
+| 0   | clk_36_running | Same as clk_36_valid currently. | 1: Clock running <br /> 0: Not running |
 
 ## Accessing SX1257 I/Q Transceiver ASIC over FPGA SPI Bridge
 

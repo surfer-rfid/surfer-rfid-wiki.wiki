@@ -34,11 +34,47 @@ The FPGA interface is designed to support 10MHz operation. However, the internal
 
 ## FPGA SPI Radio Memory Map
 
+The FPGA SPI Radio Memory is an Intel (Altera) "altsyncram" SRAM block that lives on the FPGA.
+This SRAM block can be accessed by both the SPI and by the Data Recovery or TX GEN circuit, depending on whether the RX or TX section of the radio is active.
+In general, the TX GEN data is loaded over SPI at FPGA reset, and whenever TX command information has to change.
+The Data Recovery tag response expected length data is usually written by SPI upon FPGA reset, and is read over SPI after every successful tag rad.
+
+### FPGA SPI Radio Memory Map - RX
+| Address | Name | Description |
+| ---------- | ---- | ----------- | ------ |
+| 0000000000 | TXCWO  | TXCWO packet information start. |
+| 0000010000 | QUERY  | QUERY packet information start. |
+| 0000100000 | QRY_REP  | QUERY_REP packet information start. |
+| 0000110000 | ACK_RN16  | ACK_RN16 packet information start. |
+| 0001000000 | ACK_HDL  | ACK_HANDLE packet information start. |
+| 0001010000 | NAK  | NAL packet information start. |
+| 0001100000 | REQHDL  | Request Handle packet information start. |
+| 0001110000 | REQRN16  | Request RN16 packet information start. |
+| 0010000000 | LOCK  | LOCK packet information start. |
+| 0010100000 | READ  | READ packet information start. |
+| 0011010000 | WRITE0  | Write packet information start. <br /> First 16b chunk. |
+| 0011011000 | WRITE1  | Write packet information start. <br /> Second 16b chunk. |
+| 0011100000 | WRITE2  | Write packet information start. <br /> Third 16b chunk. |
+| 0011101000 | WRITE3  | Write packet information start. <br /> Fourth 16b chunk. |
+| 0011110000 | WRITE4  | Write packet information start. <br /> Fifth 16b chunk. |
+| 0011111000 | WRITE5  | Write packet information start. <br /> Sixth 16b chunk. |
+| 0101100000 | SELECT  | First SELECT packet information start. |
+| 0110110000 | SEL_2  | Second SELECT packet information start. |
+
+### FPGA SPI Radio Memory Map - RX
+| Address | Name | Description | Values |
+| --- | ---- | ----------- | ------ |
+| 100000000 | N/A  | N/A         | N/A    |
+
+
+
+
 ## FPGA SPI User Memory Register Map
 
 Below is the memory map for the User Memory.
 This memory is, in a sense, the control interface of the FPGA.
 Note that the write and read assignments for each register can be quite different!
+The user memory register map cap be modified in spi_prphrl.v.
 
 ### Address 000
 #### Address 000 Write (COPI)

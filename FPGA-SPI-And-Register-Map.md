@@ -132,26 +132,22 @@ Note that the write and read assignments for each register can be quite differen
 #### Address 006 Write (COPI)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
+| 7:6 | N/A | N/A | N/A |
+| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag <br />, run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Set bit. <br /0> 0: Do nothing. |
 | 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 3   | dtc_test_mode | Enter special mode which permits direct control <br /> of digitally tunable capacitor (DTC) values <br /> for tunable microwave network (TMN) characterization. <br /> Currently disabled to save LUT resources. | 1: In DTC test mode. <br /> 0: In regular mode. |
+| 2   | clear_cap_vals | In dtc_test_mode, clear DTC capacitor state variables. | 1: Clear DTC capacitor state variables. <br /> 0: Do nothing. |
+| 1   | incr_cap_val_2 | In dtc_test_mode, increment DTC capacitor state variable 2. | 1: Increment DTC capacitor state variable 2. <br /> 0: Do nothing. |
+| 0   | incr_cap_val_1 | In dtc_test_mode, increment DTC capacitor state variable 1. | 1: Increment DTC capacitor state variable 1. <br /> 0: Do nothing. |
 
 #### Address 006 Read (CIPO)
 | Bit | Name | Description | Values |
 | --- | ---- | ----------- | ------ |
-| 7   | N/A | N/A | N/A |
-| 6   | N/A | N/A | N/A |
-| 5   | N/A | N/A | N/A |
+| 7:6 | N/A | N/A | N/A |
+| 5   | kill_write_pkt | While executing "Program" radio mode to kill a tag <br />, run the Radio FSM slightly differently. <br /> This bit is cleared after the radio operation. | 1: Bit is set. <br /> 0: Bit is not set. |
 | 4   | N/A | N/A | N/A |
-| 3   | N/A | N/A | N/A |
-| 2   | N/A | N/A | N/A |
-| 1   | N/A | N/A | N/A |
-| 0   | N/A | N/A | N/A |
+| 3   | dtc_test_mode | Enter special mode which permits direct control <br /> of digitally tunable capacitor (DTC) values <br /> for tunable microwave network (TMN) characterization. <br /> Currently disabled to save LUT resources. | 1: In DTC test mode. <br /> 0: In regular mode. |
+| 2:0 | N/A | N/A | N/A |
 
 ### Address 007
 #### Address 007 Write (COPI) AND Read (CIPO)

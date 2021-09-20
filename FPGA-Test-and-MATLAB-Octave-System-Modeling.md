@@ -31,7 +31,7 @@ The relative file names in all of the repositories should be consistent provided
 
 ---
 ## Matlab/Octave Test Files
-The FPGA Test files are located in the [MATLAB-Octave-Test](https://github.com/surfer-rfid/MATLAB-Test) repository.
+The FPGA Test files are located in the [MATLAB-Octave-Test](https://github.com/surfer-rfid/MATLAB-Octave-Test) repository.
 Most of the test code is located in the main repository directory.
 There are two (2) subfolders:
  * delsig: Contains Richard's Schreier's MATLAB Delta Sigma Toolbox and some files therein slightly modified our the purposes of this project.

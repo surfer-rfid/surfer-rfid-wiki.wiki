@@ -9,3 +9,4 @@ Currently, this is a work in progress!
 - 07-30-2021: Documentation of FPGA Blocks is added! Additional information is included in the [Publications](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Publications-Whitepapers-Presentations).
 - 09-09-2021: Added Verilog testbenches in the FPGA-Test repository, a map of all of the code involved with testing, and additional verilog code in the FPGA repository required for testing. We still need to add MATLAB/Octave test file generation, though.
 - 09-18-2021: Added register map here: https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/FPGA-SPI-And-Register-Map. Also uploaded *.dat output files from Matlab/Octave modeling that are required for the Verilog testbenches to run.
+- 09-21-2021: Completed upload of MATLAB/Octave modeling and test file generation code to the Matlab-Octave-Test repository.

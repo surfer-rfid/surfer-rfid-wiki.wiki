@@ -7,7 +7,7 @@ Please note that minor changes were made to the FPGA source code during the cour
 Unfortunately at the moment, we don't have time to update the testbenches to be fully compliant with the FPGA source code as it exists now.
 However, we are providing these testbenches and simulation modeling files in the hopes that they will be helpful to those who choose to continue this project in earnest.
 
-<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Testing/TestHierarchyVertical082821-Temp.png" alt="Verilog Testing and MATLAB Modeling File Relationships" width=100%>
+<img align="right" src ="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/FPGA_Testing/TestHierarchyVertical082821.png" alt="Verilog Testing and MATLAB Modeling File Relationships" width=100%>
 
 
 <br clear="right"/>

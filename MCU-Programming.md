@@ -6,7 +6,7 @@ In the past, this was done on an Intel NUC running Ubuntu 16.04 LTS.
 Note that the MCU Firmware source code for the S.U.R.F.E.R. project is located [here](https://github.com/surfer-rfid/MCU-Firmware).
 
 - Install Eclipse for C/C++. In the past, we have used neon.3 for this purpose.
-- Install JLINK drivers. *In the past, we used JLINK version 6.10i.* Newer versions may have errors.
+- Install JLINK drivers. **In the past, we used JLINK version 6.10i.** Newer versions may have errors.
 - Follow the Nordic Semiconductor [tutorial](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/development-with-gcc-and-eclipse) for setting up Eclipse for Nordic Semiconductor SDK.
 - Immediately prior to programming, hook up the S.U.R.F.E.R. to a power supply and the J-Link programmer as described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation).
 

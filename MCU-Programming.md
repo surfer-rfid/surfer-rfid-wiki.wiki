@@ -6,7 +6,7 @@ In the past, this was done on an Intel NUC running Ubuntu 16.04 LTS.
 Note that the MCU Firmware source code for the S.U.R.F.E.R. project is located [here](https://github.com/surfer-rfid/MCU-Firmware).
 
 - Install Eclipse for C/C++. In the past, we have used neon.3 for this purpose.
-- Install JLINK drivers. In the past, we used JLINK version 6.10i.
+- Install JLINK drivers. *In the past, we used JLINK version 6.10i.* Newer versions may have errors.
 - Follow the Nordic Semiconductor [tutorial](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/development-with-gcc-and-eclipse) for setting up Eclipse for Nordic Semiconductor SDK.
 - Immediately prior to programming, hook up the S.U.R.F.E.R. to a power supply and the J-Link programmer as described [here](https://github.com/surfer-rfid/surfer-rfid-wiki/wiki/Physical-Operation).
 
@@ -27,7 +27,7 @@ We're sure there's a way to do it on Windows, too, but don't have the procedure 
   - Read the comments section on the latter link prior to following the instructions on the main page.
   - The instructions at the two links are roughly the same.
 - After installation, run the commands in the figure shown above.
-- NOTE: We used gcc-arm-none-eabi version 7.3.1. Newer versions may result in compilation errors.
+- NOTE: *We used gcc-arm-none-eabi version 7.3.1.* Newer versions may result in compilation errors.
 
 ## Programming the Nordic SoftDevice onto the MCU.
 The Nordic Semiconductor combo Bluetooth LE/MCU requires something called a SoftDevice to be loaded onto the MCU prior to loading the hex image of the compiled application code. For some reason, we were never able to get to get the SoftDevice loaded through Eclipse, so it needs to be done manually.

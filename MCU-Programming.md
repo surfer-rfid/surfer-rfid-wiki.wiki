@@ -27,7 +27,7 @@ We're sure there's a way to do it on Windows, too, but don't have the procedure 
   - Read the comments section on the latter link prior to following the instructions on the main page.
   - The instructions at the two links are roughly the same.
 - After installation, run the commands in the figure shown above.
-- NOTE: *We used gcc-arm-none-eabi version 7.3.1.* Newer versions may result in compilation errors.
+- NOTE: **We used gcc-arm-none-eabi version 7.3.1.** Newer versions may result in compilation errors.
 
 ## Programming the Nordic SoftDevice onto the MCU.
 The Nordic Semiconductor combo Bluetooth LE/MCU requires something called a SoftDevice to be loaded onto the MCU prior to loading the hex image of the compiled application code. For some reason, we were never able to get to get the SoftDevice loaded through Eclipse, so it needs to be done manually.

@@ -49,12 +49,10 @@ Following the presentations at the 2018 IEEE International Conference on RFID, t
 
 ### Whitepaper: Computing Input-Referred RSSI and Angle Estimates on the S.U.R.F.E.R. Platform
 
-[<img align="left" src="https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/images/Pubs_WPs_Presentations/RSSI_Paper_2019_Cover.png" width=20%>](https://github.com/surfer-rfid/surfer-rfid-wiki/blob/main/assets/pdfs/RFID_RSSI_Math_Latex.pdf)
-
-Following previous presentations, the S.U.R.F.E.R. project began to receive requests for collaborations. 
-In order to support these efforts, a mathematical study was performed to determine how the RSSI and phase angle of the received UHF RFID tag backscatter signal should be computed. In addition, error statistics of the RSSI and phase angle estimates are computed in this whitepaper.
-
-<br clear="left"/>
+This paper has been temporarily removed. This paper had been put together by request in 2019.
+Subsequent phase angle measurements in 2021 appeared to be in error by quite a bit more than this study
+suggested. We will have to return to this study in the future, if needed, to resolve the discrepancy
+between our original calculations and observed results.
 
 ---
 
